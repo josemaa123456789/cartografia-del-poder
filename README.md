@@ -1,12 +1,17 @@
 # Cartografía del Poder
 
-Canal de YouTube de geopolítica explicada con mapas y datos, en español. **Lo produce entero un equipo de agentes de IA**: tema, investigación, guion, verificación, voz sintética, mapas, montaje, miniatura, descripción y subida. Sin cara ni voz de ninguna persona.
+Canal de YouTube de política y geopolítica explicadas con mapas y datos, en español. **Lo produce entero un equipo de agentes de IA**: tema, investigación, guion, verificación, voz sintética, mapas, montaje, miniatura, descripción y subida. Sin cara ni voz de ninguna persona.
 
 
 ## Línea editorial
 
-- **Qué:** conflictos, alianzas, fronteras, rutas comerciales, estrechos, recursos (energía, minerales críticos, agua, cables submarinos) y la historia que los explica.
-- **Cómo:** un mapa o un dato por idea; tono sereno de documental; dos lecturas cuando el tema esté en disputa; nada de sensacionalismo, partidismo ni política interna de partidos.
+- **Qué:** cada semana, un tema de cada tipo según la actualidad (agenda de El País y medios de referencia):
+  - política española (elecciones, Gobierno, Congreso, autonomías);
+  - internacional y geopolítica;
+  - economía (precios, empleo, vivienda, energía);
+  - sociedad, ciencia o medio ambiente.
+  Sin repetir región ni tipo de tema semana tras semana.
+- **Cómo:** un mapa o un dato por idea; tono sereno de documental; datos verificados en dos fuentes; en política, siempre neutral: resultados, reglas y cifras, nunca opinión ni preferencia por un partido.
 - **Para quién:** público hispanohablante de España y América Latina, curioso y no especialista.
 - **Transparencia:** la descripción del canal y la de cada vídeo dicen que está producido con IA y enlazan todas las fuentes.
 
@@ -22,7 +27,7 @@ Canal de YouTube de geopolítica explicada con mapas y datos, en español. **Lo 
 
 | Agente | Papel |
 |---|---|
-| `cp-productor` | Elige temas (actualidad + catálogo que no caduca), mantiene `CALENDARIO.md` y abre cada vídeo |
+| `cp-productor` | Elige temas (titulares de la semana con `scripts/titulares.py` + catálogo), mantiene `CALENDARIO.md` y abre cada vídeo |
 | `cp-investigador` | Dossier de fuentes primarias y cifras para cada tema |
 | `cp-guionista` | Escribe `guion.json` (narración + visual de cada escena) |
 | `cp-verificador` | Comprueba cada afirmación y bloquea el vídeo si algo no cuadra |
