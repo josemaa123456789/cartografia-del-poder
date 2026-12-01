@@ -138,6 +138,36 @@ function TarjetaEscena({t, e, b}) {
       <Fuente txt={d.fuente} />
     </T>);
   }
+  if (d.tipo === 'hemiciclo') {
+    // Escaños en filas semicirculares, de izquierda a derecha según el orden de d.partidos
+    const total = d.partidos.reduce((s, p) => s + p.escanos, 0);
+    const filas = 9, W = horizontal ? 680 : 860, R = W / 2 - 10, r0 = R * 0.42;
+    const radios = Array.from({length: filas}, (_, i) => r0 + (R - r0) * (i / (filas - 1)));
+    const cap = radios.map((r) => r);
+    const suma = cap.reduce((a, b) => a + b, 0);
+    const porFila = cap.map((c) => Math.round((c / suma) * total));
+    porFila[filas - 1] += total - porFila.reduce((a, b) => a + b, 0);
+    const puntos = [];
+    radios.forEach((r, i) => { for (let j = 0; j < porFila[i]; j++) { const ang = Math.PI * (1 - (j + 0.5) / porFila[i]); puntos.push({ang, x: W / 2 + r * Math.cos(ang), y: R + 6 - r * Math.sin(ang)}); } });
+    puntos.sort((p, q) => q.ang - p.ang);
+    const colores = []; d.partidos.forEach((p) => { for (let k = 0; k < p.escanos; k++) colores.push(p.color); });
+    const aparece = sube(t, a + 0.2, a + 2.0);
+    const rad = (R - r0) / filas * 0.42;
+    return (<T>
+      <Ante txt={d.titulo} />
+      <svg width={W} height={R + 16} style={{display: 'block', margin: '14px auto 0'}}>
+        {puntos.map((p, k) => <circle key={k} cx={p.x} cy={p.y} r={rad} fill={k / total < aparece ? colores[k] : C.barra} />)}
+        {d.mayoria && <line x1={W / 2} y1={R + 10} x2={W / 2} y2={R - R - 4} stroke={C.texto} strokeWidth={3} strokeDasharray="8 6" opacity={0.8} />}
+      </svg>
+      {d.mayoria && <div style={{textAlign: 'center', fontSize: 26, color: C.gris, marginTop: 4}}>Mayoría absoluta: {d.mayoria}</div>}
+      <div style={{display: 'flex', flexWrap: 'wrap', gap: '10px 22px', marginTop: 14, justifyContent: 'center'}}>
+        {d.partidos.filter((p) => p.escanos >= (d.minLeyenda || 5)).map((p, k) => (
+          <div key={k} style={{display: 'flex', alignItems: 'center', gap: 8, fontSize: 28, fontWeight: 700}}>
+            <span style={{width: 18, height: 18, borderRadius: 9, background: p.color, display: 'inline-block'}} />{p.nombre} {p.escanos}</div>))}
+      </div>
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
   // texto
   return (<T>
     <Ante txt={d.antetitulo} />

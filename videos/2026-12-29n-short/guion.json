@@ -1,0 +1,214 @@
+{
+ "formato": "short",
+ "tema": "noche",
+ "musica": "Patrick_Patrikios_-_Lights.mp3",
+ "cierre": "Datos: escrutinio provisional (eldiario.es, Infobae, El Español) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "29-N",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "GANA EL PP",
+   "estilo": "oro",
+   "a": 1.0
+  },
+  {
+   "txt": "PERO NO SOLO",
+   "estilo": "pequeno",
+   "a": 2.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "El PP ganó las elecciones generales del veintinueve de noviembre. Pero no podrá gobernar solo.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Ciento treinta y dos escaños para el PP, ciento dieciséis para el PSOE y cincuenta y dos para Vox, que gana diecinueve diputados.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Escaños en el Congreso",
+    "datos": [
+     {
+      "etiqueta": "PP",
+      "valor": 132
+     },
+     {
+      "etiqueta": "PSOE",
+      "valor": 116
+     },
+     {
+      "etiqueta": "Vox (+19)",
+      "valor": 52,
+      "destacar": true
+     },
+     {
+      "etiqueta": "ERC",
+      "valor": 11
+     },
+     {
+      "etiqueta": "Frente Amplio",
+      "valor": 10
+     }
+    ],
+    "fuente": "eldiario.es, Infobae, El Español (escrutinio provisional)"
+   }
+  },
+  {
+   "texto": "La mayoría absoluta está en ciento setenta y seis. El PP, Vox y UPN suman ciento ochenta y seis.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "hemiciclo",
+    "titulo": "El nuevo Congreso (350 escaños)",
+    "mayoria": 176,
+    "fuente": "Escrutinio provisional (eldiario.es, Infobae)",
+    "partidos": [
+     {
+      "nombre": "Sumar/FA + Compromís",
+      "escanos": 13,
+      "color": "#e5007e"
+     },
+     {
+      "nombre": "EH Bildu",
+      "escanos": 7,
+      "color": "#00a39a"
+     },
+     {
+      "nombre": "ERC",
+      "escanos": 11,
+      "color": "#ffb232"
+     },
+     {
+      "nombre": "PSOE",
+      "escanos": 116,
+      "color": "#e30613"
+     },
+     {
+      "nombre": "PNV",
+      "escanos": 3,
+      "color": "#2e7d32"
+     },
+     {
+      "nombre": "Junts",
+      "escanos": 5,
+      "color": "#20c0b2"
+     },
+     {
+      "nombre": "Otros",
+      "escanos": 9,
+      "color": "#8a8a8a"
+     },
+     {
+      "nombre": "PP",
+      "escanos": 132,
+      "color": "#1d84ce"
+     },
+     {
+      "nombre": "UPN",
+      "escanos": 2,
+      "color": "#3a5f9e"
+     },
+     {
+      "nombre": "Vox",
+      "escanos": 52,
+      "color": "#5ac035"
+     }
+    ],
+    "posicion": "arriba"
+   }
+  },
+  {
+   "texto": "En la izquierda, el espacio de Sumar cae de treinta y uno a trece diputados, y Podemos se queda fuera del Congreso.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Espacio de Sumar (con Compromís)",
+    "datos": [
+     {
+      "etiqueta": "2023",
+      "valor": 31
+     },
+     {
+      "etiqueta": "2026",
+      "valor": 13,
+      "destacar": true
+     }
+    ],
+    "fuente": "Infobae"
+   }
+  },
+  {
+   "texto": "Y la participación se disparó: a las seis de la tarde ya había votado el sesenta y ocho por ciento, quince puntos más que en dos mil veintitrés.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Participación a las 18:00",
+    "cifra": 68.15,
+    "decimales": 2,
+    "sufijo": " %",
+    "texto": "15 puntos más que en 2023",
+    "fuente": "El Español"
+   }
+  },
+  {
+   "texto": "El nuevo Congreso se constituye el veintitrés de diciembre. Después llegará la investidura. Las fuentes, en la descripción.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Próximo paso",
+    "titulo": "23 de diciembre:",
+    "destacado": "se constituyen las nuevas Cortes",
+    "fuente": "Real Decreto de convocatoria (BOE)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "formato": "largo",
+ "tema": "papel",
+ "musica": "Silent_Partner_-_Ether.mp3",
+ "escenas": [
+  {
+   "texto": "El veintinueve de noviembre de dos mil veintiséis, España votó y cambió de ciclo. El PP gana, Vox crece y la izquierda retrocede. Vamos a verlo con datos.",
+   "cam": [
+    -3.7,
+    40.0,
+    16
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "capitulo": "Los resultados",
+   "num": 1,
+   "texto": "El Partido Popular fue la fuerza más votada, con el treinta y dos coma cinco por ciento de los votos y ciento treinta y dos escaños, cinco menos que en dos mil veintitrés.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "PP",
+    "cifra": 132,
+    "texto": "escaños · 32,5 % de los votos",
+    "nota": "5 menos que en 2023",
+    "fuente": "eldiario.es, Infobae, El Español (escrutinio provisional)"
+   }
+  },
+  {
+   "texto": "El PSOE quedó segundo, con el veintiocho coma nueve por ciento y ciento dieciséis diputados. Y Vox fue tercero, con el dieciséis coma uno por ciento y cincuenta y dos escaños: diecinueve más que en dos mil veintitrés, igualando su mejor resultado.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Escaños en el Congreso",
+    "datos": [
+     {
+      "etiqueta": "PP · 32,5 %",
+      "valor": 132
+     },
+     {
+      "etiqueta": "PSOE · 28,9 %",
+      "valor": 116
+     },
+     {
+      "etiqueta": "Vox · 16,1 %",
+      "valor": 52,
+      "destacar": true
+     },
+     {
+      "etiqueta": "ERC",
+      "valor": 11
+     },
+     {
+      "etiqueta": "Frente Amplio",
+      "valor": 10
+     },
+     {
+      "etiqueta": "EH Bildu",
+      "valor": 7
+     }
+    ],
+    "fuente": "eldiario.es, Infobae, El Español (escrutinio provisional)"
+   }
+  },
+  {
+   "capitulo": "La aritmética del Congreso",
+   "num": 2,
+   "texto": "El Congreso tiene trescientos cincuenta diputados y la mayoría absoluta está en ciento setenta y seis. El PP, Vox y los dos diputados de UPN suman ciento ochenta y seis: diez por encima.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "hemiciclo",
+    "titulo": "El nuevo Congreso (350 escaños)",
+    "mayoria": 176,
+    "fuente": "Escrutinio provisional (eldiario.es, Infobae)",
+    "partidos": [
+     {
+      "nombre": "Sumar/FA + Compromís",
+      "escanos": 13,
+      "color": "#e5007e"
+     },
+     {
+      "nombre": "EH Bildu",
+      "escanos": 7,
+      "color": "#00a39a"
+     },
+     {
+      "nombre": "ERC",
+      "escanos": 11,
+      "color": "#ffb232"
+     },
+     {
+      "nombre": "PSOE",
+      "escanos": 116,
+      "color": "#e30613"
+     },
+     {
+      "nombre": "PNV",
+      "escanos": 3,
+      "color": "#2e7d32"
+     },
+     {
+      "nombre": "Junts",
+      "escanos": 5,
+      "color": "#20c0b2"
+     },
+     {
+      "nombre": "Otros",
+      "escanos": 9,
+      "color": "#8a8a8a"
+     },
+     {
+      "nombre": "PP",
+      "escanos": 132,
+      "color": "#1d84ce"
+     },
+     {
+      "nombre": "UPN",
+      "escanos": 2,
+      "color": "#3a5f9e"
+     },
+     {
+      "nombre": "Vox",
+      "escanos": 52,
+      "color": "#5ac035"
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Al otro lado, aunque sumara a todos sus socios de la anterior legislatura, el PSOE se quedaría por debajo de la mayoría absoluta.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Bloques (escaños)",
+    "datos": [
+     {
+      "etiqueta": "PP + Vox + UPN",
+      "valor": 186,
+      "destacar": true
+     },
+     {
+      "etiqueta": "PSOE + Sumar/FA + ERC + Junts + Bildu + PNV",
+      "valor": 155
+     },
+     {
+      "etiqueta": "Mayoría absoluta",
+      "valor": 176
+     }
+    ],
+    "fuente": "Elaboración propia con el escrutinio provisional"
+   }
+  },
+  {
+   "capitulo": "Ganadores y perdedores",
+   "num": 3,
+   "texto": "Además de Vox, gana Esquerra Republicana, que pasa de siete a once escaños y se convierte en la cuarta fuerza del Congreso.",
+   "cam": [
+    1.5,
+    41.6,
+    6
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "ERC (escaños)",
+    "datos": [
+     {
+      "etiqueta": "2023",
+      "valor": 7
+     },
+     {
+      "etiqueta": "2026",
+      "valor": 11,
+      "destacar": true
+     }
+    ],
+    "fuente": "eldiario.es"
+   }
+  },
+  {
+   "texto": "En el otro extremo, el espacio heredero de Sumar cae de treinta y uno a trece diputados, contando Compromís. Y Podemos desaparece del Congreso: su candidata, Irene Montero, no obtiene escaño.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Espacio de Sumar (con Compromís)",
+    "datos": [
+     {
+      "etiqueta": "2023",
+      "valor": 31
+     },
+     {
+      "etiqueta": "2026",
+      "valor": 13,
+      "destacar": true
+     }
+    ],
+    "fuente": "Infobae"
+   }
+  },
+  {
+   "texto": "Junts baja de siete a cinco escaños, su peor resultado. Y el PNV pierde dos de sus cinco diputados y se queda sin grupo parlamentario propio.",
+   "cam": [
+    -1.0,
+    42.3,
+    9
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "También retroceden",
+    "items": [
+     "Junts: de 7 a 5 escaños",
+     "PNV: de 5 a 3, sin grupo propio",
+     "Podemos: sin escaños"
+    ],
+    "fuente": "Infobae, eldiario.es"
+   }
+  },
+  {
+   "capitulo": "Una participación disparada",
+   "num": 4,
+   "texto": "La movilización fue enorme. A las seis de la tarde ya había votado el sesenta y ocho por ciento del censo, quince puntos más que en dos mil veintitrés. Al cierre del escrutinio provisional, rozaba el ochenta por ciento, a falta del voto exterior.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Participación a las 18:00",
+    "cifra": 68.15,
+    "decimales": 2,
+    "sufijo": " %",
+    "texto": "del censo",
+    "nota": "Escrutinio provisional: cerca del 80 %",
+    "fuente": "El Español, eldiario.es"
+   }
+  },
+  {
+   "capitulo": "¿Y ahora qué?",
+   "num": 5,
+   "texto": "Las nuevas Cortes se constituyen el veintitrés de diciembre. Después, el rey consultará a los grupos y propondrá un candidato a presidente del Gobierno.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Calendario",
+    "filas": [
+     [
+      "29 NOV",
+      "Elecciones generales"
+     ],
+     [
+      "23 DIC",
+      "Se constituyen las Cortes"
+     ],
+     [
+      "DESPUÉS",
+      "Consultas del rey y debate de investidura"
+     ]
+    ],
+    "fuente": "BOE; Constitución, art. 99"
+   }
+  },
+  {
+   "texto": "Para ser investido, el candidato necesita la mayoría absoluta en la primera votación, o más síes que noes en una segunda, cuarenta y ocho horas después. Si en dos meses nadie lo logra, habría que repetir las elecciones.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Investidura (art. 99 de la Constitución)",
+    "items": [
+     "1.ª votación: mayoría absoluta (176)",
+     "2.ª votación, 48 h después: más síes que noes",
+     "Sin investidura en 2 meses: nuevas elecciones"
+    ],
+    "fuente": "Constitución española, art. 99"
+   }
+  },
+  {
+   "texto": "Con estos números, todo apunta a que Alberto Núñez Feijóo podrá ser presidente con el apoyo de Vox. Las fuentes de este vídeo están en la descripción.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Lo que dicen los números",
+    "titulo": "PP + Vox + UPN:",
+    "destacado": "186 escaños, 10 por encima de la mayoría",
+    "fuente": "eldiario.es, Infobae, El Español (escrutinio provisional)"
+   }
+  }
+ ]
+}
