@@ -11,6 +11,7 @@ import '@fontsource/inter/900.css';
 import paises from '../public/paises.json';
 import palabras from './palabras.json';
 import {Avatar, Banner} from './branding.jsx';
+import {OrmuzCerrado, DUR as DUR_OC} from './ormuz-cerrado.jsx';
 
 // ---------- Identidad ----------
 const C = {
@@ -405,6 +406,7 @@ registerRoot(() => (
   <>
     <Composition id="Ormuz" component={Ormuz} durationInFrames={Math.round(DUR * FPS)} fps={FPS}
       width={W} height={H} defaultProps={{musica: true}} />
+    <Composition id="OrmuzCerrado" component={OrmuzCerrado} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
   </>
