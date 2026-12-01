@@ -2,9 +2,10 @@
 
 Fases: investigacion · guion · verificacion · render · revision · seo · programado · publicado.
 
-| Fecha | Carpeta | Formato | Tema | Fase |
-|---|---|---|---|---|
-| — | 2026-12-piloto-ormuz | Short | Estrecho de Ormuz | revision (piloto, voz provisional; no se publica) |
+| Fecha | Carpeta | Formato | Tema | Diseño | Fase |
+|---|---|---|---|---|---|
+| — | 2026-12-piloto-ormuz | Short | Estrecho de Ormuz (datos 2024) | noche | descartado: no menciona el cierre |
+| 01/12/2026 | 2026-12-ormuz-bloqueado | Short | Ormuz, bloqueado | noche | subido en privado: https://youtu.be/a_JMFW2Polg |
 
 ## Catálogo de temas que no caducan (ideas)
 

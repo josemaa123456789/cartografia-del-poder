@@ -50,6 +50,20 @@ Dependencias: `ffmpeg`, `espeak-ng` y `pip install matplotlib geopandas pillow k
 Voz por defecto: Kokoro (neuronal, gratuita, se ejecuta en local; voces `em_alex` y `ef_dora`, elegibles con `KOKORO_VOZ`). Para una voz de calidad profesional: `TTS_PROVEEDOR=elevenlabs` u `openai` con su clave.
 Los mapas usan Natural Earth (dominio público).
 
+## Diseños (temas)
+
+La plantilla (`remotion/src/comun.jsx`) tiene cinco diseños con su propia paleta y tipografía. Se elige uno por vídeo con la propiedad `tema`:
+
+| Tema | Aspecto | Tipografía | Encaja con |
+|---|---|---|---|
+| `noche` | Azul noche y oro | Inter | Energía, economía, comercio |
+| `brasa` | Carbón y naranja | Oswald + Inter | Guerras y conflictos |
+| `radar` | Negro y verde radar | Space Grotesk | Defensa, OTAN, ejércitos |
+| `glaciar` | Azul hielo y cian | Montserrat | Ártico, Rusia, recursos fríos |
+| `papel` | Atlas antiguo: papel y tinta roja | Playfair Display + Inter | Historia, fronteras, tratados |
+
+**Norma:** dos vídeos seguidos nunca llevan el mismo tema, y un Short y el vídeo largo de la misma semana tampoco. Se elige por el tema del vídeo según la tabla y, si coincide con el anterior, se toma el siguiente que encaje. El tema usado se anota en `CALENDARIO.md`.
+
 ## Subida a YouTube
 
 1. El vídeo final y la miniatura se dejan en un enlace de descarga directa (almacén de Creative Claw).

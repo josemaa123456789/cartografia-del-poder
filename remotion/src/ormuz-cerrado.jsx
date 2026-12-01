@@ -1,7 +1,7 @@
 // Vídeo 1: «Ormuz, bloqueado» (Short, diciembre de 2026)
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, interpolate, Easing} from 'remotion';
-import {C, FONT, FPS, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, ventana, sube} from './comun.jsx';
+import {C as C0, FPS, TemaProvider, useTema, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, ventana, sube} from './comun.jsx';
 import palabras from './palabras-cerrado.json';
 
 export const OFFSET = 0.5;
@@ -43,36 +43,41 @@ const ETIQUETAS = [
 ];
 
 const LINEAS = [
-  {pts: [[56.33, 26.4], [56.47, 27.08]], a: 2.6, b: 17.4, dibujo: [2.6, 3.3], color: C.rojo, ancho: 12},
-  {pts: FLUJO, a: 13.0, b: 17.4, color: C.gris, particulas: {n: 3, vel: 0.04}},
+  {pts: [[56.33, 26.4], [56.47, 27.08]], a: 2.6, b: 17.4, dibujo: [2.6, 3.3], color: 'ROJO', ancho: 12},
+  {pts: FLUJO, a: 13.0, b: 17.4, color: 'GRIS', particulas: {n: 3, vel: 0.04}},
   {pts: FLUJO, a: 18.2, b: 24.0, particulas: {n: 16, vel: 0.12}},
   {pts: RUTA_ASIA, a: 18.6, b: 24.0, dibujo: [19.2, 23.0]},
   {pts: OLEO_SAU, a: 26.4, b: 32.2, dibujo: [26.6, 28.2], ancho: 7},
   {pts: OLEO_EAU, a: 28.2, b: 32.2, dibujo: [28.3, 29.6], ancho: 7},
-  {pts: [[55.7, 26.38], [56.3, 26.08], [56.75, 25.92], [57.3, 25.5]], a: 45.3, b: 48.4, color: C.rojo, discontinua: true, ancho: 7},
+  {pts: [[55.7, 26.38], [56.3, 26.08], [56.75, 25.92], [57.3, 25.5]], a: 45.3, b: 48.4, color: 'ROJO', discontinua: true, ancho: 7},
   {pts: RUTA_ASIA, a: 50.0, b: 54.0, dibujo: [50.2, 52.4]},
   {pts: RUTA_EUROPA, a: 50.4, b: 54.0, dibujo: [50.6, 52.8]},
 ];
 
 const MARCADORES = [
-  {p: ORMUZ, a: 1.0, b: 12.3}, {p: ORMUZ, a: 12.9, b: 17.4, color: C.rojo},
-  {p: ORMUZ, a: 32.9, b: 41.3}, {p: ORMUZ, a: 49.6, b: 54.0, color: C.rojo},
-  {p: [56.55, 26.1], a: 44.45, b: 48.4, tipo: 'explosion', color: C.rojo},
-  {p: [56.9, 25.86], a: 44.95, b: 48.4, tipo: 'explosion', color: C.rojo},
+  {p: ORMUZ, a: 1.0, b: 12.3}, {p: ORMUZ, a: 12.9, b: 17.4, color: 'ROJO'},
+  {p: ORMUZ, a: 32.9, b: 41.3}, {p: ORMUZ, a: 49.6, b: 54.0, color: 'ROJO'},
+  {p: [56.55, 26.1], a: 44.45, b: 48.4, tipo: 'explosion', color: 'ROJO'},
+  {p: [56.9, 25.86], a: 44.95, b: 48.4, tipo: 'explosion', color: 'ROJO'},
 ];
 
 const ATENUAR = [[32.7, 41.3, 0.5], [54.0, 70, 0.6]];
 
 // ---------- Tarjetas ----------
-const Fila = ({t, a, fecha, texto, rojo}) => (
+const Fila = ({t, a, fecha, texto, rojo}) => {
+  const C = useTema(); const FONT = C.font;
+  return (
   <div style={{display: 'flex', gap: 26, alignItems: 'baseline', marginTop: 22, opacity: ventana(t, a, 99, 0.3),
     transform: `translateX(${(1 - sube(t, a, a + 0.35)) * -30}px)`}}>
     <div style={{fontSize: 34, fontWeight: 900, color: rojo ? C.rojo : C.oro, minWidth: 170}}>{fecha}</div>
     <div style={{fontSize: 38, fontWeight: 700, lineHeight: 1.2}}>{texto}</div>
   </div>
-);
+  );
+};
 
-const Cronologia = ({t}) => (
+const Cronologia = ({t}) => {
+  const C = useTema(); const FONT = C.font;
+  return (
   <Tarjeta t={t} a={8.0} b={17.5} offset={OFFSET} y={1000}>
     <div style={{fontSize: 30, fontWeight: 600, color: C.gris, letterSpacing: 4}}>CRONOLOGÍA 2026</div>
     <Fila t={t} a={8.1} fecha="28 FEB" texto="Ataques de EE. UU. e Israel contra Irán" />
@@ -80,9 +85,11 @@ const Cronologia = ({t}) => (
     <Fila t={t} a={12.6} fecha="8 ABR" texto="Alto el fuego" />
     <Fila t={t} a={14.8} fecha="HOY" texto="Tráfico muy por debajo de lo normal" rojo />
   </Tarjeta>
-);
+  );
+};
 
 const Antes = ({t}) => {
+  const C = useTema(); const FONT = C.font;
   const v = interpolate(t, [20.2, 21.6], [0, 20], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   return (
     <Tarjeta t={t} a={17.9} b={24.1} offset={OFFSET} y={1000}>
@@ -98,13 +105,14 @@ const Antes = ({t}) => {
 };
 
 const Desvio = ({t}) => {
+  const C = useTema(); const FONT = C.font;
   const a = sube(t, 30.3, 31.8);
   const barra = (lbl, val, color, k) => (
     <div style={{marginTop: 24}}>
       <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 38, fontWeight: 700}}>
         <span>{lbl}</span><span style={{color}}>{(val * k).toFixed(val < 10 ? 1 : 0).replace('.', ',')} M</span>
       </div>
-      <div style={{height: 42, background: '#1d3147', borderRadius: 12, marginTop: 10}}>
+      <div style={{height: 42, background: C.barra, borderRadius: 12, marginTop: 10}}>
         <div style={{width: `${(val / 20) * 100 * k}%`, height: '100%', background: color, borderRadius: 12}} />
       </div>
     </div>
@@ -112,7 +120,7 @@ const Desvio = ({t}) => {
   return (
     <Tarjeta t={t} a={28.9} b={32.3} offset={OFFSET} y={1040}>
       <div style={{fontSize: 30, fontWeight: 600, color: C.gris, letterSpacing: 3}}>MILLONES DE BARRILES AL DÍA</div>
-      {barra('Por Ormuz (antes)', 20, '#5c7fa3', 1)}
+      {barra('Por Ormuz (antes)', 20, C.barraB, 1)}
       {barra('Oleoductos de desvío', 2.6, C.oro, a)}
       <div style={{fontSize: 24, color: C.gris, marginTop: 20}}>Fuente: EIA (2025)</div>
     </Tarjeta>
@@ -120,6 +128,7 @@ const Desvio = ({t}) => {
 };
 
 const Propuesta = ({t}) => {
+  const C = useTema(); const FONT = C.font;
   const sello = sube(t, 39.3, 39.6, Easing.out(Easing.back(2.5)));
   return (
     <Tarjeta t={t} a={32.5} b={41.4} offset={OFFSET} y={520}>
@@ -130,12 +139,14 @@ const Propuesta = ({t}) => {
       <div style={{fontSize: 40, fontWeight: 700, marginTop: 10, opacity: ventana(t, 37.4, 99, 0.3)}}>▸ descongela sus activos</div>
       <div style={{position: 'absolute', right: 40, bottom: -40, transform: `rotate(-8deg) scale(${sello})`, opacity: sello,
         border: `6px solid ${C.rojo}`, color: C.rojo, fontSize: 54, fontWeight: 900, padding: '10px 26px', borderRadius: 14,
-        background: 'rgba(8,18,29,0.9)', letterSpacing: 3}}>SIN ACUERDO</div>
+        background: C.tarjeta, letterSpacing: 3}}>SIN ACUERDO</div>
     </Tarjeta>
   );
 };
 
-const Minas = ({t}) => (
+const Minas = ({t}) => {
+  const C = useTema(); const FONT = C.font;
+  return (
   <Tarjeta t={t} a={41.8} b={48.5} offset={OFFSET} y={1190}>
     <div style={{fontSize: 30, fontWeight: 600, color: C.gris, letterSpacing: 4}}>30 DE NOVIEMBRE</div>
     <div style={{fontSize: 48, fontWeight: 900, marginTop: 10, lineHeight: 1.15}}>
@@ -143,9 +154,11 @@ const Minas = ({t}) => (
     </div>
     <div style={{fontSize: 24, color: C.gris, marginTop: 18}}>Fuente: Reuters · ubicación en el mapa aproximada</div>
   </Tarjeta>
-);
+  );
+};
 
 const Gancho = ({t}) => {
+  const C = useTema(); const FONT = C.font;
   const k = ventana(t, 0.1, 7.7, 0.35);
   if (k <= 0) return null;
   const linea = (txt, a, estilo) => {
@@ -155,18 +168,22 @@ const Gancho = ({t}) => {
   return (
     <div style={{position: 'absolute', top: 230, width: '100%', textAlign: 'center', fontFamily: FONT, opacity: k}}>
       {linea('DESDE EL 28 DE FEBRERO', 0.4, {fontSize: 46, fontWeight: 800, color: C.texto, letterSpacing: 4})}
-      {linea('ORMUZ', 1.8, {fontSize: 150, fontWeight: 900, color: C.texto, lineHeight: 1.05})}
+      {linea('ORMUZ', 1.8, {fontSize: 150, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.texto, lineHeight: 1.05})}
       {linea('BLOQUEADO', 2.65, {fontSize: 110, fontWeight: 900, color: C.rojo, lineHeight: 1.05})}
     </div>
   );
 };
 
-export const OrmuzCerrado = () => {
+const Contenido = () => {
+  const C = useTema();
+  const col = (x) => (x === 'ROJO' ? C.rojo : x === 'GRIS' ? C.gris : x);
+  const lineas = LINEAS.map((l) => ({...l, color: col(l.color)}));
+  const marcadores = MARCADORES.map((m) => ({...m, color: col(m.color)}));
   const frame = useCurrentFrame();
   const t = frame / FPS - OFFSET;
   return (
     <AbsoluteFill style={{background: C.fondo}}>
-      <Mapa t={t} cam={CAM} resalte={RESALTE} etiquetas={ETIQUETAS} lineas={LINEAS} marcadores={MARCADORES} atenuar={ATENUAR} />
+      <Mapa t={t} cam={CAM} resalte={RESALTE} etiquetas={ETIQUETAS} lineas={lineas} marcadores={marcadores} atenuar={ATENUAR} />
       <Gancho t={t} />
       <Cronologia t={t} />
       <Antes t={t} />
@@ -182,3 +199,5 @@ export const OrmuzCerrado = () => {
     </AbsoluteFill>
   );
 };
+
+export const OrmuzCerrado = ({tema = 'noche'}) => <TemaProvider tema={tema}><Contenido /></TemaProvider>;

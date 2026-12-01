@@ -10,7 +10,7 @@ Argumentos: `<tema> [short|largo]` (por defecto, short). Sin tema, lo elige `cp-
 2. `cp-investigador`: `dossier.md`.
 3. `cp-guionista`: `guion.json`.
 4. `cp-verificador`: si hay ✎ o ✖, vuelve al paso 3 (máximo dos vueltas; si no, bloqueo en la ficha).
-5. `python3 pipeline/producir.py videos/<carpeta>/guion.json`.
+5. Montaje con Remotion (`remotion/src/`, plantilla `comun.jsx`), eligiendo un **diseño distinto al del vídeo anterior** (tabla de diseños en README.md). Voz: ElevenLabs (voz de David Martín, `Nh2zY9kknu6z4pZy6FhD`). Música: una pista de `musica/` distinta a la del vídeo anterior.
 6. `cp-visual`: revisa los fotogramas y repite el render si cambia algo.
 7. `cp-seo`: `publicacion.md`.
 8. Subida en privado con publicación a las 24 h (cuando la API de YouTube esté autorizada). Hasta entonces, deja el vídeo en fase «revision».
