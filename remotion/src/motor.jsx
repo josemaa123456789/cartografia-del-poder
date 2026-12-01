@@ -29,12 +29,13 @@ export function duracion(guion, palabras) {
   return fin + OFFSET + (guion.formato === 'largo' ? 12 : 3.4);
 }
 
-function camaraDe(escenas) {
+function camaraDe(escenas, horizontal) {
   const cam = [];
   let prev = null;
   escenas.forEach((e) => {
     if (!e.cam) return;
-    const [lon, lat, ancho] = e.cam;
+    const [lon0, lat, ancho] = e.cam;
+    const lon = horizontal && e.tarjeta ? lon0 + ancho * 0.2 : lon0;   // deja sitio al panel lateral
     const dur = e.z - e.s;
     if (prev) cam.push([e.s - 0.3, ...prev]);
     const tr = Math.min(1.4, Math.max(0.6, dur * 0.35));
@@ -48,6 +49,12 @@ function camaraDe(escenas) {
   return cam;
 }
 
+function mix(a, b, k) {
+  const h = (x) => [1, 3, 5].map((i) => parseInt(x.slice(i, i + 2), 16));
+  const [pa, pb] = [h(a), h(b)];
+  return '#' + pa.map((v, i) => Math.round(v + (pb[i] - v) * k).toString(16).padStart(2, '0')).join('');
+}
+
 function capas(plan, C) {
   const {escenas, finDe} = plan;
   const col = (x) => ({rojo: C.rojo, oro: C.oro, gris: C.gris}[x] || x);
@@ -55,7 +62,7 @@ function capas(plan, C) {
   escenas.forEach((e, i) => {
     const a = e.s, b = finDe(i, e.hasta || 0);
     Object.entries(e.resalte || {}).forEach(([iso, c]) => {
-      (resalte[iso] = resalte[iso] || []).push([a - 0.2, b, c === 'rojo' ? '#7a2e33' : c === 'oro' ? '#6b5418' : undefined]);
+      (resalte[iso] = resalte[iso] || []).push([a - 0.2, b, c === 'rojo' ? mix(C.tierra, C.rojo, 0.45) : c === 'oro' ? mix(C.tierra, C.oro, 0.32) : undefined]);
     });
     (e.etiquetas || []).forEach((l, k) => etiquetas.push({
       p: l.p, txt: l.txt, tam: l.tam || 36, a: a + 0.3 + k * 0.25, b: finDe(i, l.hasta ?? e.hasta ?? 0),
@@ -89,7 +96,8 @@ function TarjetaEscena({t, e, b}) {
   const d = e.tarjeta; const a = e.s + 0.3;
   const {width, height} = useVideoConfig();
   const horizontal = width > height;
-  const y = d.posicion === 'arriba' ? 520 : 1000;
+  const alta = d.tipo === 'hemiciclo' || (d.tipo === 'barras' && d.datos.length > 3) || ((d.tipo === 'lista' || d.tipo === 'cronologia') && (d.items || d.filas).length > 3);
+  const y = d.posicion === 'arriba' || (alta && d.posicion !== 'abajo') ? 460 : 1000;
   const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} {...props} />;
   const fmt = (v, dec) => v.toFixed(dec).replace('.', ',');
   if (d.tipo === 'cifra') {
@@ -207,7 +215,7 @@ function Contenido({guion, palabras, id}) {
   const t = frame / FPS - OFFSET;
   const plan = planificar(guion, palabras);
   const {escenas, fin, finDe} = plan;
-  const cam = camaraDe(escenas);
+  const cam = camaraDe(escenas, horizontal);
   const c = capas(plan, C);
   const bloques = bloquesSubtitulos(palabras, horizontal ? 6 : 3);
   const largo = guion.formato === 'largo';

@@ -245,7 +245,7 @@ export const Subtitulos = ({t, bloques, fin}) => {
   const b = bloques[i];
   const ent = interpolate(t, [b.a - 0.05, b.a + 0.12], [0, 1], CL);
   return (
-    <div style={{position: 'absolute', top: horizontal ? H - 190 : 1500, width: '100%', textAlign: 'center', fontFamily: C.font,
+    <div style={{position: 'absolute', top: horizontal ? H - 190 : 1500, left: 0, width: horizontal ? W - 900 : '100%', textAlign: 'center', fontFamily: C.font,
       transform: `translateY(${(1 - ent) * 14}px)`, opacity: ent}}>
       {b.ps.map((p, j) => {
         const activa = t >= p.s - 0.03;
