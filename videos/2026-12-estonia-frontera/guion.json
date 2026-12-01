@@ -1,64 +1,256 @@
 {
-  "formato": "short",
-  "tema": "radar",
-  "musica": "Silent_Partner_-_Ether.mp3",
-  "cierre": "Datos: France 24, Washington Post, Defense News, Al Jazeera · Mapas: Natural Earth · Producido con IA",
-  "gancho": [
-    {"txt": "ESTONIA", "estilo": "pequeno", "a": 0.1},
-    {"txt": "CIERRA SU FRONTERA", "estilo": "alerta", "a": 0.9},
-    {"txt": "CON RUSIA", "estilo": "grande", "a": 2.6}
-  ],
-  "escenas": [
+ "formato": "short",
+ "tema": "radar",
+ "musica": "Silent_Partner_-_Ether.mp3",
+ "cierre": "Datos: France 24, Washington Post, Defense News, Al Jazeera · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "ESTONIA",
+   "estilo": "pequeno",
+   "a": 0.1
+  },
+  {
+   "txt": "CIERRA SU FRONTERA",
+   "estilo": "alerta",
+   "a": 0.9
+  },
+  {
+   "txt": "CON RUSIA",
+   "estilo": "grande",
+   "a": 2.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "Estonia ha cerrado todos sus pasos fronterizos por carretera con Rusia. Y no hay fecha para reabrirlos.",
+   "cam": [
+    29,
+    58.6,
+    16
+   ],
+   "resalte": {
+    "EST": "oro",
+    "RUS": "rojo"
+   }
+  },
+  {
+   "texto": "Son cuatro: Narva, Luhamaa, Koidula y Saatse. Solo siguen pasando los trenes de mercancías, con controles estrictos.",
+   "cam": [
+    27.6,
+    58.45,
+    4.2
+   ],
+   "resalte": {
+    "EST": "oro",
+    "RUS": "rojo"
+   },
+   "marcadores": [
     {
-      "texto": "Estonia ha cerrado todos sus pasos fronterizos por carretera con Rusia. Y no hay fecha para reabrirlos.",
-      "cam": [29, 58.6, 16],
-      "resalte": {"EST": "oro", "RUS": "rojo"}
+     "p": [
+      28.19,
+      59.38
+     ],
+     "color": "rojo"
     },
     {
-      "texto": "Son cuatro: Narva, Luhamaa, Koidula y Saatse. Solo siguen pasando los trenes de mercancías, con controles estrictos.",
-      "cam": [27.6, 58.45, 4.2],
-      "resalte": {"EST": "oro"},
-      "lineas": [{"pts": [[28.05, 59.46], [28.18, 59.3], [27.95, 59.0], [27.7, 58.7], [27.55, 58.3], [27.5, 57.95], [27.75, 57.8], [27.35, 57.53]], "estilo": "frontera", "color": "rojo"}],
-      "marcadores": [
-        {"p": [28.19, 59.38], "color": "rojo"}, {"p": [27.35, 57.62], "color": "rojo"},
-        {"p": [27.85, 57.83], "color": "rojo"}, {"p": [27.72, 57.73], "color": "rojo"}
-      ],
-      "etiquetas": [
-        {"p": [27.55, 59.42], "txt": "Narva", "tam": 34},
-        {"p": [26.95, 57.62], "txt": "Luhamaa", "tam": 30},
-        {"p": [28.55, 57.95], "txt": "Koidula", "tam": 30},
-        {"p": [28.35, 57.65], "txt": "Saatse", "tam": 30},
-        {"p": [26.4, 58.65], "txt": "ESTONIA", "tam": 40, "estilo": "oro"},
-        {"p": [29.0, 58.75], "txt": "RUSIA", "tam": 40, "estilo": "rojo"}
-      ]
+     "p": [
+      27.35,
+      57.62
+     ],
+     "color": "rojo"
     },
     {
-      "texto": "¿Por qué? El servicio de seguridad estonio atribuye a Rusia un incendio provocado en agosto contra una empresa de defensa de Tallin, que fabrica vehículos militares para Ucrania.",
-      "cam": [24.9, 59.2, 5],
-      "marcadores": [{"p": [24.75, 59.44], "tipo": "explosion", "color": "rojo"}],
-      "etiquetas": [{"p": [24.75, 59.72], "txt": "Tallin", "tam": 38}],
-      "hasta": 1,
-      "tarjeta": {"tipo": "cronologia", "titulo": "Según la seguridad estonia (KAPO)", "hasta": 1,
-        "filas": [["AGOSTO", "Incendio provocado contra una empresa de defensa en Tallin"], ["NOVIEMBRE", "Intento de ataque contra un fabricante de drones"], ["1 DIC", "Cierre de los pasos por carretera"]],
-        "fuente": "France 24, The Washington Post"}
+     "p": [
+      27.85,
+      57.83
+     ],
+     "color": "rojo"
     },
     {
-      "texto": "En noviembre hubo otro intento de ataque, esta vez contra un fabricante estonio de drones. Y el Gobierno decidió cerrar.",
-      "cam": [25.6, 58.9, 7]
-    },
-    {
-      "texto": "La frontera pasa por Narva, una ciudad de mayoría rusohablante cuyas autoridades se oponen al cierre. Al otro lado del río está Ivangorod, ya en Rusia.",
-      "cam": [28.2, 59.35, 2.6],
-      "resalte": {"EST": "oro", "RUS": "rojo"},
-      "marcadores": [{"p": [28.19, 59.38]}],
-      "etiquetas": [{"p": [27.85, 59.47], "txt": "NARVA", "tam": 42, "estilo": "oro"}, {"p": [28.6, 59.47], "txt": "IVANGOROD", "tam": 38, "estilo": "rojo"}],
-      "tarjeta": {"tipo": "texto", "antetitulo": "Narva", "titulo": "Ciudad de mayoría rusohablante:", "destacado": "sus autoridades piden excepciones para los vecinos", "fuente": "Al Jazeera, Defense News"}
-    },
-    {
-      "texto": "El Gobierno revisará el cierre en junio. Las fuentes, en la descripción.",
-      "cam": [27, 57.5, 22],
-      "resalte": {"EST": "oro", "RUS": "rojo"},
-      "marcadores": [{"p": [28.19, 59.38], "color": "rojo"}]
+     "p": [
+      27.72,
+      57.73
+     ],
+     "color": "rojo"
     }
-  ]
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      27.55,
+      59.42
+     ],
+     "txt": "Narva",
+     "tam": 34
+    },
+    {
+     "p": [
+      26.95,
+      57.62
+     ],
+     "txt": "Luhamaa",
+     "tam": 30
+    },
+    {
+     "p": [
+      28.55,
+      57.95
+     ],
+     "txt": "Koidula",
+     "tam": 30
+    },
+    {
+     "p": [
+      28.35,
+      57.65
+     ],
+     "txt": "Saatse",
+     "tam": 30
+    },
+    {
+     "p": [
+      26.4,
+      58.65
+     ],
+     "txt": "ESTONIA",
+     "tam": 40,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      29.0,
+      58.75
+     ],
+     "txt": "RUSIA",
+     "tam": 40,
+     "estilo": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "¿Por qué? El servicio de seguridad estonio atribuye a Rusia un incendio provocado en agosto contra una empresa de defensa de Tallin, que fabrica vehículos militares para Ucrania.",
+   "cam": [
+    24.9,
+    59.2,
+    5
+   ],
+   "marcadores": [
+    {
+     "p": [
+      24.75,
+      59.44
+     ],
+     "tipo": "explosion",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      24.75,
+      59.72
+     ],
+     "txt": "Tallin",
+     "tam": 38
+    }
+   ],
+   "hasta": 1,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Según la seguridad estonia (KAPO)",
+    "hasta": 1,
+    "filas": [
+     [
+      "AGOSTO",
+      "Incendio provocado contra una empresa de defensa en Tallin"
+     ],
+     [
+      "NOVIEMBRE",
+      "Intento de ataque contra un fabricante de drones"
+     ],
+     [
+      "1 DIC",
+      "Cierre de los pasos por carretera"
+     ]
+    ],
+    "fuente": "France 24, The Washington Post"
+   }
+  },
+  {
+   "texto": "En noviembre hubo otro intento de ataque, esta vez contra un fabricante estonio de drones. Y el Gobierno decidió cerrar.",
+   "cam": [
+    25.6,
+    58.9,
+    7
+   ]
+  },
+  {
+   "texto": "La frontera pasa por Narva, una ciudad de mayoría rusohablante cuyas autoridades se oponen al cierre. Al otro lado del río está Ivangorod, ya en Rusia.",
+   "cam": [
+    28.2,
+    59.35,
+    2.6
+   ],
+   "resalte": {
+    "EST": "oro",
+    "RUS": "rojo"
+   },
+   "marcadores": [
+    {
+     "p": [
+      28.19,
+      59.38
+     ]
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      27.85,
+      59.47
+     ],
+     "txt": "NARVA",
+     "tam": 42,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      28.6,
+      59.47
+     ],
+     "txt": "IVANGOROD",
+     "tam": 38,
+     "estilo": "rojo"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Narva",
+    "titulo": "Ciudad de mayoría rusohablante:",
+    "destacado": "sus autoridades piden excepciones para los vecinos",
+    "fuente": "Al Jazeera, Defense News"
+   }
+  },
+  {
+   "texto": "El Gobierno revisará el cierre en junio. Las fuentes, en la descripción.",
+   "cam": [
+    27,
+    57.5,
+    22
+   ],
+   "resalte": {
+    "EST": "oro",
+    "RUS": "rojo"
+   },
+   "marcadores": [
+    {
+     "p": [
+      28.19,
+      59.38
+     ],
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
 }

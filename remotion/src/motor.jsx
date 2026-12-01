@@ -55,7 +55,7 @@ function capas(plan, C) {
   escenas.forEach((e, i) => {
     const a = e.s, b = finDe(i, e.hasta || 0);
     Object.entries(e.resalte || {}).forEach(([iso, c]) => {
-      resalte[iso] = [a - 0.2, b, c === 'rojo' ? '#7a2e33' : c === 'oro' ? '#6b5418' : undefined];
+      (resalte[iso] = resalte[iso] || []).push([a - 0.2, b, c === 'rojo' ? '#7a2e33' : c === 'oro' ? '#6b5418' : undefined]);
     });
     (e.etiquetas || []).forEach((l, k) => etiquetas.push({
       p: l.p, txt: l.txt, tam: l.tam || 36, a: a + 0.3 + k * 0.25, b: finDe(i, l.hasta ?? e.hasta ?? 0),

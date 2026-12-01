@@ -126,8 +126,11 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
       <rect width={W} height={H} fill={C.mar} />
       <path d={camino(geoGraticule10())} fill="none" stroke={C.grat} strokeWidth={1} />
       {paises.features.map((f, i) => {
-        const r = resalte[f.properties.iso];
-        const k = r ? ventana(t, r[0], r[1], 0.6) : 0;
+        // resalte: [desde, hasta, color] o lista de ventanas [[desde, hasta, color], ...]
+        const rr = resalte[f.properties.iso];
+        const ws = rr ? (Array.isArray(rr[0]) ? rr : [rr]) : [];
+        let k = 0, r = null;
+        ws.forEach((w) => { const kk = ventana(t, w[0], w[1], 0.6); if (kk > k) { k = kk; r = w; } });
         return <path key={i} d={camino(f)} fill={k > 0 ? mezcla(C.tierra, r[2] || C.resalte, k) : C.tierra}
           stroke={k > 0.01 ? mezcla(C.borde, '#9cc3e8', k) : C.borde} strokeWidth={k > 0.01 ? 1.2 + k * 1.6 : 1} />;
       })}
@@ -237,7 +240,7 @@ export const Subtitulos = ({t, bloques, fin}) => {
         const pop = interpolate(t, [p.s - 0.03, p.s + 0.12], [1.12, 1], CL);
         return (
           <span key={j} style={{
-            display: 'inline-block', margin: horizontal ? '0 9px' : '0 12px', fontSize: horizontal ? 56 : 76, fontWeight: C.pesoTitulo, fontFamily: C.titulo, textTransform: C.mayus ? 'uppercase' : 'none',
+            display: 'inline-block', margin: horizontal ? '0 11px' : '0 16px', fontSize: horizontal ? 56 : 76, fontWeight: C.pesoTitulo, fontFamily: C.titulo, textTransform: C.mayus ? 'uppercase' : 'none',
             color: activa ? (t <= p.e + 0.08 ? C.oro : C.texto) : C.gris, transform: `scale(${activa ? pop : 1})`,
             textShadow: `0 0 30px ${C.trazo}`, WebkitTextStroke: `2px ${C.trazo}`, paintOrder: 'stroke fill',
           }}>{p.v.replace(/[.,:]$/, '')}</span>
