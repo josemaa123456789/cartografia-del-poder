@@ -1,0 +1,38 @@
+name: Subir a YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      carpeta:
+        description: "Carpeta del vídeo (p. ej. videos/2026-12-piloto-ormuz)"
+        required: true
+      release:
+        description: "Etiqueta de la release que contiene video.mp4 (y miniatura.png)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependencias
+        run: pip install google-api-python-client==2.151.0 google-auth==2.36.0
+      - name: Descargar el vídeo de la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p entrega
+          gh release download "${{ inputs.release }}" --dir entrega --repo "${{ github.repository }}"
+          ls -la entrega
+      - name: Subir
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/subir_youtube.py "${{ inputs.carpeta }}" entrega/video.mp4 entrega/miniatura.png

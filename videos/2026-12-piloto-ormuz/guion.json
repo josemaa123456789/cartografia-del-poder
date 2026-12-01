@@ -1,0 +1,173 @@
+{
+ "titulo": "Ormuz: el estrecho por el que pasa uno de cada cinco barriles",
+ "formato": "short",
+ "escenas": [
+  {
+   "narracion": "Por este estrecho pasa el equivalente a uno de cada cinco barriles de petróleo que consume el mundo.",
+   "visual": {
+    "tipo": "mapa",
+    "resaltar": [
+     "IRN",
+     "OMN"
+    ],
+    "puntos": [
+     {
+      "lon": 56.4,
+      "lat": 26.5
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": 54,
+      "lat": 32.5,
+      "texto": "IRÁN"
+     },
+     {
+      "lon": 46.5,
+      "lat": 22,
+      "texto": "ARABIA\nSAUDÍ"
+     },
+     {
+      "lon": 57.5,
+      "lat": 20,
+      "texto": "OMÁN"
+     },
+     {
+      "lon": 51,
+      "lat": 27.6,
+      "texto": "Golfo\nPérsico",
+      "tam": 20
+     }
+    ],
+    "centro": [
+     54,
+     26
+    ],
+    "ancho": 20
+   }
+  },
+  {
+   "narracion": "Es el estrecho de Ormuz, entre Irán y la península omaní de Musandam. Une el golfo Pérsico con el golfo de Omán y el mar Arábigo.",
+   "visual": {
+    "tipo": "mapa",
+    "resaltar": [
+     "IRN",
+     "OMN"
+    ],
+    "puntos": [
+     {
+      "lon": 56.4,
+      "lat": 26.5
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": 57.3,
+      "lat": 28.6,
+      "texto": "IRÁN"
+     },
+     {
+      "lon": 55.2,
+      "lat": 26.9,
+      "texto": "Golfo\nPérsico",
+      "tam": 22
+     },
+     {
+      "lon": 57.9,
+      "lat": 25.2,
+      "texto": "ESTRECHO\nDE ORMUZ",
+      "color": "#e0a526",
+      "tam": 24
+     },
+     {
+      "lon": 56.6,
+      "lat": 22.8,
+      "texto": "OMÁN"
+     }
+    ],
+    "centro": [
+     56.4,
+     26.4
+    ],
+    "ancho": 6
+   }
+  },
+  {
+   "narracion": "En dos mil veinticuatro lo cruzaron de media unos veinte millones de barriles al día, según la Administración de Información Energética de Estados Unidos.",
+   "visual": {
+    "tipo": "cifra",
+    "cifra": "20 M",
+    "unidad": "barriles de petróleo al día (media de 2024)",
+    "fuente": "EIA (2025)"
+   }
+  },
+  {
+   "narracion": "Y casi todo va a Asia: el ochenta y cuatro por ciento del crudo que sale por Ormuz tiene como destino mercados asiáticos.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Destino del crudo que cruzó Ormuz en 2024",
+    "sufijo": " %",
+    "datos": [
+     {
+      "etiqueta": "Asia",
+      "valor": 84,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Resto",
+      "valor": 16
+     }
+    ],
+    "fuente": "EIA (2025)"
+   }
+  },
+  {
+   "narracion": "¿Hay alternativa? Los oleoductos de Arabia Saudí y Emiratos podrían desviar unos dos coma seis millones de barriles diarios. Ni la séptima parte.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Millones de barriles al día",
+    "sufijo": "",
+    "datos": [
+     {
+      "etiqueta": "Por Ormuz",
+      "valor": 20
+     },
+     {
+      "etiqueta": "Desvío posible",
+      "valor": 2.6,
+      "destacar": true
+     }
+    ],
+    "fuente": "EIA (2025)"
+   }
+  },
+  {
+   "narracion": "Por eso, cada vez que hay tensión en el Golfo, el mundo entero mira a Ormuz. Las fuentes, en la descripción.",
+   "visual": {
+    "tipo": "titulo",
+    "texto": "El mundo mira a Ormuz"
+   }
+  }
+ ],
+ "miniatura": {
+  "texto": "1 de cada 5 barriles",
+  "visual": {
+   "tipo": "mapa",
+   "resaltar": [
+    "IRN",
+    "OMN"
+   ],
+   "puntos": [
+    {
+     "lon": 56.4,
+     "lat": 26.5
+    }
+   ],
+   "centro": [
+    55,
+    26.5
+   ],
+   "ancho": 16
+  }
+ }
+}

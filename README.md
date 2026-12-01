@@ -1,0 +1,75 @@
+# Cartografía del Poder
+
+Canal de YouTube de geopolítica explicada con mapas y datos, en español. **Lo produce entero un equipo de agentes de IA**: tema, investigación, guion, verificación, voz sintética, mapas, montaje, miniatura, descripción y subida. Sin cara ni voz de ninguna persona.
+
+
+## Línea editorial
+
+- **Qué:** conflictos, alianzas, fronteras, rutas comerciales, estrechos, recursos (energía, minerales críticos, agua, cables submarinos) y la historia que los explica.
+- **Cómo:** un mapa o un dato por idea; tono sereno de documental; dos lecturas cuando el tema esté en disputa; nada de sensacionalismo, partidismo ni política interna de partidos.
+- **Para quién:** público hispanohablante de España y América Latina, curioso y no especialista.
+- **Transparencia:** la descripción del canal y la de cada vídeo dicen que está producido con IA y enlazan todas las fuentes.
+
+## Formatos
+
+| Formato | Duración | Ritmo |
+|---|---|---|
+| Vídeo largo | 8-12 min, 16:9 | 1 por semana (sábado) |
+| Short | 45-60 s, 9:16 | 3 por semana (lunes, miércoles, viernes), sacados del largo o independientes |
+| Especial «Estrechos» | 6-10 min | 1 al mes: rutas y cuellos de botella |
+
+## El equipo (`.claude/agents/`)
+
+| Agente | Papel |
+|---|---|
+| `cp-productor` | Elige temas (actualidad + catálogo que no caduca), mantiene `CALENDARIO.md` y abre cada vídeo |
+| `cp-investigador` | Dossier de fuentes primarias y cifras para cada tema |
+| `cp-guionista` | Escribe `guion.json` (narración + visual de cada escena) |
+| `cp-verificador` | Comprueba cada afirmación y bloquea el vídeo si algo no cuadra |
+| `cp-visual` | Revisa los fotogramas renderizados y corrige mapas, gráficos y miniatura |
+| `cp-seo` | Título, descripción con fuentes, capítulos, etiquetas |
+| `cp-comunidad` | Respuestas a comentarios y publicaciones de Comunidad |
+| `cp-analitica` | Informe semanal y ajustes del calendario |
+
+La skill `/nuevo-video <tema> [short|largo]` ejecuta toda la cadena.
+
+## Cadena de producción
+
+```
+productor → investigador → guionista → verificador ─✖→ guionista (máx. 2 vueltas)
+                                            │ ✔
+                       pipeline/producir.py (voz + mapas + montaje + miniatura)
+                                            │
+                              visual (revisa fotogramas) → seo
+                                            │
+                  subida programada en privado, se publica a las 24 h
+```
+
+`python3 pipeline/producir.py videos/<carpeta>/guion.json` genera `video.mp4` y `miniatura.png`.
+Dependencias: `ffmpeg`, `espeak-ng` y `pip install matplotlib geopandas pillow kokoro-onnx soundfile`.
+Voz por defecto: Kokoro (neuronal, gratuita, se ejecuta en local; voces `em_alex` y `ef_dora`, elegibles con `KOKORO_VOZ`). Para una voz de calidad profesional: `TTS_PROVEEDOR=elevenlabs` u `openai` con su clave.
+Los mapas usan Natural Earth (dominio público).
+
+## Subida a YouTube
+
+1. El vídeo final (`video.mp4`) y la miniatura se publican como *release* de GitHub con la etiqueta de la carpeta.
+2. Se lanza la acción **Subir a YouTube** (`.github/workflows/subir-youtube.yml`) con la carpeta y la etiqueta.
+3. `scripts/subir_youtube.py` lee `videos/<carpeta>/publicacion.json` y sube el vídeo con las credenciales guardadas como secretos del repositorio (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`).
+
+Hasta que el proyecto de Google Cloud pase la auditoría de la API de YouTube, todo lo subido queda en **privado**.
+
+## Salvaguardas
+
+1. **Ninguna cifra sin fuente.** Si el verificador no puede comprobarla, se quita.
+2. **Ventana de 24 h:** cada vídeo se sube como privado con publicación programada; el propietario puede pararlo sin hacer nada más.
+3. **Nada de imágenes realistas generadas** (caras, escenas, falsos vídeos): solo mapas, gráficos y rótulos.
+4. **Variedad real entre vídeos** (tema, estructura, mapas propios): la norma de YouTube sobre contenido no auténtico retira la monetización a los vídeos repetitivos o en serie.
+5. Etiqueta de contenido alterado o sintético de YouTube cuando proceda, y revisión de la ley europea de IA (art. 50) antes del lanzamiento.
+6. En periodos electorales de cualquier país, respetar las vedas de publicación de encuestas.
+
+## Lo que falta para lanzar (una sola vez)
+
+- [ ] Crear la cuenta de Google y el canal «Cartografía del Poder» (comprobar que el nombre y el identificador @ están libres).
+- [ ] Elegir voz: Kokoro (gratis) o un servicio de pago (ElevenLabs u OpenAI) si se quiere más naturalidad.
+- [ ] Autorizar la API de YouTube para la subida automática.
+- [ ] Repositorio propio para el canal y tareas programadas semanales.

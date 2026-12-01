@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Sube un vídeo de Cartografía del Poder a YouTube.
+
+Uso (lo ejecuta GitHub Actions):
+    python scripts/subir_youtube.py videos/<carpeta> ruta/al/video.mp4 [ruta/miniatura.png]
+
+Lee los metadatos de videos/<carpeta>/publicacion.json y las credenciales de las
+variables de entorno YT_CLIENT_ID, YT_CLIENT_SECRET y YT_REFRESH_TOKEN (secretos
+del repositorio; nunca se escriben en ningún archivo).
+"""
+import json, os, sys
+from datetime import datetime, timedelta, timezone
+
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+
+def credenciales():
+    c = Credentials(
+        token=None,
+        refresh_token=os.environ["YT_REFRESH_TOKEN"],
+        client_id=os.environ["YT_CLIENT_ID"],
+        client_secret=os.environ["YT_CLIENT_SECRET"],
+        token_uri="https://oauth2.googleapis.com/token",
+        scopes=["https://www.googleapis.com/auth/youtube.upload",
+                "https://www.googleapis.com/auth/youtube"],
+    )
+    return c
+
+
+def main(carpeta, video, miniatura=None):
+    meta = json.load(open(os.path.join(carpeta, "publicacion.json"), encoding="utf-8"))
+    yt = build("youtube", "v3", credentials=credenciales(), cache_discovery=False)
+
+    estado = {
+        "privacyStatus": "private",
+        "selfDeclaredMadeForKids": False,
+        "containsSyntheticMedia": True,   # etiqueta de contenido hecho con IA
+    }
+    horas = meta.get("publicar_en_horas")
+    if horas:  # programado: privado hasta la hora indicada
+        cuando = datetime.now(timezone.utc) + timedelta(hours=float(horas))
+        estado["publishAt"] = cuando.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    cuerpo = {
+        "snippet": {
+            "title": meta["titulo"][:100],
+            "description": meta["descripcion"][:5000],
+            "tags": meta.get("etiquetas", []),
+            "categoryId": str(meta.get("categoria", 27)),  # 27 = Educación
+            "defaultLanguage": "es",
+            "defaultAudioLanguage": "es",
+        },
+        "status": estado,
+    }
+    media = MediaFileUpload(video, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=cuerpo, media_body=media)
+    resp = None
+    while resp is None:
+        prog, resp = req.next_chunk()
+        if prog:
+            print(f"Subido {int(prog.progress() * 100)} %")
+    vid = resp["id"]
+    print(f"Vídeo subido: https://youtu.be/{vid}  (estado: {resp['status']['privacyStatus']})")
+
+    if miniatura and os.path.exists(miniatura) and meta.get("formato") != "short":
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(miniatura)).execute()
+            print("Miniatura puesta.")
+        except Exception as e:  # p. ej., canal sin verificar por teléfono
+            print(f"Aviso: no se pudo poner la miniatura: {e}")
+
+    lista = meta.get("lista_reproduccion")
+    if lista:
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": lista, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+            print("Añadido a la lista de reproducción.")
+        except Exception as e:
+            print(f"Aviso: no se pudo añadir a la lista: {e}")
+
+    with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as s:
+        s.write(f"### Subido\n\nhttps://youtu.be/{vid} · {resp['status']['privacyStatus']}\n")
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

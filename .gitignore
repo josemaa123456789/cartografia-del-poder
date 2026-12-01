@@ -1,0 +1,7 @@
+.cache/
+videos/*/*.mp4
+videos/*/*.mp3
+videos/*/*.wav
+remotion/node_modules/
+remotion/out/
+remotion/public/*.mp3
