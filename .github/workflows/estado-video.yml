@@ -1,0 +1,30 @@
+name: Cambiar visibilidad
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "ID del vídeo de YouTube"
+        required: true
+      estado:
+        description: "public, unlisted o private"
+        required: true
+        default: "public"
+
+permissions:
+  contents: read
+
+jobs:
+  estado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client==2.151.0 google-auth==2.36.0
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/estado_video.py "${{ inputs.video_id }}" "${{ inputs.estado }}"
