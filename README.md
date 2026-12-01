@@ -52,8 +52,8 @@ Los mapas usan Natural Earth (dominio público).
 
 ## Subida a YouTube
 
-1. El vídeo final (`video.mp4`) y la miniatura se publican como *release* de GitHub con la etiqueta de la carpeta.
-2. Se lanza la acción **Subir a YouTube** (`.github/workflows/subir-youtube.yml`) con la carpeta y la etiqueta.
+1. El vídeo final y la miniatura se dejan en un enlace de descarga directa (almacén de Creative Claw).
+2. Se lanza la acción **Subir a YouTube** (`.github/workflows/subir-youtube.yml`) con la carpeta y los enlaces.
 3. `scripts/subir_youtube.py` lee `videos/<carpeta>/publicacion.json` y sube el vídeo con las credenciales guardadas como secretos del repositorio (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`).
 
 Hasta que el proyecto de Google Cloud pase la auditoría de la API de YouTube, todo lo subido queda en **privado**.

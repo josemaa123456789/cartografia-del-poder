@@ -6,9 +6,13 @@ on:
       carpeta:
         description: "Carpeta del vídeo (p. ej. videos/2026-12-piloto-ormuz)"
         required: true
-      release:
-        description: "Etiqueta de la release que contiene video.mp4 (y miniatura.png)"
+      video_url:
+        description: "Enlace directo al video.mp4 final"
         required: true
+      miniatura_url:
+        description: "Enlace directo a la miniatura (opcional)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -23,12 +27,14 @@ jobs:
           python-version: "3.12"
       - name: Dependencias
         run: pip install google-api-python-client==2.151.0 google-auth==2.36.0
-      - name: Descargar el vídeo de la release
+      - name: Descargar el vídeo
         env:
-          GH_TOKEN: ${{ github.token }}
+          VIDEO_URL: ${{ inputs.video_url }}
+          MINI_URL: ${{ inputs.miniatura_url }}
         run: |
           mkdir -p entrega
-          gh release download "${{ inputs.release }}" --dir entrega --repo "${{ github.repository }}"
+          curl -fsSL "$VIDEO_URL" -o entrega/video.mp4
+          if [ -n "$MINI_URL" ]; then curl -fsSL "$MINI_URL" -o entrega/miniatura.png; fi
           ls -la entrega
       - name: Subir
         env:
