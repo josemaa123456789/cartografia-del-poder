@@ -12,6 +12,7 @@ import paises from '../public/paises.json';
 import palabras from './palabras.json';
 import {Avatar, Banner} from './branding.jsx';
 import {OrmuzCerrado, DUR as DUR_OC} from './ormuz-cerrado.jsx';
+import {DemoLargo} from './demo-largo.jsx';
 
 // ---------- Identidad ----------
 const C = {
@@ -407,6 +408,8 @@ registerRoot(() => (
     <Composition id="Ormuz" component={Ormuz} durationInFrames={Math.round(DUR * FPS)} fps={FPS}
       width={W} height={H} defaultProps={{musica: true}} />
     <Composition id="OrmuzCerrado" component={OrmuzCerrado} defaultProps={{tema: "noche"}} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={W} height={H} />
+    <Composition id="OrmuzHorizontal" component={OrmuzCerrado} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{tema: "brasa"}} />
+    <Composition id="DemoLargo" component={DemoLargo} durationInFrames={16 * FPS} fps={FPS} width={1920} height={1080} defaultProps={{tema: "glaciar"}} />
     <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
   </>

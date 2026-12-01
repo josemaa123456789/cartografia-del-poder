@@ -105,15 +105,16 @@ function mezcla(a, b, k) {
  */
 export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = []}) => {
   const C = useTema();
+  const {width: W, height: H} = useVideoConfig();
   const [lon, lat, ancho] = camara(cam, t);
-  const proy = geoMercator().center([lon, lat]).scale(W / (ancho * Math.PI / 180)).translate([W / 2, H * 0.44]);
+  const proy = geoMercator().center([lon, lat]).scale(W / (ancho * Math.PI / 180)).translate([W / 2, H * (H > W ? 0.44 : 0.5)]);
   const camino = geoPath(proy);
   const linea = (pts) => 'M' + pts.map((p) => proy(p).map((v) => v.toFixed(1)).join(',')).join('L');
   const oscuro = Math.max(0, ...atenuar.map(([a, b, o]) => ventana(t, a, b, 0.5) * o));
   return (
     <svg width={W} height={H} style={{position: 'absolute'}}>
       <defs>
-        <radialGradient id="vin" cx="50%" cy="44%" r="75%">
+        <radialGradient id="vin" cx="50%" cy={H > W ? "44%" : "50%"} r="75%">
           <stop offset="55%" stopColor="#000" stopOpacity="0" />
           <stop offset="100%" stopColor="#000" stopOpacity={C.vineta} />
         </radialGradient>
@@ -192,28 +193,29 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
   );
 };
 
-export const Tarjeta = ({t, a, b, offset, children, y = 560}) => {
+export const Tarjeta = ({t, a, b, offset, children, y = 560, yH = 170}) => {
   const C = useTema();
-  const {fps} = useVideoConfig();
+  const {fps, width: W, height: H} = useVideoConfig();
+  const horizontal = W > H;
   const frame = useCurrentFrame();
   const k = ventana(t, a, b, 0.35);
   if (k <= 0) return null;
   const s = spring({frame: frame - Math.round((a + offset) * fps), fps, config: {damping: 14, mass: 0.7}});
   return (
     <div style={{
-      position: 'absolute', left: 70, right: 70, top: y, padding: '44px 52px', borderRadius: C.radio,
+      position: 'absolute', ...(horizontal ? {right: 90, width: 760, top: yH} : {left: 70, right: 70, top: y}), padding: '44px 52px', borderRadius: C.radio,
       background: C.tarjeta, border: `1.5px solid ${C.oroSuave}`, boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
       opacity: k, transform: `translateY(${(1 - s) * 60}px) scale(${0.94 + s * 0.06})`, fontFamily: C.font, color: C.texto,
     }}>{children}</div>
   );
 };
 
-export function bloquesSubtitulos(palabras) {
+export function bloquesSubtitulos(palabras, max = 3) {
   const vis = palabras.map((p) => ({...p, v: p.d === undefined ? p.t : p.d})).filter((p) => p.v !== '');
   const out = []; let cur = [];
   vis.forEach((p, i) => {
     cur.push(p);
-    if (/[.,:?!]$/.test(p.t) || cur.length >= 3 || (vis[i + 1] && vis[i + 1].s - p.e > 0.35)) { out.push(cur); cur = []; }
+    if (/[.,:?!]$/.test(p.t) || cur.length >= max || (vis[i + 1] && vis[i + 1].s - p.e > 0.35)) { out.push(cur); cur = []; }
   });
   if (cur.length) out.push(cur);
   return out.map((b) => ({ps: b, a: b[0].s, z: b[b.length - 1].e}));
@@ -221,19 +223,21 @@ export function bloquesSubtitulos(palabras) {
 
 export const Subtitulos = ({t, bloques, fin}) => {
   const C = useTema();
+  const {width: W, height: H} = useVideoConfig();
+  const horizontal = W > H;
   const i = bloques.findIndex((b, j) => t >= b.a - 0.05 && t < (bloques[j + 1] ? bloques[j + 1].a - 0.05 : b.z + 0.6));
   if (i < 0 || t > fin) return null;
   const b = bloques[i];
   const ent = interpolate(t, [b.a - 0.05, b.a + 0.12], [0, 1], CL);
   return (
-    <div style={{position: 'absolute', top: 1500, width: '100%', textAlign: 'center', fontFamily: C.font,
+    <div style={{position: 'absolute', top: horizontal ? H - 190 : 1500, width: '100%', textAlign: 'center', fontFamily: C.font,
       transform: `translateY(${(1 - ent) * 14}px)`, opacity: ent}}>
       {b.ps.map((p, j) => {
         const activa = t >= p.s - 0.03;
         const pop = interpolate(t, [p.s - 0.03, p.s + 0.12], [1.12, 1], CL);
         return (
           <span key={j} style={{
-            display: 'inline-block', margin: '0 12px', fontSize: 76, fontWeight: C.pesoTitulo, fontFamily: C.titulo, textTransform: C.mayus ? 'uppercase' : 'none',
+            display: 'inline-block', margin: horizontal ? '0 9px' : '0 12px', fontSize: horizontal ? 56 : 76, fontWeight: C.pesoTitulo, fontFamily: C.titulo, textTransform: C.mayus ? 'uppercase' : 'none',
             color: activa ? (t <= p.e + 0.08 ? C.oro : C.texto) : C.gris, transform: `scale(${activa ? pop : 1})`,
             textShadow: `0 0 30px ${C.trazo}`, WebkitTextStroke: `2px ${C.trazo}`, paintOrder: 'stroke fill',
           }}>{p.v.replace(/[.,:]$/, '')}</span>
@@ -245,8 +249,10 @@ export const Subtitulos = ({t, bloques, fin}) => {
 
 export const Cabecera = ({t, fin}) => {
   const C = useTema();
+  const {width: W, height: H} = useVideoConfig();
+  const horizontal = W > H;
   return (
-  <div style={{position: 'absolute', top: 90, left: 70, right: 70, fontFamily: C.font, opacity: ventana(t, 0, fin, 0.5)}}>
+  <div style={{position: 'absolute', top: horizontal ? 50 : 90, left: 70, ...(horizontal ? {width: 560} : {right: 70}), fontFamily: C.font, opacity: ventana(t, 0, fin, 0.5)}}>
     <div style={{display: 'flex', alignItems: 'center', gap: 16}}>
       <div style={{width: 14, height: 14, borderRadius: 7, background: C.oro}} />
       <div style={{fontSize: 28, letterSpacing: 6, color: C.texto, fontWeight: 800}}>CARTOGRAFÍA DEL PODER</div>
@@ -271,6 +277,45 @@ export const Cierre = ({t, a, creditos}) => {
       <div style={{width: 520 * l, height: 6, background: C.oro, marginTop: 26, borderRadius: 3}} />
       <div style={{fontSize: 36, color: C.texto, marginTop: 40, opacity: ventana(t, a + 1.1, a + 99, 0.4)}}>Fuentes en la descripción</div>
       <div style={{fontSize: 26, color: C.gris, marginTop: 18, opacity: ventana(t, a + 1.4, a + 99, 0.4)}}>{creditos}</div>
+    </AbsoluteFill>
+  );
+};
+
+// ---------- Solo vídeos largos ----------
+// Rótulo de capítulo a pantalla completa (encaja con los capítulos de la descripción)
+export const Capitulo = ({t, a, b, num, titulo}) => {
+  const C = useTema();
+  const k = ventana(t, a, b, 0.5);
+  if (k <= 0) return null;
+  const l = sube(t, a + 0.2, a + 1.0);
+  return (
+    <AbsoluteFill style={{background: `rgba(0,0,0,${0.45 * k})`, justifyContent: 'center', alignItems: 'flex-start', paddingLeft: 140, fontFamily: C.font, opacity: k}}>
+      <div style={{fontSize: 36, letterSpacing: 12, color: C.oro, fontWeight: 700}}>CAPÍTULO {num}</div>
+      <div style={{width: 380 * l, height: 6, background: C.oro, margin: '22px 0 26px', borderRadius: 3}} />
+      <div style={{fontSize: 96, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.texto, lineHeight: 1.05, maxWidth: 1300,
+        transform: `translateX(${(1 - l) * -40}px)`}}>{titulo}</div>
+    </AbsoluteFill>
+  );
+};
+
+// Pantalla final (YouTube coloca encima sus elementos: dos vídeos y el botón de suscripción)
+export const PantallaFinal = ({t, a}) => {
+  const C = useTema();
+  const k = ventana(t, a, a + 99, 0.6);
+  if (k <= 0) return null;
+  const caja = (x, y, w, h, txt) => (
+    <div style={{position: 'absolute', left: x, top: y, width: w, height: h, border: `3px dashed ${C.oroSuave}`, borderRadius: 18,
+      display: 'flex', alignItems: 'center', justifyContent: 'center', color: C.gris, fontSize: 30}}>{txt}</div>
+  );
+  return (
+    <AbsoluteFill style={{background: C.fondo, opacity: k, fontFamily: C.font}}>
+      <div style={{position: 'absolute', top: 110, width: '100%', textAlign: 'center'}}>
+        <div style={{fontSize: 34, letterSpacing: 14, color: C.gris, fontWeight: 600}}>CARTOGRAFÍA DEL</div>
+        <div style={{fontSize: 92, letterSpacing: 10, color: C.texto, fontWeight: C.pesoTitulo, fontFamily: C.titulo}}>PODER</div>
+      </div>
+      {caja(170, 430, 760, 428, '')}
+      {caja(990, 430, 760, 428, '')}
+      <div style={{position: 'absolute', bottom: 70, width: '100%', textAlign: 'center', color: C.gris, fontSize: 28}}>Fuentes en la descripción · Producido con IA</div>
     </AbsoluteFill>
   );
 };

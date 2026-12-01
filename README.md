@@ -50,6 +50,14 @@ Dependencias: `ffmpeg`, `espeak-ng` y `pip install matplotlib geopandas pillow k
 Voz por defecto: Kokoro (neuronal, gratuita, se ejecuta en local; voces `em_alex` y `ef_dora`, elegibles con `KOKORO_VOZ`). Para una voz de calidad profesional: `TTS_PROVEEDOR=elevenlabs` u `openai` con su clave.
 Los mapas usan Natural Earth (dominio público).
 
+## Plantillas
+
+`remotion/src/comun.jsx` se adapta sola al formato de la composición:
+- **Short (1080×1920):** mapa centrado arriba, tarjetas a lo ancho, subtítulos grandes abajo.
+- **Vídeo largo (1920×1080):** mapa a pantalla completa, tarjetas en un panel lateral derecho, subtítulos en la franja inferior, rótulos de **capítulo** (`Capitulo`) que coinciden con los capítulos de la descripción y **pantalla final** (`PantallaFinal`, últimos 20 s) con hueco para los elementos de YouTube. Muestra: composición `DemoLargo`.
+
+Los elementos de la pantalla final no se pueden poner por la API: se añaden en YouTube Studio (o se deja la pantalla final sin ellos).
+
 ## Diseños (temas)
 
 La plantilla (`remotion/src/comun.jsx`) tiene cinco diseños con su propia paleta y tipografía. Se elige uno por vídeo con la propiedad `tema`:
