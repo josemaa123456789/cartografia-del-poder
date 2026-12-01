@@ -13,6 +13,8 @@ import palabras from './palabras.json';
 import {Avatar, Banner} from './branding.jsx';
 import {OrmuzCerrado, DUR as DUR_OC} from './ormuz-cerrado.jsx';
 import {DemoLargo} from './demo-largo.jsx';
+import {VideoGuion, duracion as durGuion} from './motor.jsx';
+import VIDEOS from './generado/index.js';
 
 // ---------- Identidad ----------
 const C = {
@@ -410,6 +412,12 @@ registerRoot(() => (
     <Composition id="OrmuzCerrado" component={OrmuzCerrado} defaultProps={{tema: "noche"}} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="OrmuzHorizontal" component={OrmuzCerrado} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{tema: "brasa"}} />
     <Composition id="DemoLargo" component={DemoLargo} durationInFrames={16 * FPS} fps={FPS} width={1920} height={1080} defaultProps={{tema: "glaciar"}} />
+    {VIDEOS.map((v) => (
+      <Composition key={v.id} id={`V-${v.id}`} component={VideoGuion} fps={FPS}
+        durationInFrames={Math.round(durGuion(v.guion, v.palabras) * FPS)}
+        width={v.guion.formato === 'largo' ? 1920 : 1080} height={v.guion.formato === 'largo' ? 1080 : 1920}
+        defaultProps={{guion: v.guion, palabras: v.palabras, id: v.id}} />
+    ))}
     <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
   </>

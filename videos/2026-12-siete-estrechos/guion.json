@@ -1,0 +1,1271 @@
+{
+ "formato": "largo",
+ "tema": "brasa",
+ "musica": "Jesse_Gallagher_-_Spirit_of_Fire.mp3",
+ "escenas": [
+  {
+   "texto": "Más de la mitad del petróleo que se produce en el mundo viaja por mar. Y una parte enorme tiene que pasar por un puñado de estrechos y canales, algunos de apenas unos kilómetros de ancho.",
+   "cam": [
+    40,
+    22,
+    200
+   ],
+   "marcadores": [
+    {
+     "p": [
+      56.4,
+      26.5
+     ]
+    },
+    {
+     "p": [
+      101.0,
+      2.6
+     ]
+    },
+    {
+     "p": [
+      43.4,
+      12.6
+     ]
+    },
+    {
+     "p": [
+      32.4,
+      30.5
+     ]
+    },
+    {
+     "p": [
+      29.05,
+      41.1
+     ]
+    },
+    {
+     "p": [
+      11.5,
+      55.6
+     ]
+    },
+    {
+     "p": [
+      -79.7,
+      9.1
+     ]
+    }
+   ]
+  },
+  {
+   "texto": "La Administración de Información Energética de Estados Unidos vigila siete. Cuando uno de ellos se cierra, el precio del petróleo se mueve en todo el planeta. Y en dos mil veintiséis lo estamos viendo en directo.",
+   "cam": [
+    40,
+    22,
+    190
+   ],
+   "marcadores": [
+    {
+     "p": [
+      56.4,
+      26.5
+     ],
+     "color": "rojo"
+    },
+    {
+     "p": [
+      101.0,
+      2.6
+     ]
+    },
+    {
+     "p": [
+      43.4,
+      12.6
+     ]
+    },
+    {
+     "p": [
+      32.4,
+      30.5
+     ]
+    },
+    {
+     "p": [
+      29.05,
+      41.1
+     ]
+    },
+    {
+     "p": [
+      11.5,
+      55.6
+     ]
+    },
+    {
+     "p": [
+      -79.7,
+      9.1
+     ]
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Los siete estrechos del petróleo",
+    "items": [
+     "Ormuz",
+     "Malaca",
+     "Bab el-Mandeb",
+     "Canal de Suez y oleoducto SUMED",
+     "Estrechos turcos",
+     "Estrechos daneses",
+     "Canal de Panamá"
+    ],
+    "fuente": "EIA"
+   }
+  },
+  {
+   "capitulo": "Ormuz, el estrecho bloqueado",
+   "num": 1,
+   "texto": "Empecemos por el más famoso. Por el estrecho de Ormuz, entre Irán y Omán, pasaron en dos mil veinticuatro unos veintiún millones de barriles de petróleo al día.",
+   "cam": [
+    56.4,
+    26.3,
+    14
+   ],
+   "resalte": {
+    "IRN": "rojo",
+    "OMN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       49.6,
+       28.6
+      ],
+      [
+       52.5,
+       27.2
+      ],
+      [
+       55.2,
+       26.55
+      ],
+      [
+       56.4,
+       26.45
+      ],
+      [
+       57.4,
+       25.8
+      ],
+      [
+       58.8,
+       24.4
+      ],
+      [
+       61.5,
+       22.0
+      ],
+      [
+       64,
+       20
+      ]
+     ],
+     "estilo": "flujo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      54.5,
+      30.5
+     ],
+     "txt": "IRÁN",
+     "tam": 44
+    },
+    {
+     "p": [
+      57.3,
+      21.8
+     ],
+     "txt": "OMÁN",
+     "tam": 36
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Ormuz · 2024",
+    "cifra": 20.7,
+    "sufijo": " M",
+    "texto": "barriles al día",
+    "fuente": "EIA (2026)"
+   }
+  },
+  {
+   "texto": "Pero desde el veintiocho de febrero de dos mil veintiséis, tras los ataques de Estados Unidos e Israel, Irán lo mantiene bloqueado. Hubo alto el fuego en abril, pero el tráfico sigue muy por debajo de lo normal.",
+   "cam": [
+    56.4,
+    26.4,
+    7
+   ],
+   "resalte": {
+    "IRN": "rojo"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       56.33,
+       26.4
+      ],
+      [
+       56.47,
+       27.08
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      56.4,
+      26.5
+     ],
+     "color": "rojo"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "2026",
+    "filas": [
+     [
+      "28 FEB",
+      "Irán bloquea Ormuz"
+     ],
+     [
+      "8 ABR",
+      "Alto el fuego"
+     ],
+     [
+      "HOY",
+      "Tráfico muy por debajo de lo normal"
+     ]
+    ],
+    "fuente": "Reuters, EFE"
+   }
+  },
+  {
+   "texto": "Las alternativas son pocas: los oleoductos de Arabia Saudí y de Emiratos solo pueden desviar unos dos coma seis millones de barriles diarios.",
+   "cam": [
+    47.5,
+    24.5,
+    24
+   ],
+   "resalte": {
+    "SAU": "oro",
+    "ARE": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       49.68,
+       25.94
+      ],
+      [
+       46.5,
+       25.2
+      ],
+      [
+       43,
+       24.6
+      ],
+      [
+       40,
+       24.3
+      ],
+      [
+       38.06,
+       24.09
+      ]
+     ],
+     "estilo": "ruta"
+    },
+    {
+     "pts": [
+      [
+       53.7,
+       23.8
+      ],
+      [
+       55,
+       24.3
+      ],
+      [
+       56.33,
+       25.12
+      ]
+     ],
+     "estilo": "ruta"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Millones de barriles al día",
+    "sufijo": " M",
+    "datos": [
+     {
+      "etiqueta": "Ormuz (2024)",
+      "valor": 20.7
+     },
+     {
+      "etiqueta": "Oleoductos de desvío",
+      "valor": 2.6,
+      "destacar": true
+     }
+    ],
+    "fuente": "EIA"
+   }
+  },
+  {
+   "capitulo": "Malaca, el más transitado",
+   "num": 2,
+   "texto": "El que más petróleo mueve, sin embargo, está mucho más al este. Es el estrecho de Malaca, entre la península malaya y la isla de Sumatra.",
+   "cam": [
+    100.5,
+    3.2,
+    14
+   ],
+   "resalte": {
+    "MYS": "oro",
+    "IDN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       95.3,
+       6.0
+      ],
+      [
+       97.5,
+       4.8
+      ],
+      [
+       99.5,
+       3.6
+      ],
+      [
+       101.0,
+       2.6
+      ],
+      [
+       102.4,
+       1.9
+      ],
+      [
+       103.6,
+       1.2
+      ],
+      [
+       104.4,
+       1.3
+      ]
+     ],
+     "estilo": "flujo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      102.3,
+      4.6
+     ],
+     "txt": "MALASIA",
+     "tam": 38
+    },
+    {
+     "p": [
+      101.4,
+      0.2
+     ],
+     "txt": "SUMATRA",
+     "tam": 34
+    }
+   ]
+  },
+  {
+   "texto": "En la primera mitad de dos mil veinticinco lo cruzaron unos veintitrés millones de barriles al día. Es la ruta más corta entre el golfo Pérsico y China, Japón y Corea del Sur. Y en su punto más estrecho, frente a Singapur, mide menos de tres kilómetros.",
+   "cam": [
+    100,
+    18,
+    75
+   ],
+   "resalte": {
+    "CHN": "oro",
+    "JPN": "oro",
+    "KOR": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       56.4,
+       26.45
+      ],
+      [
+       58.8,
+       24.4
+      ],
+      [
+       62,
+       21
+      ],
+      [
+       68,
+       15
+      ],
+      [
+       76,
+       7.5
+      ],
+      [
+       82,
+       5.5
+      ],
+      [
+       92,
+       5.6
+      ],
+      [
+       97.5,
+       4.8
+      ],
+      [
+       101.0,
+       2.6
+      ],
+      [
+       103.6,
+       1.2
+      ],
+      [
+       106,
+       6
+      ],
+      [
+       110,
+       13
+      ],
+      [
+       114.5,
+       19.5
+      ],
+      [
+       119.5,
+       25.5
+      ],
+      [
+       122,
+       30.5
+      ],
+      [
+       128,
+       33.5
+      ],
+      [
+       135,
+       33.8
+      ]
+     ],
+     "estilo": "ruta"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Malaca · 1.er semestre de 2025",
+    "cifra": 23.2,
+    "sufijo": " M",
+    "texto": "barriles al día",
+    "nota": "El mayor volumen del mundo",
+    "fuente": "EIA (2026)"
+   }
+  },
+  {
+   "capitulo": "El mar Rojo: Bab el-Mandeb y Suez",
+   "num": 3,
+   "texto": "La tercera puerta está en el mar Rojo. El petróleo que va del golfo Pérsico a Europa entra por Bab el-Mandeb, entre Yemen y Yibuti, y sale al Mediterráneo por el canal de Suez o por el oleoducto egipcio SUMED.",
+   "cam": [
+    40,
+    22,
+    34
+   ],
+   "resalte": {
+    "YEM": "oro",
+    "DJI": "oro",
+    "EGY": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       56.4,
+       26.45
+      ],
+      [
+       58.8,
+       22.5
+      ],
+      [
+       52,
+       13
+      ],
+      [
+       43.4,
+       12.6
+      ],
+      [
+       38.5,
+       19
+      ],
+      [
+       34.5,
+       26.5
+      ],
+      [
+       32.5,
+       30.0
+      ],
+      [
+       32.3,
+       31.3
+      ],
+      [
+       28,
+       33.2
+      ]
+     ],
+     "estilo": "ruta"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      43.4,
+      12.6
+     ]
+    },
+    {
+     "p": [
+      32.4,
+      30.5
+     ]
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      46.5,
+      15.8
+     ],
+     "txt": "YEMEN",
+     "tam": 34
+    },
+    {
+     "p": [
+      42.4,
+      10.8
+     ],
+     "txt": "Bab el-Mandeb",
+     "tam": 30,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      31.6,
+      28.4
+     ],
+     "txt": "Suez",
+     "tam": 30,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      29.5,
+      24.5
+     ],
+     "txt": "EGIPTO",
+     "tam": 34
+    }
+   ]
+  },
+  {
+   "texto": "Desde noviembre de dos mil veintitrés, los ataques de los hutíes de Yemen contra barcos mercantes cambiaron esa ruta. El flujo por Bab el-Mandeb cayó a menos de la mitad: de unos ocho coma siete millones de barriles diarios en dos mil veintitrés a unos cuatro en dos mil veinticuatro.",
+   "cam": [
+    43.4,
+    13.5,
+    12
+   ],
+   "resalte": {
+    "YEM": "rojo"
+   },
+   "marcadores": [
+    {
+     "p": [
+      43.4,
+      12.6
+     ],
+     "color": "rojo"
+    },
+    {
+     "p": [
+      41.5,
+      15.0
+     ],
+     "tipo": "explosion",
+     "color": "rojo"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Bab el-Mandeb · millones de barriles al día",
+    "sufijo": " M",
+    "datos": [
+     {
+      "etiqueta": "2023",
+      "valor": 8.7
+     },
+     {
+      "etiqueta": "2024 (ene-ago)",
+      "valor": 4.0,
+      "destacar": true
+     }
+    ],
+    "fuente": "EIA, con datos de Vortexa"
+   }
+  },
+  {
+   "texto": "Por Suez y el oleoducto SUMED pasó lo mismo: de casi nueve millones a menos de cinco. Muchos petroleros prefirieron dar la vuelta a África por el cabo de Buena Esperanza, con muchos más días de viaje.",
+   "cam": [
+    25,
+    -2,
+    110
+   ],
+   "lineas": [
+    {
+     "pts": [
+      [
+       56.4,
+       26.45
+      ],
+      [
+       60,
+       20
+      ],
+      [
+       58,
+       10
+      ],
+      [
+       50,
+       0
+      ],
+      [
+       42,
+       -15
+      ],
+      [
+       38,
+       -25
+      ],
+      [
+       30,
+       -35
+      ],
+      [
+       18.4,
+       -35.5
+      ],
+      [
+       10,
+       -25
+      ],
+      [
+       0,
+       -5
+      ],
+      [
+       -15,
+       10
+      ],
+      [
+       -18,
+       25
+      ],
+      [
+       -12,
+       36
+      ],
+      [
+       -6,
+       36
+      ]
+     ],
+     "estilo": "ruta"
+    },
+    {
+     "pts": [
+      [
+       56.4,
+       26.45
+      ],
+      [
+       58.8,
+       22.5
+      ],
+      [
+       52,
+       13
+      ],
+      [
+       43.4,
+       12.6
+      ],
+      [
+       38.5,
+       19
+      ],
+      [
+       34.5,
+       26.5
+      ],
+      [
+       32.5,
+       30.0
+      ],
+      [
+       32.3,
+       31.3
+      ],
+      [
+       28,
+       33.2
+      ],
+      [
+       18,
+       35.5
+      ],
+      [
+       5,
+       37.5
+      ],
+      [
+       -5.6,
+       36
+      ]
+     ],
+     "estilo": "discontinua",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      18.5,
+      -38
+     ],
+     "txt": "Cabo de\nBuena Esperanza",
+     "tam": 32,
+     "estilo": "oro"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Suez + SUMED · millones de barriles al día",
+    "sufijo": " M",
+    "datos": [
+     {
+      "etiqueta": "2023",
+      "valor": 8.8
+     },
+     {
+      "etiqueta": "2024",
+      "valor": 4.8,
+      "destacar": true
+     }
+    ],
+    "fuente": "EIA (2026)",
+    "posicion": "abajo"
+   }
+  },
+  {
+   "texto": "Y en dos mil veintiséis, con la guerra de Irán, los hutíes han vuelto a amenazar el paso: en julio anunciaron un bloqueo contra los barcos saudíes.",
+   "cam": [
+    43.4,
+    14,
+    16
+   ],
+   "resalte": {
+    "YEM": "rojo",
+    "SAU": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      43.4,
+      12.6
+     ],
+     "color": "rojo"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Julio de 2026",
+    "titulo": "Los hutíes anuncian un bloqueo",
+    "destacado": "contra los barcos saudíes",
+    "fuente": "CNBC"
+   }
+  },
+  {
+   "capitulo": "Los estrechos turcos",
+   "num": 4,
+   "texto": "Más al norte, los estrechos turcos, el Bósforo y los Dardanelos, unen el mar Negro con el Mediterráneo. El Bósforo atraviesa el centro de Estambul.",
+   "cam": [
+    28.5,
+    41.0,
+    7
+   ],
+   "resalte": {
+    "TUR": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       29.2,
+       41.4
+      ],
+      [
+       29.05,
+       41.12
+      ],
+      [
+       28.98,
+       41.0
+      ],
+      [
+       28.2,
+       40.7
+      ],
+      [
+       26.9,
+       40.5
+      ],
+      [
+       26.4,
+       40.15
+      ],
+      [
+       26.1,
+       40.0
+      ]
+     ],
+     "estilo": "flujo",
+     "n": 10
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      29.4,
+      41.35
+     ],
+     "txt": "Estambul",
+     "tam": 32
+    },
+    {
+     "p": [
+      29.5,
+      42.6
+     ],
+     "txt": "Mar Negro",
+     "tam": 30,
+     "estilo": "agua"
+    },
+    {
+     "p": [
+      25.6,
+      39.6
+     ],
+     "txt": "Dardanelos",
+     "tam": 28,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      30.0,
+      40.9
+     ],
+     "txt": "Bósforo",
+     "tam": 28,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "Por ellos pasaron en dos mil veinticuatro unos tres coma seis millones de barriles al día, buena parte procedentes de los puertos del mar Negro.",
+   "cam": [
+    32,
+    43,
+    16
+   ],
+   "lineas": [
+    {
+     "pts": [
+      [
+       37.8,
+       44.7
+      ],
+      [
+       33,
+       43.5
+      ],
+      [
+       29.2,
+       41.4
+      ],
+      [
+       28.98,
+       41.0
+      ],
+      [
+       26.4,
+       40.15
+      ]
+     ],
+     "estilo": "ruta"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Estrechos turcos · 2024",
+    "cifra": 3.6,
+    "sufijo": " M",
+    "texto": "barriles al día",
+    "fuente": "EIA (2026)"
+   }
+  },
+  {
+   "capitulo": "Los estrechos daneses",
+   "num": 5,
+   "texto": "Por ellos pasaron en dos mil veinticuatro unos tres coma seis millones de barriles al día.",
+   "cam": [
+    13,
+    56.5,
+    14
+   ],
+   "resalte": {
+    "DNK": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       20,
+       57.5
+      ],
+      [
+       15,
+       55.5
+      ],
+      [
+       12.7,
+       55.6
+      ],
+      [
+       12.6,
+       56.1
+      ],
+      [
+       11.5,
+       56.8
+      ],
+      [
+       10.6,
+       57.8
+      ],
+      [
+       8,
+       58
+      ],
+      [
+       3,
+       57
+      ]
+     ],
+     "estilo": "flujo",
+     "n": 12
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      9.3,
+      56.2
+     ],
+     "txt": "DINAMARCA",
+     "tam": 34
+    },
+    {
+     "p": [
+      19.0,
+      56.0
+     ],
+     "txt": "Mar Báltico",
+     "tam": 30,
+     "estilo": "agua"
+    },
+    {
+     "p": [
+      4.5,
+      56.2
+     ],
+     "txt": "Mar del Norte",
+     "tam": 30,
+     "estilo": "agua"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Estrechos daneses · 2024",
+    "cifra": 4.9,
+    "sufijo": " M",
+    "texto": "barriles al día",
+    "fuente": "EIA (2026)"
+   }
+  },
+  {
+   "capitulo": "El canal de Panamá",
+   "num": 6,
+   "texto": "Y al otro lado del mundo, el canal de Panamá une el Atlántico y el Pacífico. Por él pasan unos dos millones de barriles al día.",
+   "cam": [
+    -79.6,
+    9.0,
+    4
+   ],
+   "resalte": {
+    "PAN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       -79.5,
+       8.7
+      ],
+      [
+       -79.6,
+       8.95
+      ],
+      [
+       -79.75,
+       9.15
+      ],
+      [
+       -79.92,
+       9.38
+      ]
+     ],
+     "estilo": "flujo",
+     "n": 8
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      -80.6,
+      8.4
+     ],
+     "txt": "PANAMÁ",
+     "tam": 36
+    },
+    {
+     "p": [
+      -79.2,
+      10.0
+     ],
+     "txt": "Mar Caribe",
+     "tam": 30,
+     "estilo": "agua"
+    },
+    {
+     "p": [
+      -79.2,
+      7.8
+     ],
+     "txt": "Océano Pacífico",
+     "tam": 30,
+     "estilo": "agua"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Canal de Panamá · año fiscal 2024",
+    "cifra": 2.0,
+    "decimales": 1,
+    "sufijo": " M",
+    "texto": "barriles al día",
+    "fuente": "EIA (2026)"
+   }
+  },
+  {
+   "texto": "En dos mil veintitrés, una sequía obligó a limitar el paso de barcos. Las restricciones se levantaron en dos mil veinticuatro.",
+   "cam": [
+    -79.7,
+    9.1,
+    2.4
+   ],
+   "marcadores": [
+    {
+     "p": [
+      -79.7,
+      9.1
+     ]
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Canal de Panamá",
+    "filas": [
+     [
+      "2023",
+      "Sequía: menos barcos al día"
+     ],
+     [
+      "2024",
+      "Se levantan las restricciones"
+     ]
+    ],
+    "fuente": "EIA"
+   }
+  },
+  {
+   "texto": "Siete pasos que concentran buena parte del comercio mundial de petróleo. Solo Ormuz y Malaca suman más de cuarenta millones de barriles diarios.",
+   "cam": [
+    40,
+    22,
+    190
+   ],
+   "marcadores": [
+    {
+     "p": [
+      56.4,
+      26.5
+     ],
+     "color": "rojo"
+    },
+    {
+     "p": [
+      101.0,
+      2.6
+     ]
+    },
+    {
+     "p": [
+      43.4,
+      12.6
+     ],
+     "color": "rojo"
+    },
+    {
+     "p": [
+      32.4,
+      30.5
+     ]
+    },
+    {
+     "p": [
+      29.05,
+      41.1
+     ]
+    },
+    {
+     "p": [
+      11.5,
+      55.6
+     ]
+    },
+    {
+     "p": [
+      -79.7,
+      9.1
+     ]
+    }
+   ],
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Millones de barriles al día (EIA)",
+    "sufijo": " M",
+    "datos": [
+     {
+      "etiqueta": "Malaca (1S 2025)",
+      "valor": 23.2,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Ormuz (2024)",
+      "valor": 20.7,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Daneses (2024)",
+      "valor": 4.9
+     },
+     {
+      "etiqueta": "Suez + SUMED (2024)",
+      "valor": 4.8
+     },
+     {
+      "etiqueta": "Bab el-Mandeb (2024*)",
+      "valor": 4.0
+     },
+     {
+      "etiqueta": "Turcos (2024)",
+      "valor": 3.6
+     },
+     {
+      "etiqueta": "Panamá (FY2024)",
+      "valor": 2.0
+     }
+    ],
+    "fuente": "EIA (2026). *Enero-agosto"
+   }
+  },
+  {
+   "texto": "Y como hemos visto con Ormuz y con el mar Rojo, cuando uno se cierra no hay un plan B sencillo. Por eso, cada noticia sobre estos estrechos importa también en tu factura. Las fuentes de este vídeo están en la descripción.",
+   "cam": [
+    40,
+    22,
+    200
+   ],
+   "marcadores": [
+    {
+     "p": [
+      56.4,
+      26.5
+     ],
+     "color": "rojo"
+    },
+    {
+     "p": [
+      43.4,
+      12.6
+     ],
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}

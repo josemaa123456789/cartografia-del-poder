@@ -1,0 +1,202 @@
+// Motor genérico: convierte videos/<carpeta>/guion.json + palabras.json en un vídeo.
+// Cada escena empieza en su primera palabra narrada; mapa, etiquetas, rutas y tarjetas se sincronizan solos.
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
+import {FPS, TemaProvider, useTema, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, Capitulo, PantallaFinal, ventana, sube} from './comun.jsx';
+
+export const OFFSET = 0.5;
+const CL = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'};
+
+// ---------- Cálculo de tiempos ----------
+export function planificar(guion, palabras) {
+  const escenas = [];
+  let idx = 0;
+  guion.escenas.forEach((e) => {
+    const n = e.texto.trim().split(/\s+/).length;
+    const s = palabras[Math.min(idx, palabras.length - 1)].s;
+    escenas.push({...e, s, n});
+    idx += n;
+  });
+  const fin = palabras[palabras.length - 1].e;
+  escenas.forEach((e, i) => { e.z = i + 1 < escenas.length ? escenas[i + 1].s : fin + 0.4; });
+  // fin de visibilidad de cada escena (con persistencia opcional "hasta": nº de escenas extra)
+  const finDe = (i, extra = 0) => escenas[Math.min(escenas.length - 1, i + extra)].z;
+  return {escenas, fin, finDe};
+}
+
+export function duracion(guion, palabras) {
+  const fin = palabras[palabras.length - 1].e;
+  return fin + OFFSET + (guion.formato === 'largo' ? 12 : 3.4);
+}
+
+function camaraDe(escenas) {
+  const cam = [];
+  let prev = null;
+  escenas.forEach((e) => {
+    if (!e.cam) return;
+    const [lon, lat, ancho] = e.cam;
+    const dur = e.z - e.s;
+    if (prev) cam.push([e.s - 0.3, ...prev]);
+    const tr = Math.min(1.4, Math.max(0.6, dur * 0.35));
+    cam.push([e.s - 0.3 + tr, lon, lat, ancho]);
+    cam.push([e.z - 0.3, lon, lat, ancho * 0.94]);   // acercamiento lento durante la escena
+    prev = [lon, lat, ancho * 0.94];
+  });
+  if (!cam.length) cam.push([0, 0, 20, 100]);
+  cam.unshift([-1, ...cam[0].slice(1)]);
+  cam.push([9999, ...cam[cam.length - 1].slice(1)]);
+  return cam;
+}
+
+function capas(plan, C) {
+  const {escenas, finDe} = plan;
+  const col = (x) => ({rojo: C.rojo, oro: C.oro, gris: C.gris}[x] || x);
+  const resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = [];
+  escenas.forEach((e, i) => {
+    const a = e.s, b = finDe(i, e.hasta || 0);
+    Object.entries(e.resalte || {}).forEach(([iso, c]) => {
+      resalte[iso] = [a - 0.2, b, c === 'rojo' ? '#7a2e33' : c === 'oro' ? '#6b5418' : undefined];
+    });
+    (e.etiquetas || []).forEach((l, k) => etiquetas.push({
+      p: l.p, txt: l.txt, tam: l.tam || 36, a: a + 0.3 + k * 0.25, b: finDe(i, l.hasta ?? e.hasta ?? 0),
+      oro: l.estilo === 'oro', rojo: l.estilo === 'rojo', agua: l.estilo === 'agua',
+    }));
+    (e.lineas || []).forEach((l, k) => {
+      const est = l.estilo || 'ruta';
+      const bb = finDe(i, l.hasta ?? e.hasta ?? 0);
+      if (est === 'flujo') lineas.push({pts: l.pts, a: a + 0.2, b: bb, color: col(l.color), particulas: {n: l.n || 14, vel: l.vel || 0.12}});
+      else lineas.push({pts: l.pts, a: a + 0.2, b: bb, dibujo: [a + 0.3 + k * 0.4, a + 1.9 + k * 0.4], color: col(l.color || (est === 'rojo' ? 'rojo' : undefined)),
+        ancho: l.ancho || (est === 'frontera' ? 10 : 6), discontinua: est === 'discontinua'});
+    });
+    (e.marcadores || []).forEach((m, k) => marcadores.push({p: m.p, tipo: m.tipo || 'pulso', color: col(m.color), a: a + 0.2 + k * 0.4, b: finDe(i, m.hasta ?? e.hasta ?? 0)}));
+    if (e.atenuar) atenuar.push([a, e.z, e.atenuar]);
+  });
+  return {resalte, etiquetas, lineas, marcadores, atenuar};
+}
+
+// ---------- Tarjetas por tipo ----------
+const Fuente = ({txt}) => {
+  const C = useTema();
+  return txt ? <div style={{fontSize: 24, color: C.gris, marginTop: 20}}>Fuente: {txt}</div> : null;
+};
+const Ante = ({txt}) => {
+  const C = useTema();
+  return txt ? <div style={{fontSize: 30, fontWeight: 600, color: C.gris, letterSpacing: 4, textTransform: 'uppercase'}}>{txt}</div> : null;
+};
+
+function TarjetaEscena({t, e, b}) {
+  const C = useTema();
+  const d = e.tarjeta; const a = e.s + 0.3;
+  const {width, height} = useVideoConfig();
+  const horizontal = width > height;
+  const y = d.posicion === 'arriba' ? 520 : 1000;
+  const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} {...props} />;
+  const fmt = (v, dec) => v.toFixed(dec).replace('.', ',');
+  if (d.tipo === 'cifra') {
+    const dec = d.decimales ?? (Number.isInteger(d.cifra) ? 0 : 1);
+    const v = interpolate(t, [a + 0.3, a + 1.6], [0, d.cifra], {...CL, easing: Easing.out(Easing.cubic)});
+    return (<T>
+      <Ante txt={d.antetitulo} />
+      <div style={{display: 'flex', alignItems: 'baseline', gap: 22, flexWrap: 'wrap'}}>
+        <div style={{fontSize: horizontal ? 150 : 170, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.oro, lineHeight: 1.05}}>
+          {d.prefijo || ''}{fmt(v, dec)}<span style={{fontSize: horizontal ? 80 : 96}}>{d.sufijo || ''}</span></div>
+        <div style={{fontSize: 42, fontWeight: 800, lineHeight: 1.15, maxWidth: 520}}>{d.texto}</div>
+      </div>
+      {d.nota && <div style={{fontSize: 36, fontWeight: 600, marginTop: 8}}>{d.nota}</div>}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'barras') {
+    const max = Math.max(...d.datos.map((x) => x.valor));
+    return (<T>
+      <Ante txt={d.titulo} />
+      {d.datos.map((x, k) => {
+        const kk = sube(t, a + 0.4 + k * 0.35, a + 1.4 + k * 0.35);
+        const col = x.destacar ? C.oro : C.barraB;
+        return (<div key={k} style={{marginTop: 20}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 36, fontWeight: 700}}>
+            <span>{x.etiqueta}</span><span style={{color: col}}>{fmt(x.valor * kk, Number.isInteger(x.valor) ? 0 : 1)}{d.sufijo || ''}</span></div>
+          <div style={{height: 36, background: C.barra, borderRadius: 10, marginTop: 8}}>
+            <div style={{width: `${(x.valor / max) * 100 * kk}%`, height: '100%', background: col, borderRadius: 10}} /></div>
+        </div>);
+      })}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'lista' || d.tipo === 'cronologia') {
+    const filas = d.tipo === 'lista' ? d.items.map((x) => ['▸', x]) : d.filas;
+    const paso = Math.max(0.35, Math.min(1.2, (b - a - 1) / Math.max(1, filas.length)));
+    return (<T>
+      <Ante txt={d.titulo} />
+      {filas.map(([f, txt], k) => {
+        const kk = sube(t, a + 0.2 + k * paso, a + 0.5 + k * paso);
+        return (<div key={k} style={{display: 'flex', gap: 22, alignItems: 'baseline', marginTop: 18, opacity: kk, transform: `translateX(${(1 - kk) * -24}px)`}}>
+          <div style={{fontSize: 32, fontWeight: 900, color: C.oro, minWidth: d.tipo === 'lista' ? 30 : 150}}>{f}</div>
+          <div style={{fontSize: 38, fontWeight: 700, lineHeight: 1.2}}>{txt}</div>
+        </div>);
+      })}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  // texto
+  return (<T>
+    <Ante txt={d.antetitulo} />
+    <div style={{fontSize: horizontal ? 52 : 56, fontWeight: C.pesoTitulo, fontFamily: C.titulo, marginTop: 10, lineHeight: 1.12}}>
+      {d.titulo}{d.destacado && <span style={{color: C.oro}}> {d.destacado}</span>}</div>
+    {d.texto && <div style={{fontSize: 36, fontWeight: 600, marginTop: 14, color: C.gris}}>{d.texto}</div>}
+    <Fuente txt={d.fuente} />
+  </T>);
+}
+
+const Gancho = ({t, lineas, z}) => {
+  const C = useTema();
+  const k = ventana(t, 0.05, z - 0.1, 0.35);
+  if (k <= 0 || !lineas) return null;
+  const est = {
+    pequeno: {fontSize: 46, fontWeight: 800, color: C.texto, letterSpacing: 4},
+    grande: {fontSize: 140, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.texto, lineHeight: 1.05},
+    alerta: {fontSize: 104, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.rojo, lineHeight: 1.05},
+    oro: {fontSize: 104, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.oro, lineHeight: 1.05},
+  };
+  return (
+    <div style={{position: 'absolute', top: 230, width: '100%', textAlign: 'center', fontFamily: C.font, opacity: k, padding: '0 40px', boxSizing: 'border-box'}}>
+      {lineas.map((l, i) => {
+        const a = l.a ?? 0.2 + i * 0.8;
+        const s = interpolate(t, [a, a + 0.35], [0, 1], {...CL, easing: Easing.out(Easing.back(2))});
+        return <div key={i} style={{...est[l.estilo || 'grande'], opacity: s, transform: `scale(${0.6 + s * 0.4})`, textShadow: `0 8px 30px ${C.trazo}`}}>{l.txt}</div>;
+      })}
+    </div>
+  );
+};
+
+function Contenido({guion, palabras, id}) {
+  const C = useTema();
+  const frame = useCurrentFrame();
+  const {width, height, durationInFrames} = useVideoConfig();
+  const horizontal = width > height;
+  const t = frame / FPS - OFFSET;
+  const plan = planificar(guion, palabras);
+  const {escenas, fin, finDe} = plan;
+  const cam = camaraDe(escenas);
+  const c = capas(plan, C);
+  const bloques = bloquesSubtitulos(palabras, horizontal ? 6 : 3);
+  const largo = guion.formato === 'largo';
+  return (
+    <AbsoluteFill style={{background: C.fondo}}>
+      <Mapa t={t} cam={cam} {...c} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
+      {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
+      {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={e} b={finDe(i, e.tarjeta.hasta || 0)} />)}
+      <Cabecera t={t} fin={fin} />
+      <Subtitulos t={t} bloques={bloques} fin={fin} />
+      {largo && escenas.map((e, i) => e.capitulo && <Capitulo key={i} t={t} a={e.s - 0.1} b={e.s + 2.8} num={e.num || ''} titulo={e.capitulo} />)}
+      {largo ? <PantallaFinal t={t} a={fin + 0.4} /> : <Cierre t={t} a={fin + 0.2} creditos={guion.cierre} />}
+      <Sequence from={Math.round(OFFSET * FPS)}><Audio src={staticFile(`${id}/narracion.mp3`)} /></Sequence>
+      {guion.musica && <Audio src={staticFile(`${id}/musica.mp3`)}
+        volume={(f) => interpolate(f, [0, 20, durationInFrames - 60, durationInFrames], [0, 0.16, 0.16, 0], CL) * (f > (fin + OFFSET) * FPS ? 1.9 : 1)} />}
+    </AbsoluteFill>
+  );
+}
+
+export const VideoGuion = ({guion, palabras, id}) => (
+  <TemaProvider tema={guion.tema}><Contenido guion={guion} palabras={palabras} id={id} /></TemaProvider>
+);

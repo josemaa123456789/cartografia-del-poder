@@ -1,0 +1,60 @@
+{
+  "formato": "short",
+  "tema": "glaciar",
+  "musica": "Silent_Partner_-_Grass.mp3",
+  "cierre": "Datos: El Orden Mundial, El Español, Euronews · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {"txt": "EL CORREDOR", "estilo": "pequeno", "a": 0.1},
+    {"txt": "DE SUWAŁKI", "estilo": "grande", "a": 0.6},
+    {"txt": "< 100 KM", "estilo": "oro", "a": 2.2}
+  ],
+  "escenas": [
+    {
+      "texto": "Este pasillo de menos de cien kilómetros es el único camino por tierra hacia los países bálticos.",
+      "cam": [23.5, 55.2, 16],
+      "lineas": [{"pts": [[22.79, 54.36], [22.95, 54.3], [23.1, 54.2], [23.3, 54.15], [23.5, 53.95]], "estilo": "frontera", "color": "oro"}],
+      "marcadores": [{"p": [23.05, 54.2]}]
+    },
+    {
+      "texto": "A un lado está Kaliningrado, un enclave ruso entre Polonia y Lituania. Al otro, Bielorrusia, aliada de Moscú.",
+      "cam": [23.2, 54.4, 9],
+      "resalte": {"RUS": "rojo", "BLR": "rojo"},
+      "hasta": 1,
+      "etiquetas": [{"p": [21.2, 54.75], "txt": "KALININGRADO\n(Rusia)", "tam": 34, "estilo": "rojo"}, {"p": [26.0, 53.6], "txt": "BIELORRUSIA", "tam": 38, "estilo": "rojo"}],
+      "lineas": [{"pts": [[22.79, 54.36], [22.95, 54.3], [23.1, 54.2], [23.3, 54.15], [23.5, 53.95]], "estilo": "frontera", "color": "oro"}]
+    },
+    {
+      "texto": "Entre ambos, la frontera entre Polonia y Lituania: el único enlace terrestre de Estonia, Letonia y Lituania con el resto de la OTAN y de la Unión Europea.",
+      "cam": [23.0, 54.2, 5],
+      "resalte": {"POL": "oro", "LTU": "oro"},
+      "lineas": [{"pts": [[22.79, 54.36], [22.95, 54.3], [23.1, 54.2], [23.3, 54.15], [23.5, 53.95]], "estilo": "frontera", "color": "oro"}],
+      "etiquetas": [{"p": [22.2, 53.85], "txt": "POLONIA", "tam": 36}, {"p": [23.9, 54.55], "txt": "LITUANIA", "tam": 36}, {"p": [23.15, 54.0], "txt": "Suwałki", "tam": 28, "estilo": "oro"}],
+      "marcadores": [{"p": [22.93, 54.1]}]
+    },
+    {
+      "texto": "Si ese paso se cortara, los tres países bálticos quedarían aislados por tierra.",
+      "cam": [24.5, 56.5, 14],
+      "resalte": {"EST": "oro", "LVA": "oro", "LTU": "oro", "RUS": "rojo", "BLR": "rojo"},
+      "lineas": [{"pts": [[22.79, 54.36], [22.95, 54.3], [23.1, 54.2], [23.3, 54.15], [23.5, 53.95]], "estilo": "frontera", "color": "rojo"}],
+      "etiquetas": [{"p": [25.5, 58.7], "txt": "ESTONIA", "tam": 32}, {"p": [25.5, 56.9], "txt": "LETONIA", "tam": 32}, {"p": [24.0, 55.4], "txt": "LITUANIA", "tam": 32}]
+    },
+    {
+      "texto": "Por eso, desde dos mil catorce, y sobre todo desde dos mil veintidós, la OTAN ha reforzado su presencia militar en la región.",
+      "cam": [23.5, 55.0, 10],
+      "atenuar": 0.35,
+      "tarjeta": {"tipo": "cronologia", "titulo": "La OTAN en el flanco este", "filas": [["2014", "Refuerzo tras la anexión de Crimea"], ["2022", "Nuevo refuerzo tras la invasión de Ucrania"]], "fuente": "El Español"}
+    },
+    {
+      "texto": "Y Polonia y Lituania mejoran la Vía Báltica, la carretera que cruza el corredor.",
+      "cam": [22.8, 53.6, 6],
+      "lineas": [{"pts": [[21.01, 52.23], [22.0, 52.9], [22.6, 53.6], [22.93, 54.1], [23.35, 54.4], [23.9, 54.9]], "estilo": "ruta"}],
+      "etiquetas": [{"p": [21.0, 52.5], "txt": "Varsovia", "tam": 30}, {"p": [24.35, 54.95], "txt": "Kaunas", "tam": 30}, {"p": [21.9, 53.3], "txt": "Vía Báltica", "tam": 30, "estilo": "oro"}]
+    },
+    {
+      "texto": "Un pasillo pequeño en el mapa, pero clave para la seguridad de Europa. Las fuentes, en la descripción.",
+      "cam": [22, 54, 30],
+      "marcadores": [{"p": [23.05, 54.2]}],
+      "resalte": {"RUS": "rojo", "BLR": "rojo"}
+    }
+  ]
+}
