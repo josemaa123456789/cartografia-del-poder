@@ -8,8 +8,8 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 01/12/2026 | 2026-12-ormuz-bloqueado | Short | Ormuz, bloqueado | noche | público: https://youtu.be/a_JMFW2Polg |
 | 01/12/2026 | 2026-12-estonia-frontera | Short | Estonia cierra su frontera con Rusia | radar | público: https://youtu.be/8lIAMa7hAYY |
 | 01/12/2026 | 2026-12-suwalki | Short | El corredor de Suwałki | glaciar | público: https://youtu.be/IOWxydY7dfw |
-| 01/12/2026 | 2026-12-29n-short | Short | 29-N: gana el PP, pero no solo | noche | en producción |
-| 01/12/2026 | 2026-12-29n-explicado | Largo | Las elecciones del 29-N explicadas | papel | en producción |
+| 01/12/2026 | 2026-12-29n-short | Short | 29-N: gana el PP, pero no solo | noche | público: https://youtu.be/kaDjXqDv9wQ |
+| 01/12/2026 | 2026-12-29n-explicado | Largo | Las elecciones del 29-N explicadas | papel | público: https://youtu.be/-z8Qjv9Q6p0 |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
