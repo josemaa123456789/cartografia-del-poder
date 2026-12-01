@@ -18,6 +18,13 @@ import '@fontsource/montserrat/800.css';
 import '@fontsource/montserrat/900.css';
 import paises from '../public/paises.json';
 
+// Caja de cada país (se calcula una vez) para dibujar solo los visibles en cada fotograma
+function caja(c, b = [180, 90, -180, -90]) {
+  if (typeof c[0] === 'number') { b[0] = Math.min(b[0], c[0]); b[1] = Math.min(b[1], c[1]); b[2] = Math.max(b[2], c[0]); b[3] = Math.max(b[3], c[1]); return b; }
+  c.forEach((x) => caja(x, b)); return b;
+}
+const CAJAS = paises.features.map((f) => caja(f.geometry.coordinates));
+
 // ---------- Temas de diseño (rotan entre vídeos) ----------
 const BASE = {
   fondo: '#08121d', mar: '#0b1a2a', tierra: '#18293b', borde: '#2c4560', grat: '#16304a',
@@ -109,6 +116,10 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
   const [lon, lat, ancho] = camara(cam, t);
   const proy = geoMercator().center([lon, lat]).scale(W / (ancho * Math.PI / 180)).translate([W / 2, H * (H > W ? 0.44 : 0.5)]);
   const camino = geoPath(proy);
+  // límites visibles (con margen) para descartar países fuera de cuadro
+  const [lo0, la0] = proy.invert([-W * 0.3, H * 1.3]);
+  const [lo1, la1] = proy.invert([W * 1.3, -H * 0.3]);
+  const visible = (i) => { const b = CAJAS[i]; return !(b[2] < lo0 || b[0] > lo1 || b[3] < la0 || b[1] > la1) || ancho > 120; };
   const linea = (pts) => 'M' + pts.map((p) => proy(p).map((v) => v.toFixed(1)).join(',')).join('L');
   const oscuro = Math.max(0, ...atenuar.map(([a, b, o]) => ventana(t, a, b, 0.5) * o));
   return (
@@ -126,6 +137,7 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
       <rect width={W} height={H} fill={C.mar} />
       <path d={camino(geoGraticule10())} fill="none" stroke={C.grat} strokeWidth={1} />
       {paises.features.map((f, i) => {
+        if (!visible(i)) return null;
         // resalte: [desde, hasta, color] o lista de ventanas [[desde, hasta, color], ...]
         const rr = resalte[f.properties.iso];
         const ws = rr ? (Array.isArray(rr[0]) ? rr : [rr]) : [];

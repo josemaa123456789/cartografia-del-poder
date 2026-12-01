@@ -58,8 +58,11 @@ def main(carpeta, voz=False, solo_fotogramas=False):
     comp = f"V-{c.name}"
     out = REM / "out" / f"{c.name}.mp4"
     if not solo_fotogramas:
+        import time
+        while subprocess.run(["pgrep", "-f", "scripts/voz.py"], capture_output=True).returncode == 0:
+            print("Esperando a que termine la generación de voz…", flush=True); time.sleep(30)
         sh("npx", "remotion", "render", "src/index.jsx", comp, out, "--browser-executable=/opt/pw-browsers/chromium",
-           "--log=error", "--concurrency=4", "--crf=18", cwd=REM)
+           "--log=error", "--concurrency=3", "--timeout=120000", "--crf=18", cwd=REM)
         sh("ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
            "-c:a", "aac", "-b:a", "192k", c / "video.mp4")
         fuente = c / "video.mp4"
