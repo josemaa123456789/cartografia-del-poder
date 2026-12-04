@@ -29,6 +29,9 @@ def asegurar_entorno():
     if not PY.exists():
         print("Creando el entorno de voz (solo la primera vez)…", flush=True)
         subprocess.check_call([sys.executable, "-m", "venv", str(VENV)])
+        if os.environ.get("CP_TORCH_CPU"):   # en GitHub Actions: PyTorch solo CPU (mucho más ligero)
+            subprocess.check_call([str(PY), "-m", "pip", "install", "-q", "torch==2.6.0", "torchaudio==2.6.0",
+                                   "--index-url", "https://download.pytorch.org/whl/cpu"])
         subprocess.check_call([str(PY), "-m", "pip", "install", "-q", *PAQUETES])
     env = {**os.environ, "HF_HUB_DISABLE_XET": "1", "TRANSFORMERS_VERBOSITY": "error"}
     os.execve(str(PY), [str(PY), __file__, *sys.argv[1:]], env)

@@ -1,0 +1,78 @@
+name: Producir vídeo
+
+# Genera la voz, renderiza, sube a YouTube EN PRIVADO y deja para revisión
+# videos/<carpeta>/hoja.png (fotogramas), transcripcion.txt y resultado.json.
+on:
+  workflow_dispatch:
+    inputs:
+      carpeta:
+        description: "Carpeta del vídeo (videos/AAAA-MM-tema) con guion.json y publicacion.json"
+        required: true
+      subir:
+        description: "si = subir a YouTube en privado; no = solo producir (prueba)"
+        required: false
+        default: "si"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: producir
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sistema
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+      - name: Caché de modelos de voz
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/cp-voz
+            ~/.cache/huggingface
+          key: voz-chatterbox-0.1.7-v1
+      - name: Remotion
+        working-directory: remotion
+        run: npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Voz y montaje
+        env:
+          CP_TORCH_CPU: "1"
+          CP_HILOS: "2"
+          HF_HUB_DISABLE_XET: "1"
+        run: python3 scripts/montar.py "${{ inputs.carpeta }}"
+      - name: Revisión (transcripción)
+        run: python3 scripts/revision.py "${{ inputs.carpeta }}"
+      - name: Dependencias de subida
+        if: ${{ inputs.subir == 'si' }}
+        run: pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+      - name: Subir a YouTube (privado)
+        if: ${{ inputs.subir == 'si' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/subir_youtube.py "${{ inputs.carpeta }}" "${{ inputs.carpeta }}/video.mp4" | tee subida.log
+      - name: Guardar resultados para revisión
+        env:
+          C: ${{ inputs.carpeta }}
+        run: |
+          N=$(basename "$C")
+          cp "remotion/out/$N-hoja.png" "$C/hoja.png"
+          ID=$(grep -o 'youtu.be/[A-Za-z0-9_-]*' subida.log 2>/dev/null | head -1 | cut -d/ -f2 || true)
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$C/video.mp4")
+          printf '{"video_id": "%s", "url": "https://youtu.be/%s", "duracion": %s, "estado": "privado"}\n' "$ID" "$ID" "$DUR" > "$C/resultado.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$C/hoja.png" "$C/transcripcion.txt" "$C/resultado.json" "$C/narracion.txt" "$C/palabras.json" "$C/narracion.mp3" 2>/dev/null || true
+          git commit -m "Producción: $N" || true
+          git pull --rebase -q && git push
