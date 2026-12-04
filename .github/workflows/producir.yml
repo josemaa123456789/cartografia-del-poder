@@ -75,4 +75,4 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add "$C/hoja.png" "$C/transcripcion.txt" "$C/resultado.json" "$C/narracion.txt" "$C/palabras.json" "$C/narracion.mp3" 2>/dev/null || true
           git commit -m "Producción: $N" || true
-          git pull --rebase -q && git push
+          git pull --rebase --autostash -q && git push
