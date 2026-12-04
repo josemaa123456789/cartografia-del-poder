@@ -7,8 +7,17 @@ on:
         description: "Carpeta del vídeo (p. ej. videos/2026-12-piloto-ormuz)"
         required: true
       video_url:
-        description: "Enlace directo al video.mp4 final"
-        required: true
+        description: "Enlace directo al video.mp4 final (o vacío si se usa rama)"
+        required: false
+        default: ""
+      rama:
+        description: "Rama de entrega que contiene videos/<carpeta>/video.mp4 (alternativa al enlace)"
+        required: false
+        default: ""
+      prueba:
+        description: "si = solo descarga y comprueba, sin subir"
+        required: false
+        default: "no"
       miniatura_url:
         description: "Enlace directo a la miniatura (opcional)"
         required: false
@@ -31,12 +40,20 @@ jobs:
         env:
           VIDEO_URL: ${{ inputs.video_url }}
           MINI_URL: ${{ inputs.miniatura_url }}
+          RAMA: ${{ inputs.rama }}
+          CARPETA: ${{ inputs.carpeta }}
         run: |
           mkdir -p entrega
-          curl -fsSL "$VIDEO_URL" -o entrega/video.mp4
+          if [ -n "$RAMA" ]; then
+            git fetch --depth 1 origin "$RAMA"
+            git show "FETCH_HEAD:$CARPETA/video.mp4" > entrega/video.mp4
+          else
+            curl -fsSL "$VIDEO_URL" -o entrega/video.mp4
+          fi
           if [ -n "$MINI_URL" ]; then curl -fsSL "$MINI_URL" -o entrega/miniatura.png; fi
           ls -la entrega
       - name: Subir
+        if: ${{ inputs.prueba != 'si' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
