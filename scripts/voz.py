@@ -34,7 +34,7 @@ def asegurar_entorno():
                                    "--index-url", "https://download.pytorch.org/whl/cpu"])
         subprocess.check_call([str(PY), "-m", "pip", "install", "-q", *PAQUETES])
     env = {**os.environ, "HF_HUB_DISABLE_XET": "1", "TRANSFORMERS_VERBOSITY": "error"}
-    os.execve(str(PY), [str(PY), __file__, *sys.argv[1:]], env)
+    os.execve(str(PY), [str(PY), os.path.abspath(sys.argv[0]), *sys.argv[1:]], env)
 
 
 def trozos(texto, maximo=260):
