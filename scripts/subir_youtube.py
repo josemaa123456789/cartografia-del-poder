@@ -29,8 +29,23 @@ def credenciales():
     return c
 
 
+def capitulos(carpeta):
+    """Marcas de tiempo de los capítulos (escenas con "capitulo") a partir de palabras.json."""
+    g = json.load(open(os.path.join(carpeta, "guion.json"), encoding="utf-8"))
+    p = json.load(open(os.path.join(carpeta, "palabras.json"), encoding="utf-8"))
+    idx, out = 0, ["0:00 Introducción"]
+    for e in g["escenas"]:
+        if e.get("capitulo"):
+            t = p[min(idx, len(p) - 1)]["s"] + 0.5
+            out.append(f"{int(t // 60)}:{int(t % 60):02d} {e['capitulo']}")
+        idx += len(e["texto"].split())
+    return "\n".join(out)
+
+
 def main(carpeta, video, miniatura=None):
     meta = json.load(open(os.path.join(carpeta, "publicacion.json"), encoding="utf-8"))
+    if "{CAPITULOS}" in meta.get("descripcion", ""):
+        meta["descripcion"] = meta["descripcion"].replace("{CAPITULOS}", capitulos(carpeta))
     yt = build("youtube", "v3", credentials=credenciales(), cache_discovery=False)
 
     estado = {
