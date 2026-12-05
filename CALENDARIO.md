@@ -10,6 +10,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 01/12/2026 | 2026-12-suwalki | Short | El corredor de Suwałki | glaciar | público: https://youtu.be/IOWxydY7dfw |
 | 01/12/2026 | 2026-12-29n-short | Short | 29-N: gana el PP, pero no solo | noche | público: https://youtu.be/kaDjXqDv9wQ |
 | 01/12/2026 | 2026-12-29n-explicado | Largo | Las elecciones del 29-N explicadas | papel | público: https://youtu.be/-z8Qjv9Q6p0 |
+| 05/12/2026 | 2026-12-luz-2027 | Short | La luz bajaría en 2027: peajes y cargos | brasa | público: https://youtu.be/mnUEUpUk_j8 (1.ª versión ll3Tg_YrVDs, privada: locución de «CNMC» errónea) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
