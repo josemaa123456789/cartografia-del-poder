@@ -1,0 +1,158 @@
+{
+ "formato": "short",
+ "tema": "brasa",
+ "musica": "Density__Time_-_GrowthDecay_Loop.mp3",
+ "cierre": "Datos: CNMC (RAP/DE/009/26) · MITECO (propuesta de Orden de cargos 2027) · BOE · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "LA LUZ",
+   "estilo": "pequeno",
+   "a": 0.1
+  },
+  {
+   "txt": "BAJA EN 2027",
+   "estilo": "grande",
+   "a": 0.9
+  },
+  {
+   "txt": "LA PARTE REGULADA",
+   "estilo": "oro",
+   "a": 2.3
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "La parte regulada de tu factura de la luz bajaría en dos mil veintisiete. Son dos propuestas, aún sin aprobar.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "La primera, de la CNMC: bajar los peajes, que financian las redes, un tres coma siete por ciento de media. En los hogares, un dos coma siete.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Rebaja de los peajes en 2027 (%)",
+    "datos": [
+     {
+      "etiqueta": "Media",
+      "valor": 3.7
+     },
+     {
+      "etiqueta": "Hogares (2.0 TD)",
+      "valor": 2.7,
+      "destacar": true
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "CNMC, memoria RAP/DE/009/26"
+   }
+  },
+  {
+   "texto": "¿Por qué? Se espera que el consumo crezca un tres coma seis por ciento, y casi el mismo coste de las redes se reparte entre más kilovatios hora.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Demanda prevista en 2027",
+    "cifra": 3.6,
+    "decimales": 1,
+    "prefijo": "+",
+    "sufijo": " %",
+    "texto": "De 240.410 a 249.122 GWh",
+    "fuente": "CNMC, memoria RAP/DE/009/26"
+   }
+  },
+  {
+   "texto": "La segunda, del Ministerio para la Transición Ecológica: recortar un cinco coma seis por ciento los cargos que pagan los hogares, en potencia y en energía.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Cargos de los hogares en 2027",
+    "cifra": 5.6,
+    "decimales": 1,
+    "prefijo": "-",
+    "sufijo": " %",
+    "texto": "Frente a los precios de 2026",
+    "fuente": "MITECO (propuesta de Orden) y BOE-A-2025-26705"
+   }
+  },
+  {
+   "texto": "Ojo: peajes y cargos son solo una parte del recibo. El precio de la energía y los impuestos van aparte.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Qué paga tu factura",
+    "items": [
+     "Peajes: redes (baja)",
+     "Cargos: costes del sistema (baja)",
+     "Energía: precio de mercado (aparte)",
+     "Impuestos (aparte)"
+    ]
+   }
+  },
+  {
+   "texto": "La CNMC recoge alegaciones hasta el dieciséis de diciembre. Si se aprueban, los nuevos precios se aplicarán desde el uno de enero. Las fuentes, en la descripción.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Calendario",
+    "filas": [
+     [
+      "16 DIC",
+      "Fin de alegaciones a los peajes"
+     ],
+     [
+      "1 ENE 2027",
+      "Entrada en vigor prevista"
+     ]
+    ],
+    "fuente": "CNMC y MITECO"
+   }
+  }
+ ]
+}
