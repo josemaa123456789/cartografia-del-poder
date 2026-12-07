@@ -14,6 +14,15 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
+## Semana 50 (planificado · `investigacion/2026-S50.md`)
+
+- Lun 7 · Short · Cómo se forma un Gobierno: del 23-D a la investidura (política española)
+- **Mar 8 · Largo · Los cascos azules se van del Líbano** (internacional)
+- Mié 9 · Short · Hacinamiento: España dobla su tasa (sociedad)
+- Jue 10 · Short · Navantia entra en el Top 100 mundial de armamento (economía)
+- **Vie 11 · Largo · Récord mundial de ventas de armas** (economía)
+- Sáb 12 · Short · España en el Líbano: veinte años de FINUL (internacional)
+
 ## Catálogo de temas que no caducan (ideas)
 
 - Estrechos: Ormuz, Malaca, Bab el-Mandeb, Bósforo, Gibraltar, Panamá, Suez.
@@ -26,3 +35,6 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - El Sahel: golpes de Estado y retirada de Francia.
 - El agua del Nilo y la presa del Renacimiento.
 - Por qué Bolivia no tiene mar.
+- La industria de defensa europea: quién fabrica qué (SIPRI Top 100).
+- Misiones de paz de la ONU: dónde siguen desplegados los cascos azules.
+- Hacinamiento y vivienda en Europa (Eurostat).
