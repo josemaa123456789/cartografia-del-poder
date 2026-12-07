@@ -5,3 +5,4 @@ videos/*/*.wav
 remotion/node_modules/
 remotion/out/
 remotion/public/*.mp3
+__pycache__/
