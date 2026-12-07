@@ -12,5 +12,5 @@ for i in $(seq 1 60); do
   [ "$ID" != "$ANTES" ] && [ "$ST" = completed ] && break
 done
 J=$(gh api "repos/$R/actions/runs/$ID/jobs" --jq '.jobs[0].id')
-gh api "repos/$R/actions/jobs/$J/logs" 2>/dev/null | grep -E "Vídeo subido|Estado pedido|Error|error:" | sed 's/^[^ ]* //' | head -5
+gh api "repos/$R/actions/jobs/$J/logs" 2>/dev/null | grep -E "Vídeo subido|Estado pedido|Canal:|Monetización|Error|error:" | sed 's/^[^ ]* //' | head -12
 echo "resultado: $CO"
