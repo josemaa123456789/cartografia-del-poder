@@ -1,0 +1,55 @@
+{
+ "formato": "short",
+ "tema": "radar",
+ "musica": "Patrick_Patrikios_-_Feels.mp3",
+ "cierre": "Datos: Constitución española, art. 99 (BOE) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {"txt": "¿CÓMO SE FORMA", "estilo": "pequeno", "a": 0.1},
+  {"txt": "UN GOBIERNO?", "estilo": "grande", "a": 0.8},
+  {"txt": "LAS REGLAS", "estilo": "oro", "a": 2.0}
+ ],
+ "escenas": [
+  {
+   "texto": "El nuevo Congreso se constituye el veintitrés de diciembre. Ahí empieza la cuenta atrás para formar Gobierno.",
+   "cam": [-3.7, 40.4, 6],
+   "resalte": {"ESP": "oro"},
+   "marcadores": [{"p": [-3.7, 40.42], "tipo": "pulso", "color": "rojo"}],
+   "etiquetas": [{"p": [-3.7, 40.0], "txt": "MADRID", "tam": 36, "estilo": "oro"}]
+  },
+  {
+   "texto": "Primero, el Rey consulta a los representantes de los grupos políticos y propone un candidato a través del presidente del Congreso.",
+   "cam": [-3.7, 40.0, 14],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.35,
+   "tarjeta": {"tipo": "texto", "antetitulo": "Paso 1", "titulo": "Consultas del Rey", "destacado": "y propuesta de candidato", "fuente": "Constitución, art. 99.1"}
+  },
+  {
+   "texto": "El candidato expone su programa y pide la confianza. En la primera votación necesita mayoría absoluta: ciento setenta y seis de trescientos cincuenta diputados.",
+   "cam": [-3.7, 40.0, 14],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.35,
+   "tarjeta": {"tipo": "cifra", "antetitulo": "Primera votación: mayoría absoluta", "cifra": 176, "texto": "de 350 diputados", "fuente": "Constitución, art. 99.3"}
+  },
+  {
+   "texto": "Si no la alcanza, se vota otra vez cuarenta y ocho horas después. Entonces basta la mayoría simple: más síes que noes.",
+   "cam": [-3.7, 40.0, 14],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.35,
+   "tarjeta": {"tipo": "texto", "antetitulo": "Paso 2 · 48 horas después", "titulo": "Segunda votación:", "destacado": "más síes que noes", "fuente": "Constitución, art. 99.3"}
+  },
+  {
+   "texto": "Y si en dos meses desde la primera votación nadie logra la confianza, se disuelven las Cortes y hay nuevas elecciones.",
+   "cam": [-3.7, 40.0, 14],
+   "resalte": {"ESP": "rojo"},
+   "atenuar": 0.35,
+   "tarjeta": {"tipo": "texto", "antetitulo": "Plazo", "titulo": "Dos meses", "destacado": "o nuevas elecciones", "fuente": "Constitución, art. 99.5"}
+  },
+  {
+   "texto": "Ahora negocian el PP y Vox, que juntos superan los ciento setenta y seis escaños. La investidura se prevé para enero. Las fuentes, en la descripción.",
+   "cam": [-3.7, 40.0, 14],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.3,
+   "tarjeta": {"tipo": "cronologia", "titulo": "Calendario", "filas": [["23 DIC", "Se constituyen las Cortes"], ["ENERO", "Investidura prevista"]], "fuente": "BOE (convocatoria) y prensa"}
+  }
+ ]
+}
