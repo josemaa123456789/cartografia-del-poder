@@ -4,7 +4,7 @@
  "musica": "Silent_Partner_-_Grass.mp3",
  "escenas": [
   {
-   "texto": "Durante casi medio siglo, miles de soldados con casco azul han vigilado la frontera entre el Líbano e Israel, una de las más tensas del mundo. Ahora la ONU ha decidido cerrar la misión. ¿Qué era la FINUL, qué papel ha tenido España y qué puede pasar cuando se vayan los cascos azules?",
+   "texto": "Durante casi medio siglo, miles de soldados con casco azul han vigilado la frontera entre el Líbano e Israel, una de las más tensas del mundo. Ahora Naciones Unidas ha decidido cerrar la misión. En este vídeo vemos qué era la FINUL, qué papel ha tenido España y qué puede pasar cuando se vayan los cascos azules.",
    "cam": [
     35.6,
     33.3,
@@ -72,7 +72,7 @@
    }
   },
   {
-   "texto": "Su encargo inicial era confirmar la retirada de las tropas israelíes del sur del Líbano, restaurar la paz y ayudar al Gobierno libanés a recuperar su autoridad en la zona.",
+   "texto": "Su encargo inicial era confirmar la retirada de los soldados israelíes del sur del Líbano, restaurar la paz y ayudar al Gobierno libanés a recuperar su autoridad en la zona.",
    "cam": [
     35.45,
     33.25,
@@ -192,7 +192,7 @@
    }
   },
   {
-   "texto": "El gran cambio llegó en dos mil seis, tras la guerra entre Israel y Hezbolá. El once de agosto, el Consejo de Seguridad aprobó la resolución mil setecientos uno y reforzó la misión.",
+   "texto": "El gran cambio llegó en dos mil seis, tras la guerra entre Israel y la milicia libanesa del sur. El once de agosto, el Consejo de Seguridad aprobó la resolución mil setecientos uno y reforzó la misión.",
    "capitulo": "La Línea Azul y el Litani",
    "num": 2,
    "cam": [
@@ -262,7 +262,7 @@
    }
   },
   {
-   "texto": "Hasta entonces, la FINUL tenía unos dos mil soldados. La ONU autorizó elevarla hasta un máximo de quince mil, y amplió sus tareas: acompañar al ejército libanés en su despliegue por el sur, facilitar la ayuda humanitaria y el regreso de los desplazados.",
+   "texto": "Hasta entonces, la FINUL tenía unos dos mil soldados. Naciones Unidas autorizó elevarla hasta un máximo de quince mil, y amplió sus tareas: acompañar al ejército libanés en su despliegue por el sur, facilitar la ayuda humanitaria y el regreso de los desplazados.",
    "cam": [
     35.6,
     33.3,
@@ -294,7 +294,7 @@
    "cam": [
     35.45,
     33.2,
-    1.6
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -356,7 +356,7 @@
    "cam": [
     35.45,
     33.25,
-    1.8
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -453,11 +453,11 @@
    ]
   },
   {
-   "texto": "Es una franja estrecha entre la frontera y el río, pero ha sido durante años uno de los lugares más vigilados del mundo, y también uno de los más castigados por cada nueva escalada entre Israel y Hezbolá.",
+   "texto": "Es una franja estrecha entre la frontera y el río, pero ha sido durante años uno de los lugares más vigilados del mundo, y también uno de los más castigados por cada nueva escalada en la frontera.",
    "cam": [
     35.45,
     33.25,
-    1.8
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -609,11 +609,11 @@
    }
   },
   {
-   "texto": "Italia, España y Francia son los tres grandes contribuyentes europeos. Entre los tres suman más de dos mil soldados, más de una cuarta parte de toda la fuerza.",
+   "texto": "Los tres grandes contribuyentes europeos son Italia, España y Francia. Entre los tres suman más de dos mil soldados, más de una cuarta parte de toda la fuerza.",
    "cam": [
-    20,
-    42,
-    40
+    14,
+    40,
+    50
    ],
    "resalte": {
     "ITA": "oro",
@@ -680,7 +680,7 @@
    "cam": [
     35.35,
     33.2,
-    1.4
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -754,7 +754,7 @@
    "cam": [
     35.35,
     33.2,
-    1.4
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -793,7 +793,7 @@
    "cam": [
     35.45,
     33.25,
-    1.2
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -874,7 +874,7 @@
    "cam": [
     35.45,
     33.25,
-    1.2
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -947,7 +947,7 @@
    "cam": [
     35.45,
     33.25,
-    1.2
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -977,7 +977,7 @@
    "cam": [
     35.59,
     33.36,
-    0.9
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -1065,7 +1065,7 @@
    "cam": [
     35.45,
     33.25,
-    1.2
+    2.2
    ],
    "resalte": {
     "LBN": "oro"
@@ -1087,7 +1087,7 @@
    "cam": [
     35.45,
     33.2,
-    1.6
+    2.2
    ],
    "resalte": {
     "LBN": "oro",
@@ -1165,7 +1165,7 @@
    ]
   },
   {
-   "texto": "La gran pregunta es quién ocupará el espacio que deja la ONU. Sin la FINUL, el ejército libanés tendrá que asumir solo la vigilancia del sur, en una de las fronteras más tensas de Oriente Próximo. Y la zona entre la Línea Azul y el Litani seguirá siendo el punto que más miren las cancillerías.",
+   "texto": "La gran pregunta es quién ocupará el espacio que deja Naciones Unidas. Sin la FINUL, el ejército libanés tendrá que asumir solo la vigilancia del sur, en una de las fronteras más tensas de Oriente Próximo. Y la zona entre la Línea Azul y el Litani seguirá siendo el punto que más miren las cancillerías.",
    "cam": [
     35.6,
     33.3,
