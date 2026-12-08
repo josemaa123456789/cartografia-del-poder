@@ -12,7 +12,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 01/12/2026 | 2026-12-29n-explicado | Largo | Las elecciones del 29-N explicadas | papel | público: https://youtu.be/-z8Qjv9Q6p0 |
 | 05/12/2026 | 2026-12-luz-2027 | Short | La luz bajaría en 2027: peajes y cargos | brasa | público: https://youtu.be/mnUEUpUk_j8 (1.ª versión ll3Tg_YrVDs, privada: locución de «CNMC» errónea) |
 | 07/12/2026 | 2026-12-investidura | Short | ¿Cómo se forma un Gobierno? La investidura | radar | público: https://youtu.be/GboGPM5HWAw (1.ª versión H3zkXiOopLY, privada: «PP y Vox» mal locutado) |
-| 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | privado: https://youtu.be/BMUyKrxjz50 (locución de «milicia chií libanesa» ilegible; pendiente de decisión del propietario) · 1.ª versión OursoDAqE7Y, privada |
+| 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | público: https://youtu.be/Pg-Oyr5pntU (versiones previas OursoDAqE7Y y BMUyKrxjz50, privadas: locución errónea) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
