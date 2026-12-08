@@ -1,0 +1,1231 @@
+{
+ "formato": "largo",
+ "tema": "noche",
+ "musica": "Silent_Partner_-_Grass.mp3",
+ "escenas": [
+  {
+   "texto": "Durante casi medio siglo, miles de soldados con casco azul han vigilado la frontera entre el Líbano e Israel, una de las más tensas del mundo. Ahora la ONU ha decidido cerrar la misión. ¿Qué era la FINUL, qué papel ha tenido España y qué puede pasar cuando se vayan los cascos azules?",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro",
+    "ISR": "rojo"
+   }
+  },
+  {
+   "texto": "Lo vemos en cinco capítulos: de dónde viene la misión, qué frontera vigila, quién la forma, qué ha hecho España allí y cómo será la retirada. Con mapas y con las cifras oficiales de Naciones Unidas y del Ministerio de Defensa.",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      35.85,
+      33.9
+     ],
+     "txt": "LÍBANO",
+     "tam": 40,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      34.95,
+      32.6
+     ],
+     "txt": "ISRAEL",
+     "tam": 36,
+     "estilo": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "La Fuerza Interina de Naciones Unidas en el Líbano, la FINUL, nació el diecinueve de marzo de mil novecientos setenta y ocho, con las resoluciones cuatrocientos veinticinco y cuatrocientos veintiséis del Consejo de Seguridad.",
+   "capitulo": "Una misión de 1978",
+   "num": 1,
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Origen",
+    "filas": [
+     [
+      "19 MAR 1978",
+      "Resoluciones 425 y 426: nace la FINUL"
+     ]
+    ],
+    "fuente": "FINUL (unifil.unmissions.org)"
+   }
+  },
+  {
+   "texto": "Su encargo inicial era confirmar la retirada de las tropas israelíes del sur del Líbano, restaurar la paz y ayudar al Gobierno libanés a recuperar su autoridad en la zona.",
+   "cam": [
+    35.45,
+    33.25,
+    2.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Mandato de 1978",
+    "items": [
+     "Confirmar la retirada israelí",
+     "Restaurar la paz y la seguridad",
+     "Apoyar la autoridad del Estado libanés"
+    ],
+    "fuente": "FINUL, mandato"
+   }
+  },
+  {
+   "texto": "Se llamaba interina, es decir, provisional. Pero la renovación se repitió año tras año, y la misión se quedó cuarenta y ocho años en el sur del Líbano.",
+   "cam": [
+    35.45,
+    33.25,
+    2.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Años de misión",
+    "cifra": 48,
+    "texto": "1978-2026",
+    "fuente": "FINUL"
+   }
+  },
+  {
+   "texto": "El gran cambio llegó en dos mil seis, tras la guerra entre Israel y Hezbolá. El once de agosto, el Consejo de Seguridad aprobó la resolución mil setecientos uno y reforzó la misión.",
+   "capitulo": "La Línea Azul y el Litani",
+   "num": 2,
+   "cam": [
+    35.45,
+    33.25,
+    2.2
+   ],
+   "resalte": {
+    "LBN": "oro",
+    "ISR": "rojo"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "2006",
+    "filas": [
+     [
+      "JUL 2006",
+      "Guerra entre Israel y Hezbolá"
+     ],
+     [
+      "11 AGO 2006",
+      "Resolución 1701"
+     ]
+    ],
+    "fuente": "FINUL y Ministerio de Defensa"
+   }
+  },
+  {
+   "texto": "Hasta entonces, la FINUL tenía unos dos mil soldados. La ONU autorizó elevarla hasta un máximo de quince mil, y amplió sus tareas: acompañar al ejército libanés en su despliegue por el sur, facilitar la ayuda humanitaria y el regreso de los desplazados.",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Efectivos de la FINUL",
+    "datos": [
+     {
+      "etiqueta": "Antes de 2006",
+      "valor": 2000
+     },
+     {
+      "etiqueta": "Máximo autorizado (1701)",
+      "valor": 15000,
+      "destacar": true
+     }
+    ],
+    "fuente": "Ministerio de Defensa y ONU (A/66/701)"
+   }
+  },
+  {
+   "texto": "Desde entonces, los cascos azules vigilan el cese de las hostilidades a lo largo de la Línea Azul, la línea de separación entre el Líbano e Israel.",
+   "cam": [
+    35.45,
+    33.2,
+    1.6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      35.3,
+      33.0
+     ],
+     "txt": "LÍNEA AZUL",
+     "tam": 32,
+     "estilo": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "La resolución fija otro límite clave: el río Litani. Entre la Línea Azul y el río debía quedar una zona sin armas ni combatientes, salvo el ejército libanés y la propia FINUL.",
+   "cam": [
+    35.45,
+    33.25,
+    1.8
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    },
+    {
+     "pts": [
+      [
+       35.95,
+       33.85
+      ],
+      [
+       35.7,
+       33.55
+      ],
+      [
+       35.58,
+       33.4
+      ],
+      [
+       35.52,
+       33.32
+      ],
+      [
+       35.4,
+       33.31
+      ],
+      [
+       35.24,
+       33.34
+      ]
+     ],
+     "estilo": "ruta",
+     "color": "oro"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      35.28,
+      33.4
+     ],
+     "txt": "RÍO LITANI",
+     "tam": 32,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      35.3,
+      33.0
+     ],
+     "txt": "LÍNEA AZUL",
+     "tam": 28,
+     "estilo": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Es una franja estrecha entre la frontera y el río, pero ha sido durante años uno de los lugares más vigilados del mundo, y también uno de los más castigados por cada nueva escalada entre Israel y Hezbolá.",
+   "cam": [
+    35.45,
+    33.25,
+    1.8
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    },
+    {
+     "pts": [
+      [
+       35.95,
+       33.85
+      ],
+      [
+       35.7,
+       33.55
+      ],
+      [
+       35.58,
+       33.4
+      ],
+      [
+       35.52,
+       33.32
+      ],
+      [
+       35.4,
+       33.31
+      ],
+      [
+       35.24,
+       33.34
+      ]
+     ],
+     "estilo": "ruta",
+     "color": "oro"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      35.4,
+      33.2
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Hoy la FINUL tiene unos siete mil quinientos cascos azules de cuarenta y cinco países, según los datos de la propia misión a cuatro de noviembre.",
+   "capitulo": "Quién está en el sur del Líbano",
+   "num": 3,
+   "cam": [
+    35.45,
+    33.25,
+    2.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Cascos azules de la FINUL",
+    "cifra": 7485,
+    "texto": "de 45 países (4 de noviembre de 2026)",
+    "fuente": "FINUL, países contribuyentes"
+   }
+  },
+  {
+   "texto": "Los mayores contingentes son los de Italia, Indonesia, España, la India, Ghana y Francia. España es el tercer país que más soldados aporta.",
+   "cam": [
+    35.45,
+    33.25,
+    2.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Mayores contingentes (4/11/2026)",
+    "datos": [
+     {
+      "etiqueta": "Italia",
+      "valor": 761
+     },
+     {
+      "etiqueta": "Indonesia",
+      "valor": 757
+     },
+     {
+      "etiqueta": "España",
+      "valor": 667,
+      "destacar": true
+     },
+     {
+      "etiqueta": "India",
+      "valor": 631
+     },
+     {
+      "etiqueta": "Ghana",
+      "valor": 625
+     },
+     {
+      "etiqueta": "Francia",
+      "valor": 608
+     }
+    ],
+    "fuente": "FINUL, países contribuyentes"
+   }
+  },
+  {
+   "texto": "Italia, España y Francia son los tres grandes contribuyentes europeos. Entre los tres suman más de dos mil soldados, más de una cuarta parte de toda la fuerza.",
+   "cam": [
+    20,
+    42,
+    40
+   ],
+   "resalte": {
+    "ITA": "oro",
+    "ESP": "oro",
+    "FRA": "oro",
+    "LBN": "rojo"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      12.5,
+      42.5
+     ],
+     "txt": "761",
+     "tam": 34,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      -3.7,
+      40.2
+     ],
+     "txt": "667",
+     "tam": 34,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      2.3,
+      46.8
+     ],
+     "txt": "608",
+     "tam": 34,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "La lista es muy diversa. Hay grandes contingentes de Asia, como los de Malasia, Nepal o China, junto a países europeos como Alemania, Irlanda, Austria o Polonia. En total, cuarenta y cinco banderas.",
+   "cam": [
+    60,
+    25,
+    150
+   ],
+   "resalte": {
+    "MYS": "oro",
+    "NPL": "oro",
+    "CHN": "oro",
+    "DEU": "oro",
+    "IRL": "oro",
+    "AUT": "oro",
+    "POL": "oro",
+    "ITA": "oro",
+    "IDN": "oro",
+    "ESP": "oro",
+    "IND": "oro",
+    "GHA": "oro",
+    "FRA": "oro",
+    "LBN": "rojo"
+   }
+  },
+  {
+   "texto": "El cuartel general de la misión está en Naqura, junto al mar, a pocos kilómetros de la Línea Azul. Desde allí se coordinan los sectores en que se divide el sur del país.",
+   "cam": [
+    35.35,
+    33.2,
+    1.4
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      35.14,
+      33.12
+     ],
+     "txt": "NAQURA",
+     "tam": 30,
+     "estilo": "agua"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      35.14,
+      33.12
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "España llegó en dos mil seis, con la misión reforzada. El Parlamento respaldó el envío casi por unanimidad, con solo dos abstenciones, y fijó un máximo de mil cien militares. Desde dos mil doce, el contingente se ha mantenido entre seiscientos y setecientos.",
+   "capitulo": "España en el Líbano",
+   "num": 4,
+   "cam": [
+    35.35,
+    33.2,
+    1.4
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      35.14,
+      33.12
+     ],
+     "txt": "NAQURA",
+     "tam": 30,
+     "estilo": "agua"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Máximo del contingente español",
+    "cifra": 1100,
+    "texto": "militares (desde 2012, entre 600 y 700)",
+    "fuente": "Ministerio de Defensa"
+   }
+  },
+  {
+   "texto": "El grueso del contingente está en la base Miguel de Cervantes, cerca de Marjayún, donde España dirige el cuartel general del sector Este. También hay militares españoles en Naqura.",
+   "cam": [
+    35.45,
+    33.25,
+    1.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    },
+    {
+     "p": [
+      35.14,
+      33.12
+     ],
+     "txt": "NAQURA",
+     "tam": 30,
+     "estilo": "agua"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "Sus tareas son muy concretas: patrullas a pie y en vehículo junto a la Línea Azul, puestos de observación y trabajo conjunto con las Fuerzas Armadas libanesas. El objetivo es que se cumpla la resolución mil setecientos uno y evitar que cualquier incidente se convierta en una escalada.",
+   "cam": [
+    35.45,
+    33.25,
+    1.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Qué hacen los militares españoles",
+    "items": [
+     "Patrullas junto a la Línea Azul",
+     "Puestos de observación",
+     "Apoyo al ejército libanés"
+    ],
+    "fuente": "Ministerio de Defensa"
+   }
+  },
+  {
+   "texto": "Hoy hay alrededor de seiscientos cincuenta militares españoles desplegados. Desde el inicio de la misión han muerto en el Líbano quince militares españoles.",
+   "cam": [
+    35.45,
+    33.25,
+    1.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ],
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Militares españoles fallecidos en el Líbano",
+    "cifra": 15,
+    "texto": "desde el inicio de la misión",
+    "fuente": "Ministerio de Defensa"
+   }
+  },
+  {
+   "texto": "El riesgo sigue presente. En junio de este año, un ataque contra la base Miguel de Cervantes mató a un casco azul serbio e hirió a dos militares españoles.",
+   "cam": [
+    35.59,
+    33.36,
+    0.9
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "tipo": "explosion",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "El veintiocho de agosto de dos mil veinticinco, el Consejo de Seguridad aprobó por unanimidad la resolución dos mil setecientos noventa. Prorrogó la FINUL por última vez, hasta el treinta y uno de diciembre de dos mil veintiséis.",
+   "capitulo": "La retirada",
+   "num": 5,
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Resolución 2790 (2025)",
+    "titulo": "Última prórroga:",
+    "destacado": "hasta el 31 de diciembre de 2026",
+    "fuente": "FINUL y ONU"
+   }
+  },
+  {
+   "texto": "Después llega la reducción y la retirada, que debe completarse a lo largo de dos mil veintisiete. La misión prevé sacar a casi todo su personal uniformado antes de mediados de año.",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Calendario de salida",
+    "filas": [
+     [
+      "28 AGO 2025",
+      "Resolución 2790"
+     ],
+     [
+      "31 DIC 2026",
+      "Fin del mandato"
+     ],
+     [
+      "MEDIADOS 2027",
+      "Salida de casi todos los cascos azules"
+     ],
+     [
+      "FINAL 2027",
+      "Retirada completa"
+     ]
+    ],
+    "fuente": "FINUL, ONU y prensa"
+   }
+  },
+  {
+   "texto": "Para España, el relevo de noviembre ha sido el último de la misión. Los militares que llegaron entonces a la base Miguel de Cervantes serán los que cierren veinte años de presencia española en el sur del Líbano.",
+   "cam": [
+    35.45,
+    33.25,
+    1.2
+   ],
+   "resalte": {
+    "LBN": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      35.59,
+      33.36
+     ],
+     "txt": "MARJAYÚN",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "El Consejo pidió aplicar por completo la resolución mil setecientos uno, con pleno respeto a la Línea Azul y el fin de las hostilidades.",
+   "cam": [
+    35.45,
+    33.2,
+    1.6
+   ],
+   "resalte": {
+    "LBN": "oro",
+    "ISR": "rojo"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    },
+    {
+     "pts": [
+      [
+       35.95,
+       33.85
+      ],
+      [
+       35.7,
+       33.55
+      ],
+      [
+       35.58,
+       33.4
+      ],
+      [
+       35.52,
+       33.32
+      ],
+      [
+       35.4,
+       33.31
+      ],
+      [
+       35.24,
+       33.34
+      ]
+     ],
+     "estilo": "ruta",
+     "color": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "La gran pregunta es quién ocupará el espacio que deja la ONU. Sin la FINUL, el ejército libanés tendrá que asumir solo la vigilancia del sur, en una de las fronteras más tensas de Oriente Próximo. Y la zona entre la Línea Azul y el Litani seguirá siendo el punto que más miren las cancillerías.",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro",
+    "ISR": "rojo"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       35.1,
+       33.09
+      ],
+      [
+       35.2,
+       33.08
+      ],
+      [
+       35.35,
+       33.06
+      ],
+      [
+       35.47,
+       33.08
+      ],
+      [
+       35.53,
+       33.12
+      ],
+      [
+       35.57,
+       33.24
+      ],
+      [
+       35.62,
+       33.26
+      ],
+      [
+       35.81,
+       33.33
+      ]
+     ],
+     "estilo": "frontera",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Cuarenta y ocho años después, los cascos azules se van del Líbano. Para España se cierran veinte años de misión, con quince militares fallecidos y miles de soldados que han pasado por Marjayún. Las fuentes de todos los datos están en la descripción. Gracias por vernos.",
+   "cam": [
+    35.6,
+    33.3,
+    6
+   ],
+   "resalte": {
+    "LBN": "oro"
+   }
+  }
+ ]
+}
