@@ -13,6 +13,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 05/12/2026 | 2026-12-luz-2027 | Short | La luz bajaría en 2027: peajes y cargos | brasa | público: https://youtu.be/mnUEUpUk_j8 (1.ª versión ll3Tg_YrVDs, privada: locución de «CNMC» errónea) |
 | 07/12/2026 | 2026-12-investidura | Short | ¿Cómo se forma un Gobierno? La investidura | radar | público: https://youtu.be/GboGPM5HWAw (1.ª versión H3zkXiOopLY, privada: «PP y Vox» mal locutado) |
 | 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | público: https://youtu.be/Pg-Oyr5pntU (versiones previas OursoDAqE7Y y BMUyKrxjz50, privadas: locución errónea) |
+| 09/12/2026 | 2026-12-hacinamiento | Short | España, más hacinada: el doble que en 2018 | glaciar | público: https://youtu.be/PGzqev4MGBc |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
