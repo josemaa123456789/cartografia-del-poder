@@ -1,0 +1,170 @@
+{
+ "formato": "short",
+ "tema": "brasa",
+ "musica": "Godmode_-_Traversing.mp3",
+ "cierre": "Datos: SIPRI Top 100 (2026) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "ARMAS",
+   "estilo": "pequeno",
+   "a": 0.1
+  },
+  {
+   "txt": "RÉCORD MUNDIAL",
+   "estilo": "grande",
+   "a": 0.8
+  },
+  {
+   "txt": "Y UNA EMPRESA ESPAÑOLA",
+   "estilo": "oro",
+   "a": 2.2
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "Las cien mayores empresas de armamento del mundo ingresaron en dos mil veinticinco setecientos sesenta y seis mil millones de dólares por armas y servicios militares. Es un récord.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Ingresos por armas del Top 100 (2025)",
+    "cifra": 766,
+    "sufijo": " mil M$",
+    "texto": "+7,7 % respecto a 2024",
+    "fuente": "SIPRI Top 100 (diciembre de 2026)"
+   }
+  },
+  {
+   "texto": "Solo una de esas cien empresas es española: Navantia, la constructora naval pública.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Sus ingresos por armas crecieron un veintiséis por ciento, hasta mil setecientos millones de dólares. Y sube del puesto ochenta y nueve al ochenta y tres.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Navantia: ingresos por armas (M$)",
+    "datos": [
+     {
+      "etiqueta": "2024 · puesto 89",
+      "valor": 1350
+     },
+     {
+      "etiqueta": "2025 · puesto 83",
+      "valor": 1700,
+      "destacar": true
+     }
+    ],
+    "fuente": "SIPRI Top 100 (dólares constantes de 2025)"
+   }
+  },
+  {
+   "texto": "Es una de las diez empresas europeas que más crecieron. Europa se rearma: las veintisiete compañías europeas de la lista aumentaron sus ingresos, un trece por ciento en conjunto.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "FRA": "",
+    "DEU": "",
+    "ITA": "",
+    "GBR": "",
+    "SWE": "",
+    "POL": "",
+    "CZE": "",
+    "NOR": "",
+    "FIN": "",
+    "UKR": "",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Crecimiento en Europa, 2024-25 (%)",
+    "datos": [
+     {
+      "etiqueta": "Czechoslovak Group",
+      "valor": 54
+     },
+     {
+      "etiqueta": "Rheinmetall",
+      "valor": 28
+     },
+     {
+      "etiqueta": "Navantia",
+      "valor": 26,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Saab",
+      "valor": 23
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Y la defensa ya es casi todo su negocio: el setenta y seis por ciento de los ingresos de Navantia viene de las armas.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Peso de las armas en Navantia",
+    "cifra": 76,
+    "sufijo": " %",
+    "texto": "de sus ingresos totales en 2025",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Un apunte: algunos medios dicen que entra por primera vez en la lista. No es así, ya estaba en ediciones anteriores. Fuentes, en la descripción.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Dato comprobado",
+    "titulo": "No es su estreno:",
+    "destacado": "ya estaba en el Top 100 de 2023 y 2024",
+    "fuente": "SIPRI, fichas Top 100 de 2024 y 2025"
+   }
+  }
+ ]
+}
