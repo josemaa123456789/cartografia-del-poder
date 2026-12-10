@@ -93,6 +93,19 @@ def tiempos(wav16, texto):
     return [{"t": w, "s": s, "e": e} for w, (s, e) in zip(guion, res)]
 
 
+def palabras_de_mas(texto, oido):
+    """Palabras que Whisper oye y no están en el texto (ruido o «alucinaciones» de la voz).
+    Las cifras («26%» por «veintiséis por ciento») no cuentan: Whisper las escribe con números."""
+    a = [norm(w) for w in texto.split()]
+    b = [norm(w) for w in oido.split()]
+    b_letras = [not any(ch.isdigit() for ch in w) and w != "" for w in b]
+    extra = 0
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op in ("insert", "replace"):
+            extra += max(0, sum(b_letras[j1:j2]) - (i2 - i1))
+    return extra
+
+
 def main(ruta_txt):
     import torch, torchaudio
     _carga = torch.load
@@ -103,12 +116,30 @@ def main(ruta_txt):
     texto = ruta.read_text(encoding="utf-8")
     carpeta = ruta.parent
     modelo = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
-    partes = []
+    from faster_whisper import WhisperModel
+    oido = WhisperModel("small", device="cpu", compute_type="int8")
+    intentos = int(os.environ.get("CP_VOZ_INTENTOS", "4"))
+    partes, avisos = [], []
     bloques = trozos(texto)
     for n, (bloque, pausa) in enumerate(bloques, 1):
         print(f"Voz {n}/{len(bloques)}: {bloque[:60]}…", flush=True)
-        wav = modelo.generate(bloque, language_id="es", exaggeration=0.4, cfg_weight=0.5)
-        partes += [wav, torch.zeros(1, int(modelo.sr * pausa))]
+        mejor = None
+        for k in range(intentos):
+            # Chatterbox a veces añade al final de un bloque ruido que suena a palabras:
+            # se escucha cada bloque con Whisper y se repite con otra semilla si sobra algo.
+            torch.manual_seed(1000 * n + k)
+            wav = modelo.generate(bloque, language_id="es", exaggeration=0.4, cfg_weight=0.5)
+            w16 = torchaudio.functional.resample(wav, modelo.sr, 16000)[0].numpy().astype("float32")
+            oido_txt = " ".join(s.text.strip() for s in oido.transcribe(w16, language="es")[0])
+            extra = palabras_de_mas(bloque, oido_txt)
+            if mejor is None or extra < mejor[0]:
+                mejor = (extra, wav, oido_txt)
+            if extra < 2:
+                break
+            print(f"  intento {k + 1}: {extra} palabras de más («{oido_txt[-80:]}»); se repite", flush=True)
+        if mejor[0] >= 2:
+            avisos.append(f"bloque {n}: {mejor[0]} palabras de más tras {intentos} intentos: {mejor[2]}")
+        partes += [mejor[1], torch.zeros(1, int(modelo.sr * pausa))]
     audio = torch.cat(partes, dim=1)
     bruto = carpeta / "narracion_bruta.wav"
     torchaudio.save(str(bruto), audio, modelo.sr)
@@ -119,6 +150,8 @@ def main(ruta_txt):
     palabras = tiempos(str(w16), " ".join(texto.split()))
     (carpeta / "palabras.json").write_text(json.dumps(palabras, ensure_ascii=False), encoding="utf-8")
     bruto.unlink(); w16.unlink()
+    for a in avisos:
+        print("AVISO voz:", a, flush=True)
     print(f"Listo: {carpeta / 'narracion.mp3'} ({palabras[-1]['e']:.1f} s, {len(palabras)} palabras)")
 
 
