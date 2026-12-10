@@ -14,7 +14,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 07/12/2026 | 2026-12-investidura | Short | ¿Cómo se forma un Gobierno? La investidura | radar | público: https://youtu.be/GboGPM5HWAw (1.ª versión H3zkXiOopLY, privada: «PP y Vox» mal locutado) |
 | 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | público: https://youtu.be/Pg-Oyr5pntU (versiones previas OursoDAqE7Y y BMUyKrxjz50, privadas: locución errónea) |
 | 09/12/2026 | 2026-12-hacinamiento | Short | España, más hacinada: el doble que en 2018 | glaciar | público: https://youtu.be/PGzqev4MGBc |
-| 10/12/2026 | 2026-12-navantia-sipri | Short | Récord de ventas de armas y Navantia | brasa | privado: https://youtu.be/FDBGQhdF0Ow (la voz añade ruido parecido a palabras al final de un bloque; 1.ª versión FUJH10vUbyQ, privada, mismo fallo) |
+| 10/12/2026 | 2026-12-navantia-sipri | Short | Récord de ventas de armas y Navantia | brasa | público: https://youtu.be/mzVVAZZAs8o (versiones previas FUJH10vUbyQ y FDBGQhdF0Ow, privadas: ruido de la voz y año pegado a la cifra) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
