@@ -1,0 +1,582 @@
+{
+ "formato": "largo",
+ "tema": "radar",
+ "musica": "Jesse_Gallagher_-_Spirit_of_Fire.mp3",
+ "escenas": [
+  {
+   "texto": "Las guerras de Ucrania y Oriente Próximo y el rearme de Europa han convertido dos mil veinticinco en un año histórico para la industria de las armas. Las cien mayores empresas del sector nunca habían ingresado tanto.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "resalte": {
+    "USA": "oro",
+    "RUS": "rojo",
+    "CHN": "rojo"
+   }
+  },
+  {
+   "texto": "Con los datos que el instituto sueco SIPRI publicó el siete de diciembre, vemos en cinco capítulos quién gana, quién pierde peso y hacia dónde va el negocio de la defensa.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "resalte": {
+    "SWE": "oro"
+   },
+   "etiquetas": [
+    {
+     "p": [
+      18.07,
+      59.33
+     ],
+     "txt": "ESTOCOLMO",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "Entre todas, las cien mayores empresas de armamento ingresaron setecientos sesenta y seis mil millones de dólares por la venta de armas y servicios militares. Es un siete coma siete por ciento más que el año anterior y un nuevo récord.",
+   "capitulo": "Un récord histórico",
+   "num": 1,
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Ingresos por armas del Top 100 en 2025",
+    "cifra": 766,
+    "sufijo": " mil M$",
+    "texto": "+7,7 % respecto a 2024 · récord",
+    "fuente": "SIPRI Top 100 (diciembre de 2026)"
+   }
+  },
+  {
+   "texto": "Un matiz importante: el SIPRI mide los ingresos por armas, es decir, lo que cada empresa factura por vender material y servicios militares a ejércitos y gobiernos. No cuenta su negocio civil.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Qué mide el SIPRI",
+    "titulo": "Ingresos por armas:",
+    "destacado": "ventas de material y servicios militares",
+    "fuente": "SIPRI Top 100, nota 1"
+   }
+  },
+  {
+   "texto": "El crecimiento es casi general. Ochenta y cinco de las cien empresas aumentaron sus ingresos, y cuarenta y dos lo hicieron en más de un diez por ciento.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Empresas del Top 100 en 2025",
+    "datos": [
+     {
+      "etiqueta": "Crecen",
+      "valor": 85,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Crecen más de un 10 %",
+      "valor": 42
+     },
+     {
+      "etiqueta": "No crecen",
+      "valor": 15
+     }
+    ],
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Y subieron en todas las regiones del mundo representadas en la lista: Norteamérica, Europa, Rusia, Asia y Oriente Próximo. Según el SIPRI, la demanda de armas que se disparó en dos mil veintidós sigue sin frenar.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "resalte": {
+    "USA": "oro",
+    "DEU": "oro",
+    "FRA": "oro",
+    "GBR": "oro",
+    "RUS": "oro",
+    "CHN": "oro",
+    "JPN": "oro",
+    "KOR": "oro",
+    "ISR": "oro",
+    "TUR": "oro"
+   }
+  },
+  {
+   "texto": "Estados Unidos sigue siendo el gran fabricante. Sus treinta y ocho empresas de la lista ingresaron trescientos cincuenta y dos mil millones de dólares, un tres coma seis por ciento más.",
+   "capitulo": "Estados Unidos: domina, pero pierde peso",
+   "num": 2,
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Empresas de EE. UU. en el Top 100",
+    "cifra": 352,
+    "sufijo": " mil M$",
+    "texto": "38 empresas · +3,6 %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Seis de las diez mayores empresas del mundo son estadounidenses. La primera, como cada año, es Lockheed Martin, con sesenta y ocho mil millones de dólares en armas.",
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Las cinco mayores (miles de M$, 2025)",
+    "datos": [
+     {
+      "etiqueta": "Lockheed Martin (EE. UU.)",
+      "valor": 68.3,
+      "destacar": true
+     },
+     {
+      "etiqueta": "RTX (EE. UU.)",
+      "valor": 46.1
+     },
+     {
+      "etiqueta": "Rostec (Rusia)",
+      "valor": 40.3
+     },
+     {
+      "etiqueta": "BAE Systems (R. Unido)",
+      "valor": 37.7
+     },
+     {
+      "etiqueta": "Northrop Grumman (EE. UU.)",
+      "valor": 37.2
+     }
+    ],
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Incluso entre los grandes hay excepciones. Northrop Grumman, la quinta del mundo, perdió un cuatro coma cuatro por ciento, y L3Harris, la décima, un uno coma cinco.",
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   }
+  },
+  {
+   "texto": "Pero su peso baja. Las empresas estadounidenses suman ya solo el cuarenta y seis por ciento del total, el nivel más bajo registrado por el SIPRI. En dos mil veinte eran el cincuenta y uno por ciento.",
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Cuota de EE. UU. en el Top 100 (%)",
+    "datos": [
+     {
+      "etiqueta": "2020",
+      "valor": 51
+     },
+     {
+      "etiqueta": "2025",
+      "valor": 46,
+      "destacar": true
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "La novedad está en la inteligencia artificial. Dos empresas especializadas entran por primera vez en la lista y son las que más crecen: Anduril, un ciento quince por ciento, y Palantir, un sesenta y siete por ciento.",
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Las que más crecen (2024-25)",
+    "datos": [
+     {
+      "etiqueta": "Anduril",
+      "valor": 115,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Palantir",
+      "valor": 67
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Para el SIPRI, es solo la señal más visible de una tendencia más amplia: los grandes fabricantes están integrando la inteligencia artificial en sus productos.",
+   "cam": [
+    -98,
+    39,
+    60
+   ],
+   "resalte": {
+    "USA": "oro"
+   }
+  },
+  {
+   "texto": "Europa es la región que más ha contribuido al crecimiento. Las veintisiete empresas europeas de la lista, sin contar Rusia, aumentaron sus ingresos. Todas, sin excepción.",
+   "capitulo": "Europa se rearma",
+   "num": 3,
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "DEU": "oro",
+    "FRA": "oro",
+    "GBR": "oro",
+    "ITA": "oro",
+    "ESP": "oro",
+    "SWE": "oro",
+    "POL": "oro",
+    "CZE": "oro",
+    "NOR": "oro",
+    "FIN": "oro",
+    "UKR": "oro"
+   }
+  },
+  {
+   "texto": "En conjunto, crecieron un trece por ciento, hasta ciento ochenta y dos mil millones de dólares. Ya son casi la cuarta parte del total, la cuota más alta de la región en al menos una década.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "DEU": "oro",
+    "FRA": "oro",
+    "GBR": "oro",
+    "ITA": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Empresas europeas del Top 100",
+    "cifra": 182,
+    "sufijo": " mil M$",
+    "texto": "+13 % · 24 % del total",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Casi dos tercios de ellas crecieron a doble dígito, empujadas por la guerra de Ucrania y por el aumento del gasto militar en todo el continente.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "UKR": "rojo",
+    "POL": "oro",
+    "DEU": "oro"
+   }
+  },
+  {
+   "texto": "La que más creció fue la checa Czechoslovak Group, un cincuenta y cuatro por ciento, gracias a la munición y los vehículos terrestres. Y la alemana Rheinmetall ya obtiene todos sus ingresos de las armas, tras abandonar su negocio civil.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "CZE": "oro",
+    "DEU": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Crecimiento en Europa, 2024-25 (%)",
+    "datos": [
+     {
+      "etiqueta": "Czechoslovak Group",
+      "valor": 54,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Patria (Finlandia)",
+      "valor": 36
+     },
+     {
+      "etiqueta": "Nammo (Noruega)",
+      "valor": 34
+     },
+     {
+      "etiqueta": "JSC UDI (Ucrania)",
+      "valor": 31
+     },
+     {
+      "etiqueta": "Rheinmetall",
+      "valor": 28
+     },
+     {
+      "etiqueta": "Navantia (España)",
+      "valor": 26
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "La ucraniana JSC Ukrainian Defense Industry creció un treinta y uno por ciento, hasta cuatro mil trescientos millones de dólares. Y la española Navantia, la única empresa española de la lista, subió un veintiséis por ciento.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "UKR": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "La tercera mayor empresa de armas del mundo es rusa. Rostec, el conglomerado estatal, ingresó cuarenta mil trescientos millones de dólares, un veinticuatro por ciento más.",
+   "capitulo": "Rusia y Asia",
+   "num": 4,
+   "cam": [
+    60,
+    57,
+    95
+   ],
+   "resalte": {
+    "RUS": "rojo"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Rostec (Rusia), puesto 3",
+    "cifra": 40.3,
+    "decimales": 1,
+    "sufijo": " mil M$",
+    "texto": "+24 % en 2025",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Según el SIPRI, ese aumento no se explica solo por la demanda. También influyen los costes: salarios más altos para atraer trabajadores y componentes importados más caros por las sanciones.",
+   "cam": [
+    60,
+    57,
+    95
+   ],
+   "resalte": {
+    "RUS": "rojo"
+   }
+  },
+  {
+   "texto": "En Asia y Oceanía, las veintitrés empresas de la lista crecieron un siete por ciento, hasta ciento cuarenta y seis mil millones. Las ocho chinas suman noventa y ocho mil millones, pero crecieron poco, un tres coma dos por ciento.",
+   "cam": [
+    125,
+    34,
+    55
+   ],
+   "resalte": {
+    "CHN": "rojo",
+    "JPN": "oro",
+    "KOR": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Crecimiento por país, 2024-25 (%)",
+    "datos": [
+     {
+      "etiqueta": "Japón (6 empresas)",
+      "valor": 23,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Corea del Sur (4)",
+      "valor": 18
+     },
+     {
+      "etiqueta": "China (8)",
+      "valor": 3.2
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "La china CSSC es el mayor constructor de buques de guerra del mundo. En noviembre de dos mil veinticinco, China puso en servicio el Fujian, su primer portaaviones diseñado y construido en el país.",
+   "cam": [
+    125,
+    34,
+    55
+   ],
+   "resalte": {
+    "CHN": "rojo"
+   }
+  },
+  {
+   "texto": "Los que aceleran son Japón y Corea del Sur. Las seis empresas japonesas crecieron un veintitrés por ciento, por el programa de rearme del país. Las cuatro surcoreanas, un dieciocho por ciento, con exportaciones como la artillería enviada a Polonia. Mitsubishi Heavy Industries, la mayor japonesa, creció un treinta y siete por ciento y venderá fragatas a Australia.",
+   "cam": [
+    125,
+    34,
+    55
+   ],
+   "resalte": {
+    "JPN": "oro",
+    "KOR": "oro"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       127,
+       37.5
+      ],
+      [
+       80,
+       50
+      ],
+      [
+       20,
+       52
+      ]
+     ],
+     "estilo": "flujo",
+     "color": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "En Oriente Próximo, las nueve empresas de la lista ingresaron treinta y nueve mil millones de dólares. Las comparables crecieron un doce por ciento, por los conflictos de la región y los pedidos de Europa y África.",
+   "capitulo": "Oriente Próximo y lo que viene",
+   "num": 5,
+   "cam": [
+    40,
+    30,
+    40
+   ],
+   "resalte": {
+    "ISR": "oro",
+    "TUR": "oro",
+    "ARE": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Empresas de Oriente Próximo",
+    "cifra": 39,
+    "sufijo": " mil M$",
+    "texto": "9 empresas · +12 %",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Las tres israelíes sumaron veinte mil millones, también un doce por ciento más, con mucha demanda europea de sistemas de defensa antiaérea.",
+   "cam": [
+    40,
+    30,
+    40
+   ],
+   "resalte": {
+    "ISR": "oro"
+   }
+  },
+  {
+   "texto": "¿Y ahora? El SIPRI prevé que los ingresos de los fabricantes europeos sigan creciendo con el nuevo apoyo financiero de la Unión Europea, como el Programa Europeo de la Industria de Defensa.",
+   "cam": [
+    12,
+    50,
+    42
+   ],
+   "resalte": {
+    "DEU": "oro",
+    "FRA": "oro",
+    "ITA": "oro",
+    "ESP": "oro",
+    "POL": "oro"
+   }
+  },
+  {
+   "texto": "Y al menos treinta y nueve empresas de la lista acaban de ampliar su producción, están ampliándola o tienen planes para hacerlo. El negocio de las armas se prepara para seguir creciendo.",
+   "cam": [
+    10,
+    30,
+    190
+   ],
+   "resalte": {
+    "USA": "oro",
+    "DEU": "oro",
+    "FRA": "oro",
+    "GBR": "oro",
+    "RUS": "rojo",
+    "CHN": "rojo",
+    "JPN": "oro",
+    "KOR": "oro",
+    "ISR": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Empresas que amplían producción",
+    "cifra": 39,
+    "texto": "de las 100 del ranking, como mínimo",
+    "fuente": "SIPRI Top 100"
+   }
+  },
+  {
+   "texto": "Setecientos sesenta y seis mil millones de dólares en un solo año, con Europa, Japón y Corea del Sur acelerando y Estados Unidos perdiendo peso. Las fuentes de todos los datos están en la descripción. Gracias por vernos.",
+   "cam": [
+    10,
+    30,
+    190
+   ]
+  }
+ ]
+}
