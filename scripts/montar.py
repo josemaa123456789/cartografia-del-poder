@@ -44,7 +44,7 @@ def main(carpeta, voz=False, solo_fotogramas=False):
     g = json.loads((c / "guion.json").read_text(encoding="utf-8"))
     texto = "\n\n".join(e["texto"].strip() for e in g["escenas"])
     txt = c / "narracion.txt"
-    if voz or not (c / "palabras.json").exists() or not txt.exists() or txt.read_text(encoding="utf-8") != texto:
+    if voz or not (c / "narracion.mp3").exists() or not (c / "palabras.json").exists() or not txt.exists() or txt.read_text(encoding="utf-8") != texto:
         txt.write_text(texto, encoding="utf-8")
         sh(sys.executable, RAIZ / "scripts/voz.py", txt)
     pub = REM / "public" / c.name
