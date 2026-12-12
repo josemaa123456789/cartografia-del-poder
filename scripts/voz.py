@@ -106,6 +106,17 @@ def palabras_de_mas(texto, oido):
     return extra
 
 
+def leer_como(texto):
+    """Aplica scripts/pronunciacion.json: cambia solo lo que lee la voz, no los subtítulos."""
+    ruta = Path(__file__).with_name("pronunciacion.json")
+    if not ruta.exists():
+        return texto
+    tabla = {k: v for k, v in json.loads(ruta.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    for palabra, lectura in tabla.items():
+        texto = re.sub(rf"(?<!\w){re.escape(palabra)}(?!\w)", lectura, texto)
+    return texto
+
+
 def main(ruta_txt):
     import torch, torchaudio
     _carga = torch.load
@@ -128,7 +139,7 @@ def main(ruta_txt):
             # Chatterbox a veces añade al final de un bloque ruido que suena a palabras:
             # se escucha cada bloque con Whisper y se repite con otra semilla si sobra algo.
             torch.manual_seed(1000 * n + k)
-            wav = modelo.generate(bloque, language_id="es", exaggeration=0.4, cfg_weight=0.5)
+            wav = modelo.generate(leer_como(bloque), language_id="es", exaggeration=0.4, cfg_weight=0.5)
             w16 = torchaudio.functional.resample(wav, modelo.sr, 16000)[0].numpy().astype("float32")
             oido_txt = " ".join(s.text.strip() for s in oido.transcribe(w16, language="es")[0])
             extra = palabras_de_mas(bloque, oido_txt)
