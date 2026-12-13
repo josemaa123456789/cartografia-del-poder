@@ -53,22 +53,27 @@ jobs:
         run: |
           . ~/cv/bin/activate
           /usr/bin/time -v python pruebas/voz/cosyvoice.py
-          ffmpeg -y -loglevel error -i pruebas/voz/cosyvoice_bruto.wav -af loudnorm=I=-16 -b:a 192k pruebas/voz/cosyvoice.mp3
       - name: Transcripción de control (Whisper)
+        continue-on-error: true
         run: |
+          deactivate 2>/dev/null || true
+          ffmpeg -y -loglevel error -i pruebas/voz/cosyvoice_bruto.wav -af loudnorm=I=-16:TP=-1.5 -ar 44100 -b:a 192k pruebas/voz/cosyvoice.mp3 || true
+          for f in pruebas/voz/chatterbox/narracion pruebas/voz/cosyvoice; do [ -f $f.mp3 ] && ffmpeg -y -loglevel error -i $f.mp3 -ar 16000 -ac 1 $f.16k.wav; done
           ~/.cache/cp-voz/bin/python - <<'PY'
+          import os, soundfile as sf
           from faster_whisper import WhisperModel
           m = WhisperModel("small", device="cpu", compute_type="int8")
-          import os
-          for f in ["pruebas/voz/chatterbox/narracion.mp3", "pruebas/voz/cosyvoice.mp3"]:
-              if not os.path.exists(f): continue
-              t = " ".join(s.text.strip() for s in m.transcribe(f, language="es")[0])
+          for f in ["pruebas/voz/chatterbox/narracion", "pruebas/voz/cosyvoice"]:
+              if not os.path.exists(f + ".16k.wav"): continue
+              a, _ = sf.read(f + ".16k.wav", dtype="float32")
+              t = " ".join(s.text.strip() for s in m.transcribe(a, language="es")[0])
               print(f, "=>", t)
-              open(f + ".txt", "w").write(t + "\n")
+              open(f + ".whisper.txt", "w").write(t + "\n")
           PY
       - name: Guardar audios en la rama
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in pruebas/voz/chatterbox/narracion.mp3 pruebas/voz/cosyvoice.mp3 pruebas/voz/referencia/narracion.mp3 pruebas/voz/*.txt pruebas/voz/*/*.txt; do [ -f "$f" ] && git add -f "$f"; done
+          for f in pruebas/voz/chatterbox/narracion.mp3 pruebas/voz/cosyvoice.mp3 pruebas/voz/cosyvoice_bruto.wav pruebas/voz/referencia/narracion.mp3 pruebas/voz/*.txt pruebas/voz/*/*.txt; do [ -f "$f" ] && git add -f "$f"; done
           git commit -m "Prueba de voz: resultados [skip ci]" && git push
