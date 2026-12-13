@@ -15,11 +15,31 @@ from googleapiclient.discovery import build
 
 HOY = dt.date.today()
 yt = build("youtube", "v3", credentials=credenciales(), cache_discovery=False)
-c = yt.channels().list(part="statistics,snippet", mine=True).execute()["items"][0]
+c = yt.channels().list(part="statistics,snippet,contentDetails", mine=True).execute()["items"][0]
 s = c["statistics"]
 subs = int(s.get("subscriberCount", 0))
 print(f"Canal: {c['snippet']['title']} · {HOY}")
 print(f"Canal: suscriptores {subs}{' (oculto)' if s.get('hiddenSubscriberCount') else ''} · vídeos {s.get('videoCount')} · vistas totales {s.get('viewCount')}")
+
+# Vistas por vídeo (Data API): qué temas funcionan mejor
+subidas = c.get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+if subidas:
+    ids, tok = [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=subidas, maxResults=50, pageToken=tok).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok: break
+    filas = []
+    for k in range(0, len(ids), 50):
+        r = yt.videos().list(part="snippet,statistics,status,contentDetails", id=",".join(ids[k:k+50])).execute()
+        for v in r["items"]:
+            if v["status"]["privacyStatus"] != "public": continue
+            st = v["statistics"]
+            filas.append((int(st.get("viewCount", 0)), int(st.get("likeCount", 0)), int(st.get("commentCount", 0)),
+                          v["snippet"]["publishedAt"][:10], v["contentDetails"]["duration"], v["snippet"]["title"][:70]))
+    for f in sorted(filas, reverse=True):
+        print(f"Canal: vídeo · {f[0]} vistas · {f[1]} me gusta · {f[2]} coment. · {f[3]} · {f[4]} · {f[5]}")
 
 horas = shorts = None
 try:
