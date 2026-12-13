@@ -27,8 +27,8 @@ jobs:
       - name: Chatterbox (igual que en producción)
         env: { CP_TORCH_CPU: "1", CP_HILOS: "2", HF_HUB_DISABLE_XET: "1" }
         run: |
-          python3 scripts/voz.py pruebas/voz/referencia/narracion.txt
-          python3 scripts/voz.py pruebas/voz/chatterbox/narracion.txt
+          [ -f pruebas/voz/referencia/narracion.mp3 ] || python3 scripts/voz.py pruebas/voz/referencia/narracion.txt
+          [ -f pruebas/voz/chatterbox/narracion.mp3 ] || python3 scripts/voz.py pruebas/voz/chatterbox/narracion.txt
           ffmpeg -y -loglevel error -i pruebas/voz/referencia/narracion.mp3 -ar 16000 -ac 1 pruebas/voz/referencia/ref16k.wav
       - uses: actions/setup-python@v5
         with:

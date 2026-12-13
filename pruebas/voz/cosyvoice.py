@@ -3,7 +3,7 @@ clonando como referencia una frase corta generada por Chatterbox (misma voz de p
 import json, re, sys
 from pathlib import Path
 sys.path.insert(0, "CosyVoice"); sys.path.insert(0, "CosyVoice/third_party/Matcha-TTS")
-import torch, torchaudio
+import torch, torchaudio, soundfile as sf
 from cosyvoice.cli.cosyvoice import AutoModel
 
 base = Path(__file__).parent
@@ -19,4 +19,4 @@ for frase in re.split(r"(?<=[.!?])\s+", texto):
                                         str(base / "referencia/ref16k.wav"), stream=False):
         trozos.append(r["tts_speech"])
     trozos.append(torch.zeros(1, int(0.3 * modelo.sample_rate)))
-torchaudio.save(str(base / "cosyvoice_bruto.wav"), torch.cat(trozos, dim=1), modelo.sample_rate)
+sf.write(str(base / "cosyvoice_bruto.wav"), torch.cat(trozos, dim=1)[0].numpy(), modelo.sample_rate)  # torchaudio.save rompe con sox
