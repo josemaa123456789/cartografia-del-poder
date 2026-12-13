@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.10"
+          python-version: "3.12"
       - name: Sistema
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
       - name: Chatterbox (igual que en producción)
@@ -23,6 +23,9 @@ jobs:
           python3 scripts/voz.py pruebas/voz/referencia/narracion.txt
           python3 scripts/voz.py pruebas/voz/chatterbox/narracion.txt
           ffmpeg -y -loglevel error -i pruebas/voz/referencia/narracion.mp3 -ar 16000 -ac 1 pruebas/voz/referencia/ref16k.wav
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
       - name: Instalar CosyVoice 3 (CPU)
         run: |
           git clone -q --recursive --depth 1 https://github.com/FunAudioLLM/CosyVoice.git
