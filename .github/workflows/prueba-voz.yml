@@ -1,0 +1,57 @@
+name: Prueba de voz (CosyVoice 3 vs Chatterbox)
+# Solo prueba: no toca la producción ni sube nada a YouTube. Corre al empujar esta rama.
+on:
+  push:
+    branches: [claude/project-thread-pj11o9]
+    paths: [pruebas/voz/**, .github/workflows/prueba-voz.yml]
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Sistema
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
+      - name: Chatterbox (igual que en producción)
+        env: { CP_TORCH_CPU: "1", CP_HILOS: "4", HF_HUB_DISABLE_XET: "1" }
+        run: |
+          python3 scripts/voz.py pruebas/voz/referencia/narracion.txt
+          python3 scripts/voz.py pruebas/voz/chatterbox/narracion.txt
+          ffmpeg -y -loglevel error -i pruebas/voz/referencia/narracion.mp3 -ar 16000 -ac 1 pruebas/voz/referencia/ref16k.wav
+      - name: Instalar CosyVoice 3 (CPU)
+        run: |
+          git clone -q --recursive --depth 1 https://github.com/FunAudioLLM/CosyVoice.git
+          python -m venv ~/cv && . ~/cv/bin/activate
+          pip install -q torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q conformer==0.3.2 diffusers==0.29.0 hydra-core==1.3.2 HyperPyYAML==1.2.3 inflect==7.3.1 \
+            librosa==0.10.2 lightning==2.2.4 numpy==1.26.4 omegaconf==2.3.0 onnx==1.16.0 onnxruntime==1.18.0 \
+            openai-whisper==20231117 protobuf==4.25 pyarrow==18.1.0 pydantic==2.7.0 pyworld==0.3.4 rich==13.7.1 \
+            soundfile==0.12.1 transformers==4.51.3 x-transformers==2.11.24 wetext==0.0.4 wget==3.2 gdown==5.1.0 \
+            matplotlib==3.7.5 networkx==3.1 huggingface_hub modelscope==1.20.0 tiktoken
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='pretrained_models/Fun-CosyVoice3-0.5B')"
+      - name: CosyVoice 3
+        run: |
+          . ~/cv/bin/activate
+          /usr/bin/time -v python pruebas/voz/cosyvoice.py
+          ffmpeg -y -loglevel error -i pruebas/voz/cosyvoice_bruto.wav -af loudnorm=I=-16 -b:a 192k pruebas/voz/cosyvoice.mp3
+      - name: Transcripción de control (Whisper)
+        run: |
+          ~/.cache/cp-voz/bin/python - <<'PY'
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          for f in ["pruebas/voz/chatterbox/narracion.mp3", "pruebas/voz/cosyvoice.mp3"]:
+              t = " ".join(s.text.strip() for s in m.transcribe(f, language="es")[0])
+              print(f, "=>", t)
+              open(f + ".txt", "w").write(t + "\n")
+          PY
+      - name: Guardar audios en la rama
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f pruebas/voz/chatterbox/narracion.mp3 pruebas/voz/cosyvoice.mp3 pruebas/voz/*/*.txt pruebas/voz/*.txt pruebas/voz/referencia/narracion.mp3
+          git commit -m "Prueba de voz: resultados [skip ci]" && git push
