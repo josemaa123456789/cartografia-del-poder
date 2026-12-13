@@ -5,7 +5,7 @@ Canal de YouTube de política y geopolítica explicadas con mapas y datos, en es
 
 ## Línea editorial
 
-- **Qué:** cada semana, un tema de cada tipo según la actualidad (agenda de El País y medios de referencia):
+- **Qué (desde el 13/12/2026): España primero.** Al menos 5 de cada 6 vídeos tratan de España: política, tribunales y corrupción, elecciones, España en el mundo (Marruecos, Ceuta, Melilla, Gibraltar, UE) y economía o vivienda. Los datos del canal lo respaldan: los Shorts sobre España son los más vistos. Antes, la línea era un tema de cada tipo según la actualidad (agenda de El País y medios de referencia):
   - política española (elecciones, Gobierno, Congreso, autonomías);
   - internacional y geopolítica;
   - economía (precios, empleo, vivienda, energía);

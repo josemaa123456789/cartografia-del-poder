@@ -28,6 +28,15 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - **Vie 11 · Largo · Récord mundial de ventas de armas** (economía)
 - Sáb 12 · Short · España en el Líbano: veinte años de FINUL (internacional)
 
+## Semana 51 (planificado · `investigacion/2026-S51.md` · línea «España primero»)
+
+- Lun 14 · Short · Puigdemont vuelve a España tras nueve años
+- **Mar 15 · Largo · Ceuta y Marruecos: la crisis de julio, cinco meses después**
+- Mié 16 · Short · Melilla: el escaño que PP y Vox quisieron anular
+- Jue 17 · Short · Sito Miñanco cae otra vez: 5,5 toneladas en un astillero
+- **Vie 18 · Largo · La amnistía, de 2024 a la vuelta de Puigdemont**
+- Sáb 19 · Short · Ábalos y Koldo: las condenas del caso mascarillas
+
 ## Catálogo de temas que no caducan (ideas)
 
 - Estrechos: Ormuz, Malaca, Bab el-Mandeb, Bósforo, Gibraltar, Panamá, Suez.
@@ -43,3 +52,8 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - La industria de defensa europea: quién fabrica qué (SIPRI Top 100).
 - Misiones de paz de la ONU: dónde siguen desplegados los cascos azules.
 - Hacinamiento y vivienda en Europa (Eurostat).
+- Ceuta y Melilla: fronteras, vallas y relación con Marruecos.
+- Gibraltar: el acuerdo con la UE y la Verja.
+- El mapa del narcotráfico en España (Galicia, el Estrecho, el Guadalquivir).
+- Los grandes casos de corrupción de la democracia, en cifras y sentencias.
+- ¿Cómo votaron ricos y pobres? Elecciones por barrios (Interior e INE).
