@@ -17,8 +17,15 @@ jobs:
           python-version: "3.12"
       - name: Sistema
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox libsox-dev > /dev/null
+      - name: Caché de voz de la producción (solo lectura)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.cache/cp-voz
+            ~/.cache/huggingface
+          key: voz-chatterbox-0.1.7-v1
       - name: Chatterbox (igual que en producción)
-        env: { CP_TORCH_CPU: "1", CP_HILOS: "4", HF_HUB_DISABLE_XET: "1" }
+        env: { CP_TORCH_CPU: "1", CP_HILOS: "2", HF_HUB_DISABLE_XET: "1" }
         run: |
           python3 scripts/voz.py pruebas/voz/referencia/narracion.txt
           python3 scripts/voz.py pruebas/voz/chatterbox/narracion.txt
