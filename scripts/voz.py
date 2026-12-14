@@ -145,10 +145,10 @@ def main(ruta_txt):
             extra = palabras_de_mas(bloque, oido_txt)
             if mejor is None or extra < mejor[0]:
                 mejor = (extra, wav, oido_txt)
-            if extra < 2:
+            if extra < 1:
                 break
             print(f"  intento {k + 1}: {extra} palabras de más («{oido_txt[-80:]}»); se repite", flush=True)
-        if mejor[0] >= 2:
+        if mejor[0] >= 1:
             avisos.append(f"bloque {n}: {mejor[0]} palabras de más tras {intentos} intentos: {mejor[2]}")
         partes += [mejor[1], torch.zeros(1, int(modelo.sr * pausa))]
     audio = torch.cat(partes, dim=1)

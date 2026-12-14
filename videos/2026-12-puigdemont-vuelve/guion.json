@@ -26,7 +26,7 @@
    "tarjeta": {"tipo": "cronologia", "titulo": "Fuera de España", "filas": [["27/10/2017", "Declaración de independencia"], ["Oct. 2017", "Se marcha a Bélgica"], ["Nov. 2017", "Orden de detención"]], "fuente": "Demócrata, Infobae"}
   },
   {
-   "texto": "El seis de octubre, el Tribunal Constitucional dio la razón a la exconsellera Dolors Bassa: la amnistía también alcanza la malversación del procés. Ese mismo día, el juez Llarena levantó la orden de detención.",
+   "texto": "El seis de octubre, el Tribunal Constitucional dio la razón a la exconsejera Dolors Bassa: la amnistía también alcanza la malversación del procés. Ese mismo día, el juez Llarena levantó la orden de detención.",
    "cam": [-3.7, 40.4, 10],
    "resalte": {"ESP": "oro"},
    "atenuar": 0.45,
