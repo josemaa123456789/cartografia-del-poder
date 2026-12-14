@@ -1,0 +1,55 @@
+{
+ "formato": "short",
+ "tema": "papel",
+ "musica": "Silent_Partner_-_Ether.mp3",
+ "cierre": "Fuentes: TC, Tribunal Supremo y prensa (en la descripción) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {"txt": "PUIGDEMONT", "estilo": "pequeno", "a": 0.1},
+  {"txt": "9 AÑOS DESPUÉS", "estilo": "grande", "a": 0.6},
+  {"txt": "Y NADIE LO DETIENE", "estilo": "oro", "a": 1.8}
+ ],
+ "escenas": [
+  {
+   "texto": "Nueve años después, Carles Puigdemont ha vuelto a España. Y nadie lo ha detenido.",
+   "cam": [2.17, 41.39, 6],
+   "resalte": {"ESP": "oro"},
+   "marcadores": [{"p": [2.17, 41.39], "tipo": "pulso", "color": "rojo"}],
+   "etiquetas": [{"p": [2.17, 41.6], "txt": "BARCELONA", "tam": 34, "estilo": "oro"}]
+  },
+  {
+   "texto": "Se marchó a Bélgica a finales de octubre de dos mil diecisiete, tras la declaración de independencia. Desde entonces tenía una orden de detención.",
+   "cam": [3.2, 46.0, 16],
+   "resalte": {"ESP": "oro", "BEL": "rojo"},
+   "lineas": [{"pts": [[2.17, 41.39], [4.35, 50.85]], "estilo": "ruta", "color": "rojo"}],
+   "etiquetas": [{"p": [4.35, 51.2], "txt": "BRUSELAS", "tam": 32, "estilo": "rojo"}],
+   "atenuar": 0.3,
+   "tarjeta": {"tipo": "cronologia", "titulo": "Fuera de España", "filas": [["27/10/2017", "Declaración de independencia"], ["Oct. 2017", "Se marcha a Bélgica"], ["Nov. 2017", "Orden de detención"]], "fuente": "Demócrata, Infobae"}
+  },
+  {
+   "texto": "El seis de octubre, el Tribunal Constitucional dio la razón a la exconsellera Dolors Bassa: la amnistía también alcanza la malversación del procés. Ese mismo día, el juez Llarena levantó la orden de detención.",
+   "cam": [-3.7, 40.4, 10],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.45,
+   "tarjeta": {"tipo": "texto", "antetitulo": "6 de octubre de 2026", "titulo": "El Constitucional ampara a Bassa", "destacado": "Llarena levanta la orden de detención", "fuente": "TC; Ara, Infobae"}
+  },
+  {
+   "texto": "En noviembre, el Tribunal Supremo le aplicó la amnistía y archivó la causa.",
+   "cam": [-3.7, 40.4, 10],
+   "resalte": {"ESP": "oro"},
+   "atenuar": 0.45,
+   "tarjeta": {"tipo": "texto", "antetitulo": "Auto del Supremo (20/11/2026)", "titulo": "Amnistía aplicada", "destacado": "causa archivada", "texto": "También para Comín y Puig", "fuente": "Tribunal Supremo; Infobae, Estrella Digital"}
+  },
+  {
+   "texto": "El doce de diciembre aterrizó en Barcelona y fue al Parlament. ¿Cómo lo ves? Te leo en los comentarios.",
+   "cam": [2.17, 41.39, 4],
+   "resalte": {"ESP": "oro"},
+   "marcadores": [{"p": [2.17, 41.39], "tipo": "pulso", "color": "rojo"}],
+   "etiquetas": [{"p": [2.17, 41.55], "txt": "PARLAMENT · 12/12", "tam": 32, "estilo": "oro"}]
+  },
+  {
+   "texto": "Sin orden y sin causa abierta: así se explica que, nueve años después, vuelva libre.",
+   "cam": [2.17, 41.39, 6],
+   "resalte": {"ESP": "oro"}
+  }
+ ]
+}
