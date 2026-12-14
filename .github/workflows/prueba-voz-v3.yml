@@ -23,11 +23,14 @@ jobs:
           pip install -q "chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox.git@ab55923c27757c90cfcc407baa57dc25a7d25217" "setuptools<81" faster-whisper soundfile
       - name: Prueba
         env: { CP_HILOS: "4", HF_HUB_DISABLE_XET: "1", TRANSFORMERS_VERBOSITY: error }
-        run: . ~/v3/bin/activate && python pruebas/voz-v3/prueba.py
+        run: |
+          . ~/v3/bin/activate
+          VARIANTES=es_es_completo SUFIJO=-2 python pruebas/voz-v3/prueba.py
+          VARIANTES=es_es_completo,v2_produccion SEMILLA=7 SUFIJO=-3 python pruebas/voz-v3/prueba.py
       - name: Guardar en la rama
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -f pruebas/voz-v3/*.mp3 pruebas/voz-v3/resultados.json 2>/dev/null || true
+          git add -f pruebas/voz-v3/*.mp3 pruebas/voz-v3/resultados*.json 2>/dev/null || true
           git commit -m "Prueba de voz v3: resultados [skip ci]" && git pull --rebase -q && git push

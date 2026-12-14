@@ -24,6 +24,8 @@ base = Path(snapshot_download("ResembleAI/chatterbox", allow_patterns=[
 pack = Path(snapshot_download("ResembleAI/Chatterbox-Multilingual-es-es"))
 info = {"pack_files": sorted(str(p.relative_to(pack)) for p in pack.rglob("*") if p.is_file())}
 print("Paquete es-es:", info["pack_files"], flush=True)
+print((pack / "README.md").read_text()[:6000], flush=True)
+info["readme"] = (pack / "README.md").read_text()[:6000]
 
 # Directorio combinado para el paquete es-es: base + archivos del paquete (los del paquete mandan)
 comb = Path("/tmp/es-es"); comb.mkdir(exist_ok=True)
@@ -38,9 +40,14 @@ if t3_pack is None:
     t3_pack = sts[0] if sts else None
 info["t3_pack"] = t3_pack
 
-variantes = [("v2_produccion", base, "t3_mtl23ls_v2.safetensors"),
-             ("v3", base, "t3_mtl23ls_v3.safetensors")]
-if t3_pack: variantes.append(("es_es", comb, t3_pack))
+# es-es completo: su T3 y su decodificador s3gen_v3 (from_local carga siempre «s3gen.pt»)
+comp = Path("/tmp/es-es-completo"); comp.mkdir(exist_ok=True)
+for p in comb.iterdir(): shutil.copy(p, comp / p.name)
+if (comb / "s3gen_v3.pt").exists(): shutil.copy(comb / "s3gen_v3.pt", comp / "s3gen.pt")
+TODAS = {"v2_produccion": (base, "t3_mtl23ls_v2.safetensors"), "v3": (base, "t3_mtl23ls_v3.safetensors"),
+         "es_es": (comb, t3_pack), "es_es_completo": (comp, t3_pack)}
+SEM = int(os.environ.get("SEMILLA", "0"))
+variantes = [(n + (f"_s{SEM}" if SEM else ""), *TODAS[n]) for n in os.environ.get("VARIANTES", "v2_produccion,v3,es_es").split(",")]
 
 res = {}
 for nombre, d, t3 in variantes:
@@ -50,7 +57,7 @@ for nombre, d, t3 in variantes:
         print(nombre, "ERROR al cargar:", repr(e), flush=True); res[nombre] = {"error": repr(e)}; continue
     partes, extras, t0 = [], [], time.time()
     for n, (b, pausa) in enumerate(bloques, 1):
-        torch.manual_seed(1000 * n)
+        torch.manual_seed(1000 * n + SEM)
         wav = m.generate(voz.leer_como(b), language_id="es", exaggeration=0.4, cfg_weight=0.5)
         w16 = torchaudio.functional.resample(wav, m.sr, 16000)[0].numpy().astype("float32")
         o = " ".join(s.text.strip() for s in oido.transcribe(w16, language="es")[0])
@@ -68,4 +75,4 @@ for nombre, d, t3 in variantes:
     print(nombre, json.dumps(res[nombre], ensure_ascii=False), flush=True)
     del m
 info["resultados"] = res
-(OUT / "resultados.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
+(OUT / f"resultados{os.environ.get('SUFIJO', '')}.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
