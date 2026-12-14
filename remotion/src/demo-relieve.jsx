@@ -19,7 +19,7 @@ const Contenido = ({modo, cam}) => {
   const valores = Object.fromEntries(Object.entries(EJEMPLO).map(([k, v]) => [k, col(v)]));
   return (
     <AbsoluteFill style={{background: C.fondo}}>
-      <Mapa t={t} cam={cam} relieve={modo === 'plano' ? 0 : 0.85}
+      <Mapa t={t} cam={cam} relieve={modo === 'plano' ? 0 : 0.7}
         regiones={modo === 'coropleta' ? {capa: 'ccaa', a: 0, b: 99, valores} : null}
         resalte={modo === 'coropleta' ? {} : {ESP: [0, 99]}}
         etiquetas={modo === 'coropleta' ? [] : [{p: [-3.7, 40.4], txt: 'ESPAÑA', a: 0, b: 99, tam: 54}, {p: [-6.5, 33.5], txt: 'MARRUECOS', a: 0, b: 99, tam: 38}]} />

@@ -21,7 +21,7 @@ import planchas from '../public/relieve/planchas.json';
 import ccaa from '../public/espana-ccaa.json';
 
 // ---------- Relieve sombreado (scripts/relieve.py) ----------
-// Planchas en Web Mercator, gris con 128 = llano: se mezclan en «overlay» sobre la tierra.
+// Planchas en Web Mercator con transparencia (blanco = luz, negro = sombra, mar transparente).
 const PLANCHAS = [['mundo', 999, 120], ['europa', 70, 40], ['iberia', 22, 12]];   // [nombre, ancho máx., ancho de fundido]
 const cargadas = {};
 function precargar(nombre) {
@@ -153,7 +153,6 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
           <feGaussianBlur stdDeviation="6" result="b" />
           <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
         </filter>
-        {relieve > 0 && <clipPath id="tierra">{paises.features.map((f, i) => visible(i) ? <path key={i} d={camino(f)} /> : null)}</clipPath>}
       </defs>
       <rect width={W} height={H} fill={C.mar} />
       <path d={camino(geoGraticule10())} fill="none" stroke={C.grat} strokeWidth={1} />
@@ -188,9 +187,7 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
             preserveAspectRatio="none" opacity={op} />);
         });
         return (
-          <g style={{mixBlendMode: 'overlay'}} opacity={relieve} clipPath="url(#tierra)">
-            <rect width={W} height={H} fill="#808080" />{capas}
-          </g>
+          <g opacity={relieve}>{capas}</g>
         );
       })()}
       {lineas.map((l, i) => {

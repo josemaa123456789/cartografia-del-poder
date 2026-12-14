@@ -6,7 +6,7 @@
   "tema": "noche | brasa | radar | glaciar | papel",
   "musica": "archivo de musica/ (ver musica/README.md)",
   "cierre": "Créditos de la pantalla final (solo Short)",
-  "relieve": 0.8,
+  "relieve": 0.7,
   "sfx": true,
   "gancho": [{"txt": "TEXTO", "estilo": "pequeno | grande | alerta | oro", "a": 0.2}],
   "escenas": [{ ... }]
@@ -41,6 +41,6 @@ Tarjetas (`tarjeta.tipo`):
 Coordenadas: usa siempre valores reales (capitales, fronteras). Mapa base: Natural Earth 50m (países).
 
 Campos generales nuevos:
-- `relieve` (0-1, por defecto 0,8): relieve sombreado sobre la tierra (Terrain Tiles de AWS Open Data; `scripts/relieve.py` lo genera, el flujo de producción lo cachea). `0` lo quita.
+- `relieve` (0-1, por defecto 0,7): relieve sombreado sobre la tierra (Terrain Tiles de AWS Open Data; `scripts/relieve.py` lo genera, el flujo de producción lo cachea). `0` lo quita.
 - `sfx` (por defecto `true`): efectos de sonido sintéticos (`scripts/sfx.py`): «whoosh» en los movimientos de cámara y «pop» al entrar una tarjeta. `false` los quita.
 - La música baja sola mientras habla la voz y sube un poco en las pausas.

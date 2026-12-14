@@ -45,7 +45,8 @@ def plancha(nombre, z, lon0, lat0, lon1, lat1):
     with ThreadPoolExecutor(16) as ex:
         filas = [list(ex.map(lambda x: tesela(z, x, y), xs)) for y in ys]
     dem = np.block(filas)
-    dem = np.where(dem < 0, 0, dem)            # el mar, llano (el fondo marino no se ve)
+    mar = dem <= 0
+    dem = np.where(mar, 0, dem)                 # el mar, llano (el fondo marino no se ve)
     # tamaño del píxel en metros (varía con la latitud en Mercator)
     lat_px = np.array([y2lat(y0 + (i + 0.5) / 256, z) for i in range(dem.shape[0])])
     m = 40075016.7 / (256 * 2 ** z) * np.cos(np.radians(lat_px))[:, None]
@@ -57,13 +58,16 @@ def plancha(nombre, z, lon0, lat0, lon1, lat1):
     az, alt = math.radians(315), math.radians(45)
     hs = np.sin(alt) * np.cos(pend) + np.cos(alt) * np.sin(pend) * np.cos(az - asp)
     llano = math.sin(alt)
-    img = np.clip(128 + (hs - llano) * 200, 0, 255).astype(np.uint8)
+    dev = np.clip((hs - llano) * 1.0, -1, 1)
+    rgba = np.zeros(dem.shape + (4,), np.uint8)
+    rgba[..., :3] = np.where(dev > 0, 255, 0)[..., None].astype(np.uint8)
+    rgba[..., 3] = np.where(mar, 0, np.abs(dev) * 255).astype(np.uint8)
     # límites reales de la plancha (bordes de las teselas)
     lim = [x2lon(x0, z), y2lat(y1, z), x2lon(x1, z), y2lat(y0, z)]
     OUT.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(img, "L").save(OUT / f"{nombre}.jpg", quality=88)
-    print(f"  {img.shape[1]}×{img.shape[0]} px, límites {[round(v, 3) for v in lim]}", flush=True)
-    return {"archivo": f"relieve/{nombre}.jpg", "z": z, "lim": lim}
+    Image.fromarray(rgba, "RGBA").save(OUT / f"{nombre}.webp", quality=82, method=4)
+    print(f"  {rgba.shape[1]}×{rgba.shape[0]} px, límites {[round(v, 3) for v in lim]}", flush=True)
+    return {"archivo": f"relieve/{nombre}.webp", "z": z, "lim": lim}
 
 if __name__ == "__main__":
     nombres = sys.argv[1:] or list(PLANCHAS)

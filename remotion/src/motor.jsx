@@ -282,7 +282,7 @@ function Contenido({guion, palabras, id}) {
   }, [palabras, durationInFrames]);
   return (
     <AbsoluteFill style={{background: C.fondo}}>
-      <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.8} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
+      <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={e} b={finDe(i, e.tarjeta.hasta || 0)} />)}
       <Cabecera t={t} fin={fin} />
