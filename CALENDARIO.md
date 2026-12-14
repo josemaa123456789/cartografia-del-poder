@@ -16,6 +16,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 09/12/2026 | 2026-12-hacinamiento | Short | España, más hacinada: el doble que en 2018 | glaciar | público: https://youtu.be/PGzqev4MGBc |
 | 10/12/2026 | 2026-12-navantia-sipri | Short | Récord de ventas de armas y Navantia | brasa | público: https://youtu.be/sOcKnCcpJlM (13/12, pronunciación de «Navantia» corregida; versiones previas FUJH10vUbyQ, FDBGQhdF0Ow y mzVVAZZAs8o, privadas) |
 | 11/12/2026 | 2026-12-armas-record | Largo | Récord mundial de ventas de armas (SIPRI Top 100) | radar | público: https://youtu.be/VgMUMbVgt0M |
+| 14/12/2026 | 2026-12-puigdemont-vuelve | Short | Puigdemont vuelve tras 9 años y nadie lo detiene | papel | público: https://youtu.be/L4eP4rl1pT4 (1.ª versión VcBlckHsvZ0 con ruido en la voz, borrada) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
