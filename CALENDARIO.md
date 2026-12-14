@@ -30,12 +30,13 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 
 ## Semana 51 (planificado · `investigacion/2026-S51.md` · línea «España primero»)
 
-- Lun 14 · Short · Puigdemont vuelve a España tras nueve años
+- Lun 14 · Short · Puigdemont ya está en España: por qué no lo han detenido tras nueve años
 - **Mar 15 · Largo · Ceuta y Marruecos: la crisis de julio, cinco meses después**
 - Mié 16 · Short · Melilla: el escaño que PP y Vox quisieron anular
 - Jue 17 · Short · Sito Miñanco cae otra vez: 5,5 toneladas en un astillero
-- **Vie 18 · Largo · La amnistía, de 2024 a la vuelta de Puigdemont**
+- **Vie 18 · Largo · El euro digital ya tiene fecha: qué cambia en tu bolsillo** (cambiado el 14/12; la amnistía pasa a reserva)
 - Sáb 19 · Short · Ábalos y Koldo: las condenas del caso mascarillas
+- Reserva (14/12): Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
 ## Catálogo de temas que no caducan (ideas)
 
