@@ -26,7 +26,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Mié 9 · Short · Hacinamiento: España dobla su tasa (sociedad)
 - Jue 10 · Short · Navantia entra en el Top 100 mundial de armamento (economía)
 - **Vie 11 · Largo · Récord mundial de ventas de armas** (economía)
-- Sáb 12 · Short · España en el Líbano: veinte años de FINUL (internacional)
+- ~~Sáb 12 · Short · España en el Líbano: veinte años de FINUL~~ (no se produjo por la pausa; pasa a reserva)
 
 ## Semana 51 (planificado · `investigacion/2026-S51.md` · línea «España primero»)
 
@@ -36,7 +36,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Jue 17 · Short · Sito Miñanco cae otra vez: 5,5 toneladas en un astillero
 - **Vie 18 · Largo · El euro digital ya tiene fecha: qué cambia en tu bolsillo** (cambiado el 14/12; la amnistía pasa a reserva)
 - Sáb 19 · Short · Ábalos y Koldo: las condenas del caso mascarillas
-- Reserva (14/12): Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
+- Reserva (14/12): Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
 ## Catálogo de temas que no caducan (ideas)
 
