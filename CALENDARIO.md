@@ -28,15 +28,17 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - **Vie 11 · Largo · Récord mundial de ventas de armas** (economía)
 - ~~Sáb 12 · Short · España en el Líbano: veinte años de FINUL~~ (no se produjo por la pausa; pasa a reserva)
 
-## Semana 51 (planificado · `investigacion/2026-S51.md` · línea «España primero»)
+## Semana 51 (planificado · `investigacion/2026-S51.md` · línea «España primero» · desde el 15/12, plan YPP: un Short al día y un largo los viernes)
 
 - Lun 14 · Short · Puigdemont ya está en España: por qué no lo han detenido tras nueve años
-- **Mar 15 · Largo · Ceuta y Marruecos: la crisis de julio, cinco meses después**
+- Mar 15 · Short · Ceuta y Marruecos: la crisis de julio, cinco meses después (era largo; pasa a Short con el plan YPP)
 - Mié 16 · Short · Melilla: el escaño que PP y Vox quisieron anular
 - Jue 17 · Short · Sito Miñanco cae otra vez: 5,5 toneladas en un astillero
+- Vie 18 · Short · tema del día (titulares.py) o de la reserva
 - **Vie 18 · Largo · El euro digital ya tiene fecha: qué cambia en tu bolsillo** (cambiado el 14/12; la amnistía pasa a reserva)
 - Sáb 19 · Short · Ábalos y Koldo: las condenas del caso mascarillas
-- Reserva (14/12): Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
+- Dom 20 · Short · tema del día (titulares.py) o de la reserva
+- Reserva (14/12): Largo «¿Por qué Ceuta y Melilla son España?» (evergreen, para un viernes) · Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
 ## Catálogo de temas que no caducan (ideas)
 

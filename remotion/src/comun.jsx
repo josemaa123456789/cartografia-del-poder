@@ -290,7 +290,8 @@ export const Cierre = ({t, a, creditos}) => {
       <div style={{fontSize: 40, letterSpacing: 14, color: C.gris, fontWeight: 600}}>DEL</div>
       <div style={{fontSize: 118, letterSpacing: 10, color: C.texto, fontWeight: C.pesoTitulo, fontFamily: C.titulo, lineHeight: 1.05}}>PODER</div>
       <div style={{width: 520 * l, height: 6, background: C.oro, marginTop: 26, borderRadius: 3}} />
-      <div style={{fontSize: 36, color: C.texto, marginTop: 40, opacity: ventana(t, a + 1.1, a + 99, 0.4)}}>Fuentes en la descripción</div>
+      <div style={{fontSize: 40, color: C.oro, fontWeight: 700, letterSpacing: 2, marginTop: 40, opacity: ventana(t, a + 0.8, a + 99, 0.4)}}>UN MAPA NUEVO CADA DÍA · SÍGUENOS</div>
+      <div style={{fontSize: 32, color: C.texto, marginTop: 22, opacity: ventana(t, a + 1.1, a + 99, 0.4)}}>Fuentes en la descripción</div>
       <div style={{fontSize: 26, color: C.gris, marginTop: 18, opacity: ventana(t, a + 1.4, a + 99, 0.4)}}>{creditos}</div>
     </AbsoluteFill>
   );

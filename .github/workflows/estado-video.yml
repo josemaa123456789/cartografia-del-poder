@@ -10,6 +10,10 @@ on:
         description: "public, unlisted o private"
         required: true
         default: "public"
+      hora:
+        description: "Opcional, HH:MM de Madrid: con public, programa la publicación a esa hora de hoy"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -27,4 +31,4 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python scripts/estado_video.py "${{ inputs.video_id }}" "${{ inputs.estado }}"
+        run: python scripts/estado_video.py "${{ inputs.video_id }}" "${{ inputs.estado }}" "${{ inputs.hora }}"

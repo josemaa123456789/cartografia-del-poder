@@ -42,6 +42,25 @@ def capitulos(carpeta):
     return "\n".join(out)
 
 
+def id_lista(yt, nombre):
+    """ID de la lista de reproducción del canal con ese título; si no existe, la crea (pública)."""
+    tok = None
+    while True:
+        r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+        for p in r.get("items", []):
+            if p["snippet"]["title"].strip().lower() == nombre.strip().lower():
+                return p["id"]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    p = yt.playlists().insert(part="snippet,status", body={
+        "snippet": {"title": nombre, "defaultLanguage": "es",
+                    "description": f"{nombre}: la serie de Cartografía del Poder. Mapas y datos verificados, con fuentes."},
+        "status": {"privacyStatus": "public"}}).execute()
+    print(f"Lista creada: {nombre}")
+    return p["id"]
+
+
 def main(carpeta, video, miniatura=None):
     meta = json.load(open(os.path.join(carpeta, "publicacion.json"), encoding="utf-8"))
     if "{CAPITULOS}" in meta.get("descripcion", ""):
@@ -87,6 +106,12 @@ def main(carpeta, video, miniatura=None):
             print(f"Aviso: no se pudo poner la miniatura: {e}")
 
     lista = meta.get("lista_reproduccion")
+    if lista and not lista.startswith("PL"):  # nombre de serie: se busca o se crea la lista
+        try:
+            lista = id_lista(yt, lista)
+        except Exception as e:
+            print(f"Aviso: no se pudo buscar o crear la lista «{lista}»: {e}")
+            lista = None
     if lista:
         try:
             yt.playlistItems().insert(part="snippet", body={"snippet": {
