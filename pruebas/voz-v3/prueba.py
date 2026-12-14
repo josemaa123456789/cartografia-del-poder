@@ -43,7 +43,7 @@ info["t3_pack"] = t3_pack
 # es-es completo: su T3 y su decodificador s3gen_v3 (from_local carga siempre «s3gen.pt»)
 comp = Path("/tmp/es-es-completo"); comp.mkdir(exist_ok=True)
 for p in comb.iterdir(): shutil.copy(p, comp / p.name)
-if (comb / "s3gen_v3.pt").exists(): shutil.copy(comb / "s3gen_v3.pt", comp / "s3gen.pt")
+S3V3 = comb / "s3gen_v3.pt"
 TODAS = {"v2_produccion": (base, "t3_mtl23ls_v2.safetensors"), "v3": (base, "t3_mtl23ls_v3.safetensors"),
          "es_es": (comb, t3_pack), "es_es_completo": (comp, t3_pack)}
 SEM = int(os.environ.get("SEMILLA", "0"))
@@ -53,6 +53,9 @@ res = {}
 for nombre, d, t3 in variantes:
     try:
         m = ChatterboxMultilingualTTS.from_local(d, torch.device("cpu"), t3_model=t3)
+        if d == comp:   # decodificador V3 del paquete (le faltan búferes que se calculan solos: strict=False)
+            r = m.s3gen.load_state_dict(torch.load(S3V3, map_location="cpu", weights_only=True), strict=False)
+            print("s3gen_v3 cargado; faltan:", r.missing_keys, "sobran:", r.unexpected_keys[:5], flush=True)
     except Exception as e:
         print(nombre, "ERROR al cargar:", repr(e), flush=True); res[nombre] = {"error": repr(e)}; continue
     partes, extras, t0 = [], [], time.time()

@@ -25,8 +25,8 @@ jobs:
         env: { CP_HILOS: "4", HF_HUB_DISABLE_XET: "1", TRANSFORMERS_VERBOSITY: error }
         run: |
           . ~/v3/bin/activate
-          VARIANTES=es_es_completo SUFIJO=-2 python pruebas/voz-v3/prueba.py
-          VARIANTES=es_es_completo,v2_produccion SEMILLA=7 SUFIJO=-3 python pruebas/voz-v3/prueba.py
+          VARIANTES=es_es_completo SUFIJO=-4 python pruebas/voz-v3/prueba.py
+          VARIANTES=es_es_completo,es_es SEMILLA=7 SUFIJO=-5 python pruebas/voz-v3/prueba.py
       - name: Guardar en la rama
         if: always()
         run: |
