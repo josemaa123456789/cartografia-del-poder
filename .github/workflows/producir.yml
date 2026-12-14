@@ -41,6 +41,14 @@ jobs:
             ~/.cache/cp-voz
             ~/.cache/huggingface
           key: voz-chatterbox-0.1.7-v1
+      - name: Caché del relieve de los mapas
+        uses: actions/cache@v4
+        with:
+          path: remotion/public/relieve
+          key: relieve-v1-${{ hashFiles('scripts/relieve.py') }}
+      - name: Relieve de los mapas (solo la primera vez)
+        run: |
+          [ -f remotion/public/relieve/planchas.json ] || { pip install -q numpy pillow && python3 scripts/relieve.py; }
       - name: Remotion
         working-directory: remotion
         run: npm ci --no-audit --no-fund && npx remotion browser ensure

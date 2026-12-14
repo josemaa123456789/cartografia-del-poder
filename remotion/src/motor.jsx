@@ -55,10 +55,18 @@ function mix(a, b, k) {
   return '#' + pa.map((v, i) => Math.round(v + (pb[i] - v) * k).toString(16).padStart(2, '0')).join('');
 }
 
+// Coropleta: {valores: {comunidad: número}, color: 'oro' | 'rojo', titulo, sufijo, fuente}
+// Escala lineal entre el mínimo y el máximo; la leyenda la dibuja LeyendaCoropleta.
+export function coloresCoropleta(cp, C) {
+  const vs = Object.values(cp.valores); const lo = Math.min(...vs), hi = Math.max(...vs);
+  const fin = cp.color === 'rojo' ? C.rojo : C.oro;
+  return Object.fromEntries(Object.entries(cp.valores).map(([k, v]) => [k, mix(C.tierra, fin, hi > lo ? 0.15 + 0.85 * (v - lo) / (hi - lo) : 1)]));
+}
+
 function capas(plan, C) {
   const {escenas, finDe} = plan;
   const col = (x) => ({rojo: C.rojo, oro: C.oro, gris: C.gris}[x] || x);
-  const resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = [];
+  const resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = [], regiones = [];
   escenas.forEach((e, i) => {
     const a = e.s, b = finDe(i, e.hasta || 0);
     Object.entries(e.resalte || {}).forEach(([iso, c]) => {
@@ -77,8 +85,9 @@ function capas(plan, C) {
     });
     (e.marcadores || []).forEach((m, k) => marcadores.push({p: m.p, tipo: m.tipo || 'pulso', color: col(m.color), a: a + 0.2 + k * 0.4, b: finDe(i, m.hasta ?? e.hasta ?? 0)}));
     if (e.atenuar) atenuar.push([a, e.z, e.atenuar]);
+    if (e.coropleta) regiones.push({capa: 'ccaa', a: a - 0.2, b: finDe(i, e.coropleta.hasta ?? e.hasta ?? 0), valores: coloresCoropleta(e.coropleta, C)});
   });
-  return {resalte, etiquetas, lineas, marcadores, atenuar};
+  return {resalte, etiquetas, lineas, marcadores, atenuar, regiones};
 }
 
 // ---------- Tarjetas por tipo ----------
@@ -186,6 +195,49 @@ function TarjetaEscena({t, e, b}) {
   </T>);
 }
 
+function LeyendaCoropleta({t, e, b}) {
+  const C = useTema();
+  const {width, height} = useVideoConfig();
+  const hz = width > height;
+  const cp = e.coropleta;
+  const k = ventana(t, e.s, b, 0.5);
+  if (k <= 0) return null;
+  const vs = Object.values(cp.valores); const lo = Math.min(...vs), hi = Math.max(...vs);
+  const fin = cp.color === 'rojo' ? C.rojo : C.oro;
+  const f = (v) => (Number.isInteger(v) ? String(v) : v.toFixed(1).replace('.', ',')) + (cp.sufijo || '');
+  return (
+    <div style={{position: 'absolute', left: hz ? 60 : 40, top: hz ? 150 : 520, width: hz ? 380 : 330, opacity: k, fontFamily: C.font, color: C.texto}}>
+      {cp.titulo && <div style={{fontSize: 24, fontWeight: 700, letterSpacing: 3, color: C.gris, textTransform: 'uppercase', marginBottom: 10}}>{cp.titulo}</div>}
+      <div style={{height: 18, borderRadius: 9, background: `linear-gradient(90deg, ${mix(C.tierra, fin, 0.15)}, ${fin})`}} />
+      <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 26, fontWeight: 800, marginTop: 6}}><span>{f(lo)}</span><span>{f(hi)}</span></div>
+      {cp.fuente && <div style={{fontSize: 20, color: C.gris, marginTop: 6}}>Fuente: {cp.fuente}</div>}
+    </div>
+  );
+}
+
+// Efectos de sonido (remotion/public/sfx, sintéticos): «whoosh» cuando la cámara se mueve, «pop» al entrar una tarjeta
+function efectos(escenas) {
+  const ef = [];
+  let prev = null;
+  escenas.forEach((e) => {
+    if (e.cam) {
+      if (prev && (Math.abs(e.cam[0] - prev[0]) + Math.abs(e.cam[1] - prev[1]) > prev[2] * 0.15 || Math.abs(Math.log(e.cam[2] / prev[2])) > 0.4))
+        ef.push(['whoosh', e.s - 0.45, 0.22]);
+      prev = e.cam;
+    }
+    if (e.tarjeta) ef.push(['pop', e.s + 0.3, 0.28]);
+  });
+  return ef;
+}
+
+// La música baja mientras habla la voz y sube un poco en las pausas
+function hablando(palabras, t) {
+  let lo = 0, hi = palabras.length - 1;
+  while (lo < hi) { const m = (lo + hi) >> 1; if (palabras[m].e < t - 0.35) lo = m + 1; else hi = m; }
+  const w = palabras[lo];
+  return w && w.s < t + 0.25 && w.e > t - 0.35;
+}
+
 const Gancho = ({t, lineas, z}) => {
   const C = useTema();
   const k = ventana(t, 0.05, z - 0.1, 0.35);
@@ -219,18 +271,30 @@ function Contenido({guion, palabras, id}) {
   const c = capas(plan, C);
   const bloques = bloquesSubtitulos(palabras, horizontal ? 6 : 3);
   const largo = guion.formato === 'largo';
+  // ducking suavizado: 0,8 con voz, 1,25 en pausas (precalculado una vez por fotograma)
+  const duckMusica = React.useMemo(() => {
+    const out = new Float32Array(durationInFrames); let v = 1;
+    for (let f = 0; f < durationInFrames; f++) {
+      const obj = hablando(palabras, f / FPS - OFFSET) ? 0.8 : 1.25;
+      v += (obj - v) * 0.12; out[f] = v;
+    }
+    return out;
+  }, [palabras, durationInFrames]);
   return (
     <AbsoluteFill style={{background: C.fondo}}>
-      <Mapa t={t} cam={cam} {...c} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
+      <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.8} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={e} b={finDe(i, e.tarjeta.hasta || 0)} />)}
       <Cabecera t={t} fin={fin} />
       <Subtitulos t={t} bloques={bloques} fin={fin} />
       {largo && escenas.map((e, i) => e.capitulo && <Capitulo key={i} t={t} a={e.s - 0.1} b={e.s + 2.8} num={e.num || ''} titulo={e.capitulo} />)}
       {largo ? <PantallaFinal t={t} a={fin + 0.4} /> : <Cierre t={t} a={fin + 0.2} creditos={guion.cierre} />}
+      {escenas.map((e, i) => e.coropleta && <LeyendaCoropleta key={'l' + i} t={t} e={e} b={finDe(i, e.coropleta.hasta ?? e.hasta ?? 0)} />)}
       <Sequence from={Math.round(OFFSET * FPS)}><Audio src={staticFile(`${id}/narracion.mp3`)} /></Sequence>
+      {guion.sfx !== false && efectos(escenas).map(([n, s, v], i) => s + OFFSET > 0 &&
+        <Sequence key={'sfx' + i} from={Math.round((s + OFFSET) * FPS)} durationInFrames={FPS * 2}><Audio src={staticFile(`sfx/${n}.wav`)} volume={v} /></Sequence>)}
       {guion.musica && <Audio src={staticFile(`${id}/musica.mp3`)}
-        volume={(f) => interpolate(f, [0, 20, durationInFrames - 60, durationInFrames], [0, 0.16, 0.16, 0], CL) * (f > (fin + OFFSET) * FPS ? 1.9 : 1)} />}
+        volume={(f) => interpolate(f, [0, 20, durationInFrames - 60, durationInFrames], [0, 0.16, 0.16, 0], CL) * (f > (fin + OFFSET) * FPS ? 1.9 : (duckMusica[f] ?? 1))} />}
     </AbsoluteFill>
   );
 }
