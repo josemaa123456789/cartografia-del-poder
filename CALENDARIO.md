@@ -12,7 +12,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 01/12/2026 | 2026-12-29n-explicado | Largo | Las elecciones del 29-N explicadas | papel | público: https://youtu.be/-z8Qjv9Q6p0 |
 | 05/12/2026 | 2026-12-luz-2027 | Short | La luz bajaría en 2027: peajes y cargos | brasa | público: https://youtu.be/mnUEUpUk_j8 (1.ª versión ll3Tg_YrVDs, privada: locución de «CNMC» errónea) |
 | 07/12/2026 | 2026-12-investidura | Short | ¿Cómo se forma un Gobierno? La investidura | radar | público: https://youtu.be/GboGPM5HWAw (1.ª versión H3zkXiOopLY, privada: «PP y Vox» mal locutado) |
-| 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | público: https://youtu.be/Pg-Oyr5pntU (versiones previas OursoDAqE7Y y BMUyKrxjz50, privadas: locución errónea) |
+| 08/12/2026 | 2026-12-finul-retirada | Largo | Los cascos azules se van del Líbano | noche | público: https://youtu.be/Pg-Oyr5pntU (dos versiones previas con locución errónea, borradas el 14/12) |
 | 09/12/2026 | 2026-12-hacinamiento | Short | España, más hacinada: el doble que en 2018 | glaciar | público: https://youtu.be/PGzqev4MGBc |
 | 10/12/2026 | 2026-12-navantia-sipri | Short | Récord de ventas de armas y Navantia | brasa | público: https://youtu.be/sOcKnCcpJlM (13/12, pronunciación de «Navantia» corregida; versiones previas FUJH10vUbyQ, FDBGQhdF0Ow y mzVVAZZAs8o, privadas) |
 | 11/12/2026 | 2026-12-armas-record | Largo | Récord mundial de ventas de armas (SIPRI Top 100) | radar | público: https://youtu.be/VgMUMbVgt0M |
