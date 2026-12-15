@@ -1,0 +1,144 @@
+{
+ "formato": "short",
+ "tema": "noche",
+ "musica": "Density__Time_-_GrowthDecay_Loop.mp3",
+ "cierre": "Datos: Redsys (vía Xataka, elDiario.es, OKDiario, Demócrata) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "500.000 TARJETAS",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "EXPUESTAS",
+   "estilo": "oro",
+   "a": 0.7
+  },
+  {
+   "txt": "CIBERATAQUE A REDSYS",
+   "estilo": "pequeno",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "Medio millón de tarjetas bancarias españolas, expuestas en un ciberataque. Lo ha reconocido Redsys, que procesa los pagos de la mayoría de los bancos.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Tarjetas expuestas, según Redsys",
+    "cifra": 500000,
+    "texto": "ciberataque detectado el 30 de noviembre",
+    "fuente": "Redsys, vía Xataka y elDiario.es"
+   }
+  },
+  {
+   "texto": "Se detectó y se cortó el treinta de noviembre, en pleno Cyber Monday. Pero no se supo hasta el catorce de diciembre.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Cronología",
+    "filas": [
+     [
+      "30 NOV",
+      "Se detecta y se corta el ataque"
+     ],
+     [
+      "14 DIC",
+      "Redsys lo hace público"
+     ]
+    ],
+    "fuente": "Redsys, vía Xataka"
+   }
+  },
+  {
+   "texto": "Se filtraron el número, la caducidad y el código de seguridad. Los nombres de los titulares, no.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Qué datos se filtraron",
+    "items": [
+     "Número de la tarjeta: sí",
+     "Fecha de caducidad: sí",
+     "Código de seguridad (CVV): sí",
+     "Nombre del titular: no"
+    ],
+    "fuente": "Xataka; OKDiario"
+   }
+  },
+  {
+   "texto": "Y la cifra está en duda: fuentes bancarias hablan de entre dos y tres millones de tarjetas.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Tarjetas afectadas (millones)",
+    "datos": [
+     {
+      "etiqueta": "Según Redsys",
+      "valor": 0.5
+     },
+     {
+      "etiqueta": "Según fuentes bancarias",
+      "valor": 3,
+      "destacar": true
+     }
+    ],
+    "fuente": "Redsys; El Confidencial, vía Demócrata"
+   }
+  },
+  {
+   "texto": "Redsys dice que no ha detectado fraudes y que ha activado la doble verificación en el móvil para esas tarjetas. ¿Has revisado ya tus movimientos?",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Porque tu tarjeta podría estar entre ese medio millón.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   }
+  }
+ ]
+}
