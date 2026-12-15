@@ -1,0 +1,11 @@
+Medio millón de tarjetas bancarias españolas, expuestas en un ciberataque. Lo ha reconocido Redsys, que procesa los pagos de la mayoría de los bancos.
+
+Se detectó y se cortó el treinta de noviembre, en pleno Cyber Monday. Pero no se supo hasta el catorce de diciembre.
+
+Se filtraron el número, la caducidad y el código de seguridad. Los nombres de los titulares, no.
+
+Y la cifra está en duda: fuentes bancarias hablan de entre dos y tres millones de tarjetas.
+
+Redsys dice que no ha detectado fraudes y que ha activado la doble verificación en el móvil para esas tarjetas. ¿Has revisado ya tus movimientos?
+
+Porque tu tarjeta podría estar entre ese medio millón.
