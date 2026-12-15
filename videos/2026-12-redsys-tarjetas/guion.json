@@ -35,9 +35,10 @@
    "tarjeta": {
     "tipo": "cifra",
     "antetitulo": "Tarjetas expuestas, según Redsys",
-    "cifra": 500000,
+    "cifra": 500,
     "texto": "ciberataque detectado el 30 de noviembre",
-    "fuente": "Redsys, vía Xataka y elDiario.es"
+    "fuente": "Redsys, vía Xataka y elDiario.es",
+    "sufijo": " mil"
    }
   },
   {
@@ -130,7 +131,7 @@
    }
   },
   {
-   "texto": "Porque tu tarjeta podría estar entre ese medio millón.",
+   "texto": "Porque la tuya podría ser una de esas quinientas mil.",
    "cam": [
     -3.7,
     40.0,
