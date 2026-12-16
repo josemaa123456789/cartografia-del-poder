@@ -1,0 +1,161 @@
+{
+ "formato": "short",
+ "tema": "papel",
+ "musica": "Patrick_Patrikios_-_Lights.mp3",
+ "cierre": "Datos: Audiencia Nacional (vía EFE, Infobae, El Debate, elDiario.es, Moncloa.com) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "12 AÑOS DE CÁRCEL",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "PARA UN EXMINISTRO",
+   "estilo": "oro",
+   "a": 0.7
+  },
+  {
+   "txt": "CASO KITCHEN",
+   "estilo": "pequeno",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "Doce años y tres meses de cárcel para un exministro del Interior. La Audiencia Nacional ha condenado a Jorge Fernández Díaz por la operación Kitchen.",
+   "cam": [
+    -3.7,
+    40.42,
+    6
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.7,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Condena a Jorge Fernández Díaz",
+    "cifra": 12,
+    "sufijo": " años",
+    "texto": "y 3 meses · sentencia no firme",
+    "fuente": "Audiencia Nacional, vía EFE e Infobae"
+   }
+  },
+  {
+   "texto": "Kitchen fue una operación clandestina montada desde el Ministerio del Interior para espiar al extesorero del PP Luis Bárcenas.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Operación Kitchen",
+    "titulo": "Espionaje a Bárcenas",
+    "destacado": "desde el Ministerio del Interior",
+    "fuente": "El Debate; elDiario.es"
+   }
+  },
+  {
+   "texto": "También condena a doce años y tres meses a su número dos, Francisco Martínez, y a once años y once meses al comisario Villarejo.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Penas de prisión (años)",
+    "datos": [
+     {
+      "etiqueta": "Fernández Díaz",
+      "valor": 12.25,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Francisco Martínez",
+      "valor": 12.25
+     },
+     {
+      "etiqueta": "Villarejo",
+      "valor": 11.9
+     }
+    ],
+    "fuente": "Audiencia Nacional, vía EFE (Infobae)"
+   }
+  },
+  {
+   "texto": "Son seis condenados y cuatro absueltos, de diez acusados. Y deberán pagar cincuenta mil euros a Bárcenas y casi cincuenta y ocho mil al Estado.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "El fallo",
+    "items": [
+     "10 acusados: 6 condenados y 4 absueltos",
+     "50.000 € a Luis Bárcenas",
+     "25.000 € a Rosalía Iglesias",
+     "57.943 € al Estado"
+    ],
+    "fuente": "EFE, vía Infobae; Moncloa.com"
+   }
+  },
+  {
+   "texto": "La sentencia no es firme: se puede recurrir. ¿Qué te parece la condena?",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Si se confirma, serán doce años y tres meses para un exministro.",
+   "cam": [
+    -3.7,
+    40.42,
+    6
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.7,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}
