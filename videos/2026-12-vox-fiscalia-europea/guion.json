@@ -1,0 +1,164 @@
+{
+ "formato": "short",
+ "tema": "radar",
+ "musica": "Godmode_-_Traversing.mp3",
+ "cierre": "Datos: Fiscalía Europea, vía EFE (Infobae), Ara, Público, Diario de Pontevedra · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "FISCALÍA EUROPEA",
+   "estilo": "pequeno",
+   "a": 0.1
+  },
+  {
+   "txt": "EN LA SEDE DE VOX",
+   "estilo": "grande",
+   "a": 0.5
+  },
+  {
+   "txt": "PRESUNTO FRAUDE A LA UE",
+   "estilo": "oro",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "La Fiscalía Europea ha entrado hoy en la sede de Vox, en Madrid. Busca documentación por un presunto fraude con dinero de la Unión Europea.",
+   "cam": [
+    -3.69,
+    40.46,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.46
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      -3.69,
+      40.7
+     ],
+     "txt": "SEDE DE VOX · MADRID",
+     "tam": 30,
+     "estilo": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Investiga tres posibles delitos: fraude contra el presupuesto de la Unión, malversación de fondos públicos y falsedad documental.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Posibles delitos investigados",
+    "items": [
+     "Fraude contra el presupuesto de la UE",
+     "Malversación de fondos públicos",
+     "Falsedad documental"
+    ],
+    "fuente": "Fiscalía Europea, vía EFE (Infobae) y Ara"
+   }
+  },
+  {
+   "texto": "Antes, la Fiscalía había pedido al Parlamento Europeo que levantara la inmunidad del eurodiputado Jorge Buxadé, jefe de la delegación de Vox.",
+   "cam": [
+    6,
+    49,
+    26
+   ],
+   "resalte": {
+    "BEL": "oro",
+    "FRA": "oro",
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      7.75,
+      48.58
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      7.75,
+      47.9
+     ],
+     "txt": "PARLAMENTO EUROPEO",
+     "tam": 28,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "Vox dice que los contratos de los asistentes de sus eurodiputados son legales, y habla de persecución política.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "La versión de Vox",
+    "titulo": "«Contratos legales»",
+    "destacado": "y denuncia persecución",
+    "fuente": "Vox, vía EFE (Infobae)"
+   }
+  },
+  {
+   "texto": "Por ahora es una investigación, sin juicio. ¿Crees que afectará a la negociación entre el PP y Vox?",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Porque mientras negocian un Gobierno, la Fiscalía Europea ha entrado en la sede de Vox.",
+   "cam": [
+    -3.69,
+    40.46,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.46
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}
