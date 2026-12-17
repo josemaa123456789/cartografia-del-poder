@@ -38,3 +38,5 @@ Tarjetas (`tarjeta.tipo`):
 Coordenadas: usa siempre valores reales (capitales, fronteras). Mapa base: Natural Earth 50m (países).
 
 Penas de prisión y otras cifras con meses: no las pongas en `barras` con decimales («12,3» por «12 años y 3 meses» confunde). Usa `lista` o `cifra` con el texto «12 años y 3 meses».
+
+Primera escena de un Short: sin `etiquetas` (el gancho ocupa la parte alta de la pantalla y las tapa). Usa solo `marcadores` y `resalte`.

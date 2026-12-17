@@ -19,6 +19,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 14/12/2026 | 2026-12-puigdemont-vuelve | Short | Puigdemont vuelve tras 9 años y nadie lo detiene | papel | público: https://youtu.be/L4eP4rl1pT4 (1.ª versión VcBlckHsvZ0 con ruido en la voz, borrada) |
 | 15/12/2026 | 2026-12-redsys-tarjetas | Short | Redsys: medio millón de tarjetas expuestas | noche | programado 14:00: https://youtu.be/ObIWYvZcwfk (1.ª versión zmM0i5RtXAs, privada: cifra sin separador y final poco claro) |
 | 16/12/2026 | 2026-12-kitchen-sentencia | Short | Kitchen: 12 años para un exministro de Interior | papel | programado 14:00: https://youtu.be/QsQwYlLkEFo (1.ª versión Yt0XZkEPN10, privada: «PP» y «Bárcenas» mal locutados) |
+| 17/12/2026 | 2026-12-vox-fiscalia-europea | Short | La Fiscalía Europea entra en la sede de Vox | radar | programado 14:00: https://youtu.be/stdquY_leTQ (1.ª versión kYejjp087rk, privada: «malversación» mal locutado) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
