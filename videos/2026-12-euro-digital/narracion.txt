@@ -44,7 +44,7 @@ También podrá usarse sin conexión. Según la propuesta de la Comisión, los p
 
 Según el Banco Central Europeo, casi dos tercios de los pagos con tarjeta de la zona euro los procesan empresas no europeas. Otras estimaciones hablan de entre el sesenta y uno y el sesenta y cinco por ciento, sobre todo Visa y Mastercard.
 
-Y más de la mitad de los países de la eurozona, trece de veintiuno, no tienen un sistema nacional de tarjetas para los pagos del día a día.
+Y más de la mitad de los países de la eurozona no tienen un sistema nacional de tarjetas para los pagos del día a día. Solo ocho de veintiuno lo tienen.
 
 Para el Banco Central Europeo, depender de redes extranjeras es un riesgo: si fallan o cambian sus condiciones, Europa tiene poco margen. El euro digital sería una red de pagos pública y europea.
 
