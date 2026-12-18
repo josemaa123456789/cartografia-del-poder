@@ -1,0 +1,1447 @@
+{
+ "formato": "largo",
+ "tema": "glaciar",
+ "musica": "Silent_Partner_-_Grass.mp3",
+ "escenas": [
+  {
+   "texto": "Dentro de unos años podrás pagar con euros que no son ni billetes ni dinero del banco: euros digitales, emitidos directamente por el Banco Central Europeo. El diez de diciembre, la Unión Europea cerró el acuerdo político para crearlo.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "En este vídeo vemos qué es, cuándo llegará, cuánto podrás guardar, por qué Europa lo quiere y qué pasa con el efectivo. Y al final, un mapa que hemos preparado en el canal: qué países de la eurozona están más preparados para pagar con el móvil.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "rojo"
+   }
+  },
+  {
+   "texto": "Todos los datos vienen del Banco Central Europeo, del Banco de España, de Eurostat y de los medios que han contado el acuerdo, con sus enlaces en la descripción. Empecemos por lo básico.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "El euro digital sería la versión electrónica de los billetes y las monedas. Lo emitiría el Banco Central Europeo, igual que hoy emite el efectivo, y se guardaría en una cartera en el móvil o en una tarjeta. Para pagar, bastaría con acercar el móvil, como ya haces con una tarjeta.",
+   "capitulo": "Qué es el euro digital",
+   "num": 1,
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      8.68,
+      50.11
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      8.68,
+      49.6
+     ],
+     "txt": "BCE · FRÁNCFORT",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "La diferencia con el dinero que tienes en tu cuenta es quién responde por él. El saldo de tu cuenta es una deuda de tu banco contigo. El euro digital, como un billete, sería dinero público del banco central.",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Tres tipos de dinero",
+    "items": [
+     "Billetes y monedas: dinero público (BCE)",
+     "Saldo en el banco: dinero privado",
+     "Euro digital: dinero público, en el móvil"
+    ],
+    "fuente": "BCE, preguntas frecuentes sobre el euro digital"
+   }
+  },
+  {
+   "texto": "Según el Banco Central Europeo, sería una solución de pagos para toda la zona euro, con gobernanza europea y operada por proveedores europeos. Es decir, funcionaría igual en Madrid, en Lisboa o en Helsinki.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Y un punto clave: no sustituye al efectivo. Lo complementa.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Lo que no es",
+    "titulo": "No sustituye al efectivo:",
+    "destacado": "lo complementa",
+    "fuente": "BCE; acuerdo del Consejo y el Parlamento Europeo"
+   }
+  },
+  {
+   "texto": "El proyecto no es nuevo. El Banco Central Europeo abrió una fase de investigación en octubre de dos mil veintiuno, que duró dos años.",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      8.68,
+      50.11
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Del estudio al acuerdo",
+    "filas": [
+     [
+      "OCT 2021",
+      "Fase de investigación (24 meses)"
+     ],
+     [
+      "NOV 2023",
+      "Fase de preparación"
+     ],
+     [
+      "OCT 2025",
+      "Paso a la fase de desarrollo"
+     ],
+     [
+      "10 DIC 2026",
+      "Acuerdo político en la UE"
+     ]
+    ],
+    "fuente": "BCE; Banco de España"
+   }
+  },
+  {
+   "texto": "El uno de noviembre de dos mil veintitrés empezó la fase de preparación. Y en octubre de dos mil veinticinco, el Banco Central Europeo dio el paso a la siguiente, centrada en el desarrollo práctico.",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   }
+  },
+  {
+   "texto": "Ojo, porque esas fases no obligan a nada: el propio banco aclaró que la decisión de emitir el euro digital solo se tomará cuando la ley esté aprobada.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "¿Cuánto cuesta? El Banco Central Europeo estima unos mil trescientos millones de euros de costes de desarrollo hasta la primera emisión.",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Coste de desarrollo estimado",
+    "cifra": 1300,
+    "sufijo": " M€",
+    "texto": "hasta la primera emisión",
+    "fuente": "BCE, nota de prensa del 30/10/2025; Banco de España"
+   }
+  },
+  {
+   "texto": "El diez de diciembre de dos mil veintiséis, el Consejo de la Unión Europea y el Parlamento Europeo alcanzaron un acuerdo provisional sobre el paquete de la moneda única.",
+   "capitulo": "El acuerdo del 10 de diciembre",
+   "num": 2,
+   "cam": [
+    4.35,
+    50.85,
+    6
+   ],
+   "resalte": {
+    "BEL": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      4.35,
+      50.85
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      4.35,
+      50.35
+     ],
+     "txt": "BRUSELAS",
+     "tam": 30,
+     "estilo": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "El paquete tiene dos piezas: un reglamento que crea el euro digital y otro que refuerza el curso legal del efectivo, es decir, la obligación de aceptar billetes y monedas.",
+   "cam": [
+    4.35,
+    50.85,
+    6
+   ],
+   "resalte": {
+    "BEL": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "El paquete de la moneda única",
+    "items": [
+     "Reglamento del euro digital",
+     "Reglamento del curso legal del efectivo"
+    ],
+    "fuente": "Cointelegraph; IFM Noticias; Bit2Me News"
+   }
+  },
+  {
+   "texto": "Es un acuerdo político, todavía no una ley. Para entrar en vigor necesita la aprobación formal del Consejo y del pleno del Parlamento Europeo. Y después, el Banco Central Europeo tendrá que decidir formalmente emitirlo.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Dónde estamos",
+    "filas": [
+     [
+      "2023",
+      "Propuesta de la Comisión"
+     ],
+     [
+      "10 DIC 2026",
+      "Acuerdo provisional"
+     ],
+     [
+      "PENDIENTE",
+      "Aprobación formal"
+     ]
+    ],
+    "fuente": "Cointelegraph; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Las negociaciones no fueron fáciles: la ronda del dieciocho y diecinueve de noviembre terminó sin acuerdo.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "¿Cuánto podrás guardar? Habrá un límite por persona, para que el dinero no salga en masa de los bancos. El Banco Central Europeo lo fijará dentro de un techo que decidirá el Consejo.",
+   "capitulo": "Cómo funcionará",
+   "num": 3,
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Límite por persona (orientativo)",
+    "cifra": 3000,
+    "sufijo": " €",
+    "texto": "según Lagarde · sin fijar en el texto",
+    "fuente": "Moncloa.com; elEconomista.es"
+   }
+  },
+  {
+   "texto": "La presidenta del Banco Central Europeo, Christine Lagarde, dijo que rondaría los tres mil euros por persona. Pero esa cifra no aparece en el texto pactado. Todavía no es definitiva.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Los servicios básicos serían gratuitos: abrir la cuenta, guardar y gestionar el dinero y tener al menos un medio de pago.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Gratis para el usuario",
+    "items": [
+     "Abrir la cuenta",
+     "Guardar y gestionar el dinero",
+     "Al menos un medio de pago"
+    ],
+    "fuente": "Moncloa.com; elEconomista.es"
+   }
+  },
+  {
+   "texto": "Los comercios tendrían que aceptarlo. Tendrán dieciocho meses desde el lanzamiento para hacerlo en los pagos presenciales. La excepción: autónomos y microempresas que solo cobran en efectivo.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Plazo para los comercios",
+    "cifra": 18,
+    "sufijo": " meses",
+    "texto": "desde el lanzamiento, pagos presenciales",
+    "fuente": "Cointelegraph; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Y las comisiones que pagan los comercios tendrán un tope: al principio, el de los pagos digitales comparables; después, el coste real del euro digital.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "También podrá usarse sin conexión. Según la propuesta de la Comisión, los pagos sin conexión darían una privacidad parecida a la del efectivo, con los datos guardados solo entre quien paga y quien cobra. Aunque no sería un anonimato total.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Sin conexión",
+    "titulo": "Privacidad similar al efectivo",
+    "destacado": "pero sin anonimato total",
+    "fuente": "Propuesta de la Comisión Europea, vía Wikipedia; Moncloa.com"
+   }
+  },
+  {
+   "texto": "¿Por qué Europa quiere su propio dinero digital? La respuesta está en tu cartera.",
+   "capitulo": "Por qué lo quiere Europa",
+   "num": 4,
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Según el Banco Central Europeo, casi dos tercios de los pagos con tarjeta de la zona euro los procesan empresas no europeas. Otras estimaciones hablan de entre el sesenta y uno y el sesenta y cinco por ciento, sobre todo Visa y Mastercard.",
+   "cam": [
+    -40,
+    40,
+    110
+   ],
+   "resalte": {
+    "USA": "rojo",
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Pagos con tarjeta en la eurozona",
+    "cifra": 65,
+    "prefijo": "≈ ",
+    "sufijo": " %",
+    "texto": "procesados por empresas no europeas (61-65 % según la fuente)",
+    "fuente": "BCE (P. Giovannini), vía Swissinfo; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Y trece de los veintiún países de la eurozona no tienen un sistema nacional de tarjetas para los pagos del día a día.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Países de la eurozona",
+    "datos": [
+     {
+      "etiqueta": "Sin sistema nacional de tarjetas",
+      "valor": 13,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Con sistema nacional",
+      "valor": 8
+     }
+    ],
+    "fuente": "BCE, vía Swissinfo; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Para el Banco Central Europeo, depender de redes extranjeras es un riesgo: si fallan o cambian sus condiciones, Europa tiene poco margen. El euro digital sería una red de pagos pública y europea.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Europa no es la única que lo estudia. Según el Atlantic Council, ciento cuarenta y seis países y uniones monetarias exploran ya una moneda digital de banco central. Juntos suman más del noventa y ocho por ciento de la economía mundial.",
+   "cam": [
+    10,
+    25,
+    190
+   ],
+   "resalte": {
+    "CHN": "oro",
+    "IND": "oro",
+    "BRA": "oro",
+    "RUS": "oro",
+    "JPN": "oro",
+    "GBR": "oro",
+    "CAN": "oro",
+    "AUS": "oro",
+    "ZAF": "oro",
+    "MEX": "oro",
+    "KOR": "oro",
+    "TUR": "oro",
+    "IDN": "oro",
+    "SAU": "oro",
+    "ARG": "oro",
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Países que exploran una moneda digital",
+    "cifra": 146,
+    "texto": "más del 98 % del PIB mundial",
+    "fuente": "Atlantic Council, CBDC Tracker (mayo de 2026)"
+   }
+  },
+  {
+   "texto": "Pero solo tres la han lanzado del todo: las Bahamas, Jamaica y Nigeria. Hay además cuarenta y un proyectos piloto, el mayor de ellos el yuan digital de China.",
+   "cam": [
+    10,
+    25,
+    190
+   ],
+   "resalte": {
+    "BHS": "oro",
+    "JAM": "oro",
+    "NGA": "oro",
+    "CHN": "rojo"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -77.35,
+      25.05
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    },
+    {
+     "p": [
+      -76.8,
+      18.0
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    },
+    {
+     "p": [
+      7.49,
+      9.06
+     ],
+     "tipo": "pulso",
+     "color": "oro"
+    }
+   ]
+  },
+  {
+   "texto": "Dentro del G20, todos los países la estudian salvo uno: Estados Unidos. Por eso el euro digital es también una apuesta geopolítica.",
+   "cam": [
+    10,
+    25,
+    190
+   ],
+   "resalte": {
+    "USA": "rojo",
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "¿Y en España? Aquí el efectivo sigue muy vivo, y eso puede marcar cómo se reciba el euro digital.",
+   "capitulo": "España y el efectivo",
+   "num": 5,
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Según el estudio de hábitos de pago del Banco de España de dos mil veintiséis, el efectivo es el principal medio de pago en las tiendas para el cincuenta y siete por ciento de la población.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Pagan sobre todo en efectivo en tiendas",
+    "cifra": 57,
+    "sufijo": " %",
+    "texto": "de la población (2026)",
+    "fuente": "Banco de España, Estudio sobre hábitos en el uso del efectivo 2026"
+   }
+  },
+  {
+   "texto": "Entre particulares, el efectivo es lo más habitual para el cincuenta y ocho por ciento, y Bizum, para el treinta y seis.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Pagos entre particulares (2026)",
+    "datos": [
+     {
+      "etiqueta": "Efectivo",
+      "valor": 58,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Bizum",
+      "valor": 36
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "Banco de España, 2026"
+   }
+  },
+  {
+   "texto": "Pero el efectivo pierde terreno: los comercios donde el efectivo es la mayor parte de lo que cobran han bajado del treinta y nueve al treinta y uno por ciento en un año.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Y casi nadie conoce el proyecto. En dos mil veinticinco, solo el veinticuatro por ciento de los españoles había oído hablar del euro digital. Tres de cada cuatro, nunca.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Conocen el euro digital",
+    "cifra": 24,
+    "sufijo": " %",
+    "texto": "de la población española (2025)",
+    "fuente": "Banco de España, estudio de hábitos de pago"
+   }
+  },
+  {
+   "texto": "Ahora, el mapa que hemos preparado en el canal. Hemos cruzado los datos de Eurostat de dos mil veintiséis sobre quién usa la banca por internet en cada país. Es nuestra forma de medir lo preparado que está cada país.",
+   "capitulo": "El mapa: quién está preparado",
+   "num": 6,
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "En la eurozona, el setenta y seis por ciento de la población usa la banca por internet. España está por encima: el ochenta y uno por ciento.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "",
+    "BEL": "",
+    "BGR": "",
+    "HRV": "",
+    "CYP": "",
+    "EST": "",
+    "FIN": "",
+    "FRA": "",
+    "DEU": "",
+    "GRC": "",
+    "IRL": "",
+    "ITA": "",
+    "LVA": "",
+    "LTU": "",
+    "LUX": "",
+    "MLT": "",
+    "NLD": "",
+    "PRT": "",
+    "SVK": "",
+    "SVN": "",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Usan banca por internet (2026, %)",
+    "datos": [
+     {
+      "etiqueta": "Países Bajos",
+      "valor": 96.6
+     },
+     {
+      "etiqueta": "Finlandia",
+      "valor": 96.6
+     },
+     {
+      "etiqueta": "España",
+      "valor": 81.5,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Eurozona",
+      "valor": 76.1
+     },
+     {
+      "etiqueta": "Italia",
+      "valor": 57.3
+     },
+     {
+      "etiqueta": "Bulgaria",
+      "valor": 39.5
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "Eurostat, isoc_ci_ac_i (elaboración propia)"
+   }
+  },
+  {
+   "texto": "España, con el ochenta y uno por ciento, supera a Alemania, que se queda en el setenta y cuatro, y se acerca a Francia, con casi el ochenta y cuatro.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "",
+    "BEL": "",
+    "BGR": "",
+    "HRV": "",
+    "CYP": "",
+    "EST": "",
+    "FIN": "",
+    "FRA": "oro",
+    "DEU": "rojo",
+    "GRC": "",
+    "IRL": "",
+    "ITA": "",
+    "LVA": "",
+    "LTU": "",
+    "LUX": "",
+    "MLT": "",
+    "NLD": "",
+    "PRT": "",
+    "SVK": "",
+    "SVN": "",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Banca por internet (2026, %)",
+    "datos": [
+     {
+      "etiqueta": "Francia",
+      "valor": 83.7
+     },
+     {
+      "etiqueta": "España",
+      "valor": 81.5,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Alemania",
+      "valor": 73.9
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "Eurostat, isoc_ci_ac_i (elaboración propia)"
+   }
+  },
+  {
+   "texto": "Los más digitales son los Países Bajos y Finlandia, por encima del noventa y seis por ciento. En el otro extremo, Italia, con el cincuenta y siete, y Bulgaria, el último país en entrar en el euro, con el cuarenta por ciento.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "",
+    "BEL": "",
+    "BGR": "rojo",
+    "HRV": "",
+    "CYP": "",
+    "EST": "",
+    "FIN": "oro",
+    "FRA": "",
+    "DEU": "",
+    "GRC": "",
+    "IRL": "",
+    "ITA": "rojo",
+    "LVA": "",
+    "LTU": "",
+    "LUX": "",
+    "MLT": "",
+    "NLD": "oro",
+    "PRT": "",
+    "SVK": "",
+    "SVN": "",
+    "ESP": ""
+   }
+  },
+  {
+   "texto": "Es decir, el euro digital no llegará igual a todos: en algunos países, cuatro de cada diez personas ni siquiera usan hoy la banca por internet. El reto no será solo técnico.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "",
+    "BEL": "",
+    "BGR": "rojo",
+    "HRV": "",
+    "CYP": "",
+    "EST": "",
+    "FIN": "",
+    "FRA": "",
+    "DEU": "",
+    "GRC": "",
+    "IRL": "",
+    "ITA": "rojo",
+    "LVA": "",
+    "LTU": "",
+    "LUX": "",
+    "MLT": "",
+    "NLD": "",
+    "PRT": "",
+    "SVK": "",
+    "SVN": "",
+    "ESP": ""
+   }
+  },
+  {
+   "texto": "Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Techo teórico del euro digital",
+    "cifra": 1.08,
+    "decimales": 2,
+    "sufijo": " billones de €",
+    "texto": "359,6 millones de personas × 3.000 €",
+    "nota": "Cálculo propio con Eurostat (1/1/2026); el límite no está fijado",
+    "fuente": "Eurostat, tps00001 (elaboración propia)"
+   }
+  },
+  {
+   "texto": "En España, con casi cincuenta millones de habitantes, ese techo teórico serían unos ciento cuarenta y nueve mil millones. Es solo un máximo: casi nadie guardaría el límite completo.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Techo teórico en España",
+    "cifra": 149,
+    "sufijo": " mil M€",
+    "texto": "49,6 millones × 3.000 €",
+    "fuente": "Eurostat, tps00001 (elaboración propia)"
+   }
+  },
+  {
+   "texto": "¿Cuándo llegará? El Banco Central Europeo prevé un piloto de doce meses a partir de la segunda mitad de dos mil veintisiete, en el que participa el Banco de España.",
+   "capitulo": "Calendario y dudas",
+   "num": 7,
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Calendario previsto",
+    "filas": [
+     [
+      "10 DIC 2026",
+      "Acuerdo provisional"
+     ],
+     [
+      "2.º SEM. 2027",
+      "Piloto de 12 meses"
+     ],
+     [
+      "2029",
+      "Primera emisión (si se aprueba a tiempo)"
+     ]
+    ],
+    "fuente": "Banco de España; Moncloa.com; elEconomista.es"
+   }
+  },
+  {
+   "texto": "Y la primera emisión, en dos mil veintinueve, siempre que el reglamento se apruebe a tiempo. Es decir, faltan al menos tres años para que puedas pagar con él en una tienda.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Quedan dudas abiertas: la cifra final del límite, cómo se protegerá la privacidad en los pagos con conexión, quién pagará los costes y si la gente lo usará, en un país donde más de la mitad sigue pagando en efectivo en las tiendas.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Lo que no está en el acuerdo es el fin del efectivo. Al contrario: el mismo paquete refuerza la obligación de aceptar billetes y monedas. Si te llega un mensaje diciendo que van a quitar el dinero en metálico, desconfía.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "Ojo con los bulos",
+    "titulo": "No es el fin del efectivo:",
+    "destacado": "el paquete refuerza su curso legal",
+    "fuente": "IFM Noticias; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Euros que no son ni billetes ni dinero del banco, llegando a trescientos sesenta millones de personas. ¿Lo usarías? Te leemos en los comentarios. Las fuentes y el cálculo propio están en la descripción. Gracias por vernos.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "oro"
+   }
+  }
+ ]
+}
