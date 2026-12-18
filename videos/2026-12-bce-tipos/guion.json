@@ -1,0 +1,213 @@
+{
+ "formato": "short",
+ "tema": "brasa",
+ "musica": "Dyalla_-_Bodega_Cat_Loop.mp3",
+ "cierre": "Datos: BCE (vía Infobae, elEconomista.es, Diario de León, Demócrata) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "EL BCE SUBE TIPOS",
+   "estilo": "pequeno",
+   "a": 0.1
+  },
+  {
+   "txt": "2,75 %",
+   "estilo": "grande",
+   "a": 0.5
+  },
+  {
+   "txt": "TERCERA SUBIDA DEL AÑO",
+   "estilo": "oro",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "El Banco Central Europeo sube los tipos por tercera vez este año: el de depósito, al dos coma setenta y cinco por ciento.",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      8.68,
+      50.11
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Tipo de depósito del BCE",
+    "cifra": 2.75,
+    "decimales": 2,
+    "sufijo": " %",
+    "texto": "+0,25 puntos · desde el 23 de diciembre",
+    "fuente": "BCE, vía Infobae y elEconomista.es"
+   }
+  },
+  {
+   "texto": "Es un cuarto de punto más, tras las subidas de junio, la primera desde dos mil veintitrés, y de septiembre.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "rojo"
+   },
+   "atenuar": 0.35,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Subidas de tipos en 2026",
+    "filas": [
+     [
+      "JUNIO",
+      "Primera subida desde 2023"
+     ],
+     [
+      "SEPTIEMBRE",
+      "Segunda subida"
+     ],
+     [
+      "17 DIC",
+      "Tercera: depósito al 2,75 %"
+     ]
+    ],
+    "fuente": "Infobae; elEconomista.es"
+   }
+  },
+  {
+   "texto": "Suben los tres tipos oficiales, como ves en pantalla. Entran en vigor el veintitrés de diciembre.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "rojo"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Tipos oficiales del BCE",
+    "items": [
+     "Depósito: 2,75 %",
+     "Refinanciación: 2,90 %",
+     "Préstamo marginal: 3,15 %"
+    ],
+    "fuente": "BCE, vía Infobae y Diario de León"
+   }
+  },
+  {
+   "texto": "Si tienes una hipoteca variable, la subida puede notarse cuando se revise con el euríbor. Aunque los mercados ya contaban con ella.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   }
+  },
+  {
+   "texto": "Lagarde no tiene prisa por volver a subir. Y en febrero la releva el español Pablo Hernández de Cos. ¿Tienes hipoteca variable?",
+   "cam": [
+    8.68,
+    50.11,
+    6
+   ],
+   "resalte": {
+    "DEU": "oro",
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      8.68,
+      50.11
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Porque el dinero vuelve a estar más caro: dos coma setenta y cinco por ciento.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "rojo"
+   }
+  }
+ ]
+}
