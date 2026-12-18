@@ -1004,7 +1004,7 @@
    }
   },
   {
-   "texto": "Ahora, el mapa que hemos preparado en el canal. Hemos cruzado los datos de Eurostat de dos mil veintiséis sobre quién usa la banca por internet en cada país. Es nuestra forma de medir lo preparado que está cada país.",
+   "texto": "Ahora, el mapa que hemos preparado en el canal. Hemos cruzado los datos de Eurostat de dos mil veintiséis sobre quién usa la banca por internet en cada país. Es nuestra forma de medir lo preparado que está cada país. El indicador mide el porcentaje de personas que han usado la banca por internet en los últimos tres meses.",
    "capitulo": "El mapa: quién está preparado",
    "num": 6,
    "cam": [
@@ -1217,7 +1217,7 @@
    }
   },
   {
-   "texto": "Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros.",
+   "texto": "Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros. Es decir, más de un millón de millones.",
    "cam": [
     10,
     48,
@@ -1410,6 +1410,49 @@
     "titulo": "No es el fin del efectivo:",
     "destacado": "el paquete refuerza su curso legal",
     "fuente": "IFM Noticias; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Resumiendo: un acuerdo político del diez de diciembre, un límite orientativo de unos tres mil euros por persona, un piloto en dos mil veintisiete y la primera emisión, si todo va bien, en dos mil veintinueve. Y una España que sigue pagando mucho en efectivo, pero que usa la banca por internet más que la media europea.",
+   "cam": [
+    10,
+    48,
+    40
+   ],
+   "resalte": {
+    "AUT": "oro",
+    "BEL": "oro",
+    "BGR": "oro",
+    "HRV": "oro",
+    "CYP": "oro",
+    "EST": "oro",
+    "FIN": "oro",
+    "FRA": "oro",
+    "DEU": "oro",
+    "GRC": "oro",
+    "IRL": "oro",
+    "ITA": "oro",
+    "LVA": "oro",
+    "LTU": "oro",
+    "LUX": "oro",
+    "MLT": "oro",
+    "NLD": "oro",
+    "PRT": "oro",
+    "SVK": "oro",
+    "SVN": "oro",
+    "ESP": "rojo"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "En resumen",
+    "items": [
+     "Acuerdo político: 10/12/2026",
+     "Límite orientativo: ≈ 3.000 € por persona",
+     "Piloto: 2.º semestre de 2027",
+     "Primera emisión: 2029, si se aprueba a tiempo"
+    ],
+    "fuente": "Moncloa.com; Banco de España; elEconomista.es"
    }
   },
   {
