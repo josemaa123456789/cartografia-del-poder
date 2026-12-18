@@ -64,7 +64,7 @@ Pero el efectivo pierde terreno: los comercios donde el efectivo es la mayor par
 
 Y casi nadie conoce el proyecto. En dos mil veinticinco, solo el veinticuatro por ciento de los españoles había oído hablar del euro digital. Tres de cada cuatro, nunca.
 
-Ahora, el mapa que hemos preparado en el canal. Hemos cruzado los datos de Eurostat de dos mil veintiséis sobre quién usa la banca por internet en cada país. Es nuestra forma de medir lo preparado que está cada país.
+Ahora, el mapa que hemos preparado en el canal. Hemos cruzado los datos de Eurostat de dos mil veintiséis sobre quién usa la banca por internet en cada país. Es nuestra forma de medir lo preparado que está cada país. El indicador mide el porcentaje de personas que han usado la banca por internet en los últimos tres meses.
 
 En la eurozona, el setenta y seis por ciento de la población usa la banca por internet. España está por encima: el ochenta y uno por ciento.
 
@@ -74,7 +74,7 @@ Los más digitales son los Países Bajos y Finlandia, por encima del noventa y s
 
 Es decir, el euro digital no llegará igual a todos: en algunos países, cuatro de cada diez personas ni siquiera usan hoy la banca por internet. El reto no será solo técnico.
 
-Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros.
+Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros. Es decir, más de un millón de millones.
 
 En España, con casi cincuenta millones de habitantes, ese techo teórico serían unos ciento cuarenta y nueve mil millones. Es solo un máximo: casi nadie guardaría el límite completo.
 
@@ -85,5 +85,7 @@ Y la primera emisión, en dos mil veintinueve, siempre que el reglamento se apru
 Quedan dudas abiertas: la cifra final del límite, cómo se protegerá la privacidad en los pagos con conexión, quién pagará los costes y si la gente lo usará, en un país donde más de la mitad sigue pagando en efectivo en las tiendas.
 
 Lo que no está en el acuerdo es el fin del efectivo. Al contrario: el mismo paquete refuerza la obligación de aceptar billetes y monedas. Si te llega un mensaje diciendo que van a quitar el dinero en metálico, desconfía.
+
+Resumiendo: un acuerdo político del diez de diciembre, un límite orientativo de unos tres mil euros por persona, un piloto en dos mil veintisiete y la primera emisión, si todo va bien, en dos mil veintinueve. Y una España que sigue pagando mucho en efectivo, pero que usa la banca por internet más que la media europea.
 
 Euros que no son ni billetes ni dinero del banco, llegando a trescientos sesenta millones de personas. ¿Lo usarías? Te leemos en los comentarios. Las fuentes y el cálculo propio están en la descripción. Gracias por vernos.
