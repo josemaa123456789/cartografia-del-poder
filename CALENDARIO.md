@@ -21,6 +21,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 16/12/2026 | 2026-12-kitchen-sentencia | Short | Kitchen: 12 años para un exministro de Interior | papel | programado 14:00: https://youtu.be/QsQwYlLkEFo (1.ª versión Yt0XZkEPN10, privada: «PP» y «Bárcenas» mal locutados) |
 | 17/12/2026 | 2026-12-vox-fiscalia-europea | Short | La Fiscalía Europea entra en la sede de Vox | radar | programado 14:00: https://youtu.be/stdquY_leTQ (1.ª versión kYejjp087rk, privada: «malversación» mal locutado) |
 | 18/12/2026 | 2026-12-bce-tipos | Short | Tercera subida del BCE: tipos al 2,75 % | brasa | programado 14:00: https://youtu.be/zxjAbtAiukI |
+| 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | privado: https://youtu.be/yDzy4xXe5kk (pendiente de decisión del propietario: la transcripción oye «3 de los 21» por «13» y «millón» por «billón»; 1.ª versión 4Akcu_5MXOo, privada) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
