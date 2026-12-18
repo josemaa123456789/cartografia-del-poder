@@ -44,7 +44,7 @@ También podrá usarse sin conexión. Según la propuesta de la Comisión, los p
 
 Según el Banco Central Europeo, casi dos tercios de los pagos con tarjeta de la zona euro los procesan empresas no europeas. Otras estimaciones hablan de entre el sesenta y uno y el sesenta y cinco por ciento, sobre todo Visa y Mastercard.
 
-Y trece de los veintiún países de la eurozona no tienen un sistema nacional de tarjetas para los pagos del día a día.
+Y más de la mitad de los países de la eurozona, trece de veintiuno, no tienen un sistema nacional de tarjetas para los pagos del día a día.
 
 Para el Banco Central Europeo, depender de redes extranjeras es un riesgo: si fallan o cambian sus condiciones, Europa tiene poco margen. El euro digital sería una red de pagos pública y europea.
 
@@ -74,9 +74,9 @@ Los más digitales son los Países Bajos y Finlandia, por encima del noventa y s
 
 Es decir, el euro digital no llegará igual a todos: en algunos países, cuatro de cada diez personas ni siquiera usan hoy la banca por internet. El reto no será solo técnico.
 
-Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría algo más de un billón de euros. Es decir, más de un millón de millones.
+Y otro cálculo propio. En la eurozona viven unos trescientos sesenta millones de personas. Si cada una guardara el límite orientativo de tres mil euros, el euro digital podría alcanzar en teoría más de un millón de millones de euros.
 
-En España, con casi cincuenta millones de habitantes, ese techo teórico serían unos ciento cuarenta y nueve mil millones. Es solo un máximo: casi nadie guardaría el límite completo.
+En España, con casi cincuenta millones de habitantes, ese techo teórico rondaría los ciento cuarenta y nueve mil millones. Es solo un máximo: casi nadie guardaría el límite completo.
 
 ¿Cuándo llegará? El Banco Central Europeo prevé un piloto de doce meses a partir de la segunda mitad de dos mil veintisiete, en el que participa el Banco de España.
 
