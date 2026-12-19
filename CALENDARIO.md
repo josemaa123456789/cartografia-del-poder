@@ -21,7 +21,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 16/12/2026 | 2026-12-kitchen-sentencia | Short | Kitchen: 12 años para un exministro de Interior | papel | programado 14:00: https://youtu.be/QsQwYlLkEFo (1.ª versión Yt0XZkEPN10, privada: «PP» y «Bárcenas» mal locutados) |
 | 17/12/2026 | 2026-12-vox-fiscalia-europea | Short | La Fiscalía Europea entra en la sede de Vox | radar | programado 14:00: https://youtu.be/stdquY_leTQ (1.ª versión kYejjp087rk, privada: «malversación» mal locutado) |
 | 18/12/2026 | 2026-12-bce-tipos | Short | Tercera subida del BCE: tipos al 2,75 % | brasa | programado 14:00: https://youtu.be/zxjAbtAiukI |
-| 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | programado 19/12 14:00: https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
+| 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | público (19/12): https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
 | 19/12/2026 | 2026-12-hipotecas-octubre | Short | Hipotecas: un 19,6 % menos en octubre | noche | programado 14:00: https://youtu.be/2E5bfJ9GIaA |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
