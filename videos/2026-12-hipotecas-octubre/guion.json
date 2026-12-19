@@ -1,0 +1,167 @@
+{
+ "formato": "short",
+ "tema": "noche",
+ "musica": "Patrick_Patrikios_-_Feels.mp3",
+ "cierre": "Datos: INE, Estadística de Hipotecas (octubre de 2026), vía The Objective, Rankia, Qué.es y Euribor.com.es · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "-19,6 %",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "HIPOTECAS EN OCTUBRE",
+   "estilo": "oro",
+   "a": 0.7
+  },
+  {
+   "txt": "PERO MÁS GRANDES",
+   "estilo": "pequeno",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "La firma de hipotecas cae un diecinueve coma seis por ciento en octubre: cuarenta y un mil seiscientas veintiséis, según el INE.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Hipotecas sobre viviendas, octubre",
+    "cifra": 19.6,
+    "decimales": 1,
+    "prefijo": "-",
+    "sufijo": " %",
+    "texto": "41.626 firmas · respecto a octubre de 2025",
+    "fuente": "INE, vía The Objective, Rankia y Euribor.com.es"
+   }
+  },
+  {
+   "texto": "Y corta dos meses seguidos de subidas.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   }
+  },
+  {
+   "texto": "Pero cada hipoteca es más grande: el importe medio sube un cuatro coma siete por ciento, hasta los ciento setenta y siete mil euros.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Importe medio de la hipoteca",
+    "cifra": 177,
+    "sufijo": " mil €",
+    "texto": "+4,7 % en un año (177.093 €)",
+    "fuente": "INE, vía Qué.es y Euribor.com.es"
+   }
+  },
+  {
+   "texto": "El tipo de interés medio está en el tres coma cero tres por ciento. Es el cuarto mes seguido por encima del tres.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Tipo de interés medio",
+    "filas": [
+     [
+      "SEPTIEMBRE",
+      "3,05 %"
+     ],
+     [
+      "OCTUBRE",
+      "3,03 % (4.º mes por encima del 3 %)"
+     ]
+    ],
+    "fuente": "INE, vía Rankia y Euribor.com.es"
+   }
+  },
+  {
+   "texto": "Y casi dos de cada tres se firman a tipo fijo: el sesenta y cuatro por ciento.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Hipotecas de octubre por tipo",
+    "datos": [
+     {
+      "etiqueta": "Tipo fijo",
+      "valor": 64.2,
+      "destacar": true
+     },
+     {
+      "etiqueta": "Tipo variable",
+      "valor": 35.8
+     }
+    ],
+    "sufijo": " %",
+    "fuente": "INE, vía Rankia"
+   }
+  },
+  {
+   "texto": "Justo cuando el Banco Central Europeo acaba de subir los tipos. ¿Te planteas comprar casa?",
+   "cam": [
+    8.68,
+    50.11,
+    30
+   ],
+   "resalte": {
+    "ESP": "oro",
+    "DEU": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      8.68,
+      50.11
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Porque cada vez se firman menos hipotecas: un diecinueve coma seis por ciento menos.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "rojo"
+   }
+  }
+ ]
+}
