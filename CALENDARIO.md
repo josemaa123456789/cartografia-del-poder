@@ -67,3 +67,4 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - El mapa del narcotráfico en España (Galicia, el Estrecho, el Guadalquivir).
 - Los grandes casos de corrupción de la democracia, en cifras y sentencias.
 - ¿Cómo votaron ricos y pobres? Elecciones por barrios (Interior e INE).
+| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
