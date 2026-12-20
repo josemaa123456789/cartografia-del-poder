@@ -23,6 +23,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 18/12/2026 | 2026-12-bce-tipos | Short | Tercera subida del BCE: tipos al 2,75 % | brasa | programado 14:00: https://youtu.be/zxjAbtAiukI |
 | 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | público (19/12): https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
 | 19/12/2026 | 2026-12-hipotecas-octubre | Short | Hipotecas: un 19,6 % menos en octubre | noche | programado 14:00: https://youtu.be/2E5bfJ9GIaA |
+| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
@@ -67,4 +68,3 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - El mapa del narcotráfico en España (Galicia, el Estrecho, el Guadalquivir).
 - Los grandes casos de corrupción de la democracia, en cifras y sentencias.
 - ¿Cómo votaron ricos y pobres? Elecciones por barrios (Interior e INE).
-| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
