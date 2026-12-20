@@ -1,0 +1,147 @@
+{
+ "formato": "short",
+ "tema": "papel",
+ "musica": "Silent_Partner_-_Ether.mp3",
+ "cierre": "Datos: Tribunal Supremo (vía Público, Moncloa.com, Lanza Digital, ESdiario) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "24 AÑOS DE CÁRCEL",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "PARA ÁBALOS",
+   "estilo": "oro",
+   "a": 0.7
+  },
+  {
+   "txt": "CASO MASCARILLAS",
+   "estilo": "pequeno",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "Veinticuatro años y tres meses de cárcel: la condena del Supremo al exministro José Luis Ábalos por el caso mascarillas.",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Condena a José Luis Ábalos",
+    "cifra": 24,
+    "sufijo": " años",
+    "texto": "y 3 meses · Tribunal Supremo, junio de 2026",
+    "fuente": "Público; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Su exasesor, Koldo García, diecinueve años y ocho meses. El empresario Víctor de Aldama, cuatro y medio, suspendidos por colaborar con la justicia.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "Las condenas",
+    "items": [
+     "José Luis Ábalos: 24 años y 3 meses",
+     "Koldo García: 19 años y 8 meses",
+     "Víctor de Aldama: 4 años y medio (suspendida)"
+    ],
+    "fuente": "Público; Moncloa.com"
+   }
+  },
+  {
+   "texto": "Y el Supremo ya ha fijado el final de las condenas: Ábalos, en mayo de dos mil cuarenta y dos; Koldo, en noviembre de dos mil cuarenta.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Fin de las condenas",
+    "filas": [
+     [
+      "2 NOV 2040",
+      "Koldo García"
+     ],
+     [
+      "11 MAY 2042",
+      "José Luis Ábalos"
+     ]
+    ],
+    "fuente": "Lanza Digital; ESdiario"
+   }
+  },
+  {
+   "texto": "A los dos los absolvió de prevaricación, uso de información privilegiada y falsedad.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Queda otra causa abierta en la Audiencia Nacional, la de las obras públicas, con Ábalos, Koldo y Santos Cerdán investigados. ¿Qué te parecen las penas?",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Porque para Ábalos, la condena es de veinticuatro años y tres meses.",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}
