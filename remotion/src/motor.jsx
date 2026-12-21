@@ -2,6 +2,8 @@
 // Cada escena empieza en su primera palabra narrada; mapa, etiquetas, rutas y tarjetas se sincronizan solos.
 import React from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
+import {geoOrthographic, geoPath, geoGraticule10, geoInterpolate} from 'd3-geo';
+import paisesGeo from '../public/paises.json';
 import {FPS, TemaProvider, useTema, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, Capitulo, PantallaFinal, ventana, sube} from './comun.jsx';
 
 export const OFFSET = 0.5;
@@ -387,6 +389,42 @@ function TarjetaEscena({t, e, b}) {
 // Fondo propio de una escena: foto o grabado de archivo (Wikimedia Commons, con «efecto Ken Burns») o fondo liso.
 // Tapa el mapa mientras dura la escena; las tarjetas y subtítulos van encima.
 export const archivoImagen = (e, i) => e.imagen.archivo || `img${i}.jpg`;
+// Globo terráqueo (proyección ortográfica) que gira hasta un punto: «fondo": "globo", "globo": {"de": [lon, lat], "a": [lon, lat], "resalte": ["ESP"], "puntos": [[lon, lat]]}
+function Globo({t, e, b}) {
+  const C = useTema();
+  const {width, height} = useVideoConfig();
+  const k = ventana(t, e.s - 0.2, b, 0.35);
+  if (k <= 0) return null;
+  const g = e.globo || {};
+  const a0 = g.de || [g.a ? g.a[0] - 60 : -30, 20], a1 = g.a || [-3.7, 40.4];
+  const u = sube(t, e.s - 0.2, e.s + Math.min(3, Math.max(1.2, b - e.s - 0.5)), Easing.inOut(Easing.cubic));
+  const [lon, lat] = geoInterpolate(a0, a1)(u);
+  const R = Math.min(width, height) * (g.tam ?? 0.42);
+  const proj = geoOrthographic().rotate([-lon, -lat]).scale(R).translate([width / 2, height * (width > height ? 0.5 : 0.42)]).clipAngle(90);
+  const path = geoPath(proj);
+  const res = new Set(g.resalte || []);
+  return (
+    <AbsoluteFill style={{opacity: k, background: `radial-gradient(circle at 50% 42%, ${mix(C.fondo, C.agua, 0.12)} 0%, ${C.fondo} 70%)`}}>
+      <svg width={width} height={height}>
+        <defs><radialGradient id="brilloGlobo" cx="38%" cy="32%" r="75%"><stop offset="0%" stopColor="#ffffff" stopOpacity="0.16" /><stop offset="100%" stopColor="#000000" stopOpacity="0.45" /></radialGradient></defs>
+        <circle cx={proj.translate()[0]} cy={proj.translate()[1]} r={R} fill={C.mar} stroke={C.borde} strokeWidth={2} />
+        <path d={path(geoGraticule10())} fill="none" stroke={C.grat} strokeWidth={1.2} />
+        {paisesGeo.features.map((f, j) => {
+          const iso = f.properties.iso;
+          const d = path(f);
+          return d ? <path key={j} d={d} fill={res.has(iso) ? mix(C.tierra, C.oro, 0.75 * u) : mix(C.tierra, C.texto, 0.1)} stroke={C.borde} strokeWidth={1} /> : null;
+        })}
+        {(g.puntos || []).map((p, j) => {
+          const xy = proj(p);
+          const visible = geoPath(proj)({type: 'Point', coordinates: p});
+          return xy && visible ? <circle key={j} cx={xy[0]} cy={xy[1]} r={10 + 6 * Math.sin(t * 5)} fill={C.rojo} opacity={u} /> : null;
+        })}
+        <circle cx={proj.translate()[0]} cy={proj.translate()[1]} r={R} fill="url(#brilloGlobo)" />
+      </svg>
+    </AbsoluteFill>
+  );
+}
+
 // Entrada de una escena con fondo propio: fundido (por defecto), barrido, cortinilla, zoom o corte seco
 function entrada(tipo, t, s, k, width) {
   const p = sube(t, s - 0.25, s + 0.25, Easing.inOut(Easing.cubic));
@@ -466,7 +504,7 @@ function efectos(escenas) {
         ef.push(['whoosh', e.s - 0.45, 0.22]);
       prev = e.cam;
     }
-    if (e.imagen || e.fondo === 'liso') ef.push(['whoosh', e.s - 0.35, 0.18]);
+    if (e.imagen || e.fondo === 'liso' || e.fondo === 'globo') ef.push(['whoosh', e.s - 0.35, 0.18]);
     if (e.tarjeta) ef.push(['pop', e.s + 0.3, 0.28]);
   });
   return ef;
@@ -526,6 +564,7 @@ function Contenido({guion, palabras, id}) {
     <AbsoluteFill style={{background: C.fondo}}>
       <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
       {escenas.map((e, i) => (e.imagen || e.fondo === 'liso') && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
+      {escenas.map((e, i) => e.fondo === 'globo' && <Globo key={'g' + i} t={t} e={e} b={finDe(i, e.hasta || 0)} />)}
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={{...e, _id: id, _i: i}} b={finDe(i, e.tarjeta.hasta || 0)} />)}
       <Cabecera t={t} fin={fin} />

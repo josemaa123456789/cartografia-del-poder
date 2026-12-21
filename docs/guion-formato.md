@@ -74,3 +74,4 @@ Tarjetas nuevas:
 - `titular`: `antetitulo, texto, destacar: [índices de palabras en color], ritmo` (frase enorme palabra a palabra, sin caja; para cambiar de ritmo sobre `fondo: "liso"`)
 
 Variedad mínima por Short: 3 tipos de escena, como mucho la mitad con mapa, 2 movimientos de imagen distintos y 2 transiciones distintas.
+- `fondo: "globo"`: globo terráqueo que gira de `globo.de` a `globo.a` (`[lon, lat]`), con `resalte` (códigos ISO-3) y `puntos` que laten. Ideal para abrir un tema internacional o para «¿dónde está…?»; la escena siguiente puede seguir con el mapa plano de la zona.
