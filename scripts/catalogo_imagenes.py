@@ -136,16 +136,21 @@ def hoja(cat):
     for i, (k, c) in enumerate(items):
         x, y = (i % col) * w, (i // col) * h
         url = re.sub(r"/(\d+)px-", "/330px-", c["url"]) if "/thumb/" in c["url"] else c["url"]
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                im = Image.open(io.BytesIO(r.read())).convert("RGB")
-            im.thumbnail((w - 10, h - 40))
-            lienzo.paste(im, (x + (w - im.width) // 2, y + 5))
-        except Exception as e:
-            d.text((x + 8, y + 100), f"sin miniatura\n{e}"[:60], fill=(200, 80, 80), font=f)
+        for intento in range(4):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                    im = Image.open(io.BytesIO(r.read())).convert("RGB")
+                im.thumbnail((w - 10, h - 40))
+                lienzo.paste(im, (x + (w - im.width) // 2, y + 5))
+                break
+            except Exception as e:
+                if "429" in str(e) and intento < 3:
+                    time.sleep(10 * (intento + 1)); continue
+                d.text((x + 8, y + 100), f"sin miniatura\n{e}"[:60], fill=(200, 80, 80), font=f)
+                break
         d.text((x + 6, y + h - 32), k[:26], fill=(240, 200, 80), font=f)
         d.text((x + 6, y + h - 16), c["licencia"][:28], fill=(170, 170, 170), font=f)
-        time.sleep(0.2)
+        time.sleep(1)
     lienzo.save(RAIZ / "docs" / "catalogo-imagenes.jpg", quality=72)
 
 
