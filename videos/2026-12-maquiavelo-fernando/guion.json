@@ -1,0 +1,294 @@
+{
+ "formato": "short",
+ "serie": "Clases de poder",
+ "tema": "brasa",
+ "musica": "Godmode_-_Traversing.mp3",
+ "cierre": "Fuente: Nicolás Maquiavelo, El Príncipe (1513), capítulos XVII y XXI · Retratos: Wikimedia Commons (dominio público) · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "1513",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "EL HÉROE DE MAQUIAVELO",
+   "estilo": "oro",
+   "a": 0.6
+  },
+  {
+   "txt": "ERA UN REY ESPAÑOL",
+   "estilo": "pequeno",
+   "a": 1.3
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "El libro de poder más famoso de la historia tiene un héroe español.",
+   "imagen": {
+    "commons": [
+     "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+     "Portrait of Niccolò Machiavelli.jpg",
+     "Santi di Tito - Niccolo Machiavelli's portrait headcrop.jpg"
+    ],
+    "foco": [
+     50,
+     28
+    ],
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "credito": "Santi di Tito · dominio público"
+   }
+  },
+  {
+   "texto": "En mil quinientos trece, Maquiavelo escribe El Príncipe y su modelo es Fernando el Católico.",
+   "imagen": {
+    "commons": [
+     "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+     "Portrait of Niccolò Machiavelli.jpg"
+    ],
+    "foco": [
+     50,
+     25
+    ],
+    "zoom": [
+     1.25,
+     1.4
+    ],
+    "deriva": [
+     0,
+     2
+    ]
+   },
+   "tarjeta": {
+    "tipo": "texto",
+    "antetitulo": "El Príncipe · 1513",
+    "titulo": "Capítulo XXI:",
+    "destacado": "Fernando de Aragón",
+    "fuente": "Maquiavelo, El Príncipe"
+   }
+  },
+  {
+   "texto": "Según él, pasó de rey débil a primer rey de los cristianos.",
+   "imagen": {
+    "commons": [
+     "Fernando II de Aragón (Museo del Prado).jpg",
+     "Ferdinand of Aragon.jpg",
+     "Fernando el Católico (Ayuntamiento de Sevilla).jpg"
+    ],
+    "foco": [
+     50,
+     25
+    ],
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "credito": "Museo del Prado · dominio público"
+   },
+   "tarjeta": {
+    "tipo": "cita",
+    "texto": "De rey débil ha llegado a ser el primer rey de los cristianos.",
+    "autor": "Maquiavelo",
+    "obra": "El Príncipe, cap. XXI"
+   }
+  },
+  {
+   "texto": "Su truco: empezar con la guerra de Granada, que mantuvo ocupados a los nobles mientras él ganaba poder.",
+   "cam": [
+    -3.6,
+    38.6,
+    9
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.6,
+      37.18
+     ],
+     "tipo": "explosion",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      -3.6,
+      36.75
+     ],
+     "txt": "GRANADA",
+     "estilo": "rojo",
+     "tam": 40
+    }
+   ],
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "La receta, según Maquiavelo",
+    "filas": [
+     [
+      "1.º",
+      "Una gran empresa: Granada"
+     ],
+     [
+      "2.º",
+      "Los nobles, pendientes de la guerra"
+     ],
+     [
+      "3.º",
+      "El rey, cada vez con más poder"
+     ]
+    ],
+    "fuente": "El Príncipe, cap. XXI"
+   }
+  },
+  {
+   "texto": "Luego, con la religión como escudo, atacó África, Italia y Francia.",
+   "cam": [
+    4,
+    41,
+    26
+   ],
+   "resalte": {
+    "ESP": "oro",
+    "ITA": "rojo",
+    "FRA": "rojo"
+   },
+   "lineas": [
+    {
+     "pts": [
+      [
+       -3.7,
+       40.4
+      ],
+      [
+       -0.64,
+       35.7
+      ]
+     ],
+     "estilo": "flujo",
+     "color": "rojo"
+    },
+    {
+     "pts": [
+      [
+       -3.7,
+       40.4
+      ],
+      [
+       14.27,
+       40.85
+      ]
+     ],
+     "estilo": "flujo",
+     "color": "rojo"
+    },
+    {
+     "pts": [
+      [
+       -3.7,
+       40.4
+      ],
+      [
+       1.5,
+       45.5
+      ]
+     ],
+     "estilo": "flujo",
+     "color": "rojo"
+    }
+   ],
+   "etiquetas": [
+    {
+     "p": [
+      -0.6,
+      34.9
+     ],
+     "txt": "ORÁN · ÁFRICA",
+     "estilo": "rojo"
+    },
+    {
+     "p": [
+      14.3,
+      42.6
+     ],
+     "txt": "ITALIA",
+     "estilo": "rojo"
+    },
+    {
+     "p": [
+      2.3,
+      47.0
+     ],
+     "txt": "FRANCIA",
+     "estilo": "rojo"
+    }
+   ],
+   "marcadores": [
+    {
+     "p": [
+      -0.64,
+      35.7
+     ],
+     "tipo": "explosion",
+     "color": "rojo"
+    }
+   ]
+  },
+  {
+   "texto": "Maquiavelo lo llama crueldad piadosa: la religión como tapadera del poder.",
+   "fondo": "liso",
+   "tarjeta": {
+    "tipo": "concepto",
+    "categoria": "Concepto · Maquiavelo",
+    "termino": "Crueldad piadosa",
+    "definicion": "Usar la religión como cobertura para decisiones de poder.",
+    "ejemplo": "las expulsiones religiosas de Fernando, según El Príncipe.",
+    "fuente": "El Príncipe, cap. XXI"
+   }
+  },
+  {
+   "texto": "Y la gran pregunta del libro: ¿mejor ser amado o temido? ¿Tú qué eliges?",
+   "fondo": "liso",
+   "tarjeta": {
+    "tipo": "pregunta",
+    "antetitulo": "Capítulo XVII",
+    "pregunta": "¿Es mejor ser amado o temido?",
+    "opciones": [
+     "Amado",
+     "Temido",
+     "Las dos, y si no, temido"
+    ],
+    "correcta": 2,
+    "revelar": 99,
+    "fuente": "El Príncipe, cap. XVII"
+   }
+  },
+  {
+   "texto": "Respuesta: las dos, pero si hay que elegir, temido. Lo dice el libro de poder más famoso de la historia.",
+   "imagen": {
+    "commons": [
+     "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+     "Portrait of Niccolò Machiavelli.jpg"
+    ],
+    "foco": [
+     50,
+     30
+    ],
+    "zoom": [
+     1.0,
+     1.12
+    ]
+   },
+   "tarjeta": {
+    "tipo": "cita",
+    "texto": "Es mucho más seguro ser temido que amado.",
+    "autor": "Maquiavelo",
+    "obra": "El Príncipe, cap. XVII"
+   }
+  }
+ ]
+}

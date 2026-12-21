@@ -39,6 +39,70 @@ def registrar():
     (REM / "src/generado/index.js").write_text("\n".join(lineas) + "\n\nexport default [\n" + "\n".join(nombres) + "\n];\n", encoding="utf-8")
 
 
+UA = {"User-Agent": "CartografiaDelPoder/1.0 (canal educativo; bot de producción)"}
+
+
+def imagenes(g, c, pub):
+    """Descarga las imágenes de las escenas (campo «imagen») a remotion/public/<id>/img/.
+
+    - "commons": "File:Nombre.jpg"  -> Wikimedia Commons (licencia libre; autor y licencia a imagenes.md)
+    - "url": "https://…"            -> enlace directo (solo dominio público o licencia libre)
+    - "archivo": "x.jpg"            -> videos/<carpeta>/img/x.jpg
+    El nombre en public/ es el de «archivo» o img<n>.jpg (n = índice de la escena), igual que en motor.jsx.
+    """
+    import urllib.parse, urllib.request
+    escenas = [(i, e["imagen"]) for i, e in enumerate(g["escenas"]) if e.get("imagen")]
+    if not escenas:
+        return
+    (pub / "img").mkdir(parents=True, exist_ok=True)
+    creditos = ["# Imágenes de archivo", "", "| Escena | Imagen | Autor | Licencia |", "|---|---|---|---|"]
+    for i, im in escenas:
+        destino = pub / "img" / (im.get("archivo") or f"img{i}.jpg")
+        if im.get("commons"):
+            # «commons» puede ser un nombre o una lista de alternativas (se usa la primera que exista)
+            pag, titulo = {}, None
+            for nombre in ([im["commons"]] if isinstance(im["commons"], str) else im["commons"]):
+                titulo = nombre if nombre.startswith("File:") else "File:" + nombre
+                q = urllib.parse.urlencode({"action": "query", "titles": titulo, "prop": "imageinfo", "format": "json", "redirects": "1",
+                                            "iiprop": "url|extmetadata", "iiurlwidth": "1920"})
+                try:
+                    with urllib.request.urlopen(urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers=UA), timeout=60) as r:
+                        pag = next(iter(json.load(r)["query"]["pages"].values()))
+                except Exception as err:
+                    print(f"AVISO imagen: Wikimedia Commons no responde ({err})", flush=True); pag = {}
+                if "imageinfo" in pag:
+                    break
+                print(f"AVISO imagen: no existe {titulo} en Wikimedia Commons", flush=True)
+            if "imageinfo" not in pag:   # no se para la producción del día: fondo oscuro y aviso en la revisión
+                print(f"AVISO imagen: escena {i} sin imagen ({im['commons']}); va un fondo liso", flush=True)
+                sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x0b1a2a:s=1080x1920", "-frames:v", "1", destino)
+                continue
+            ii = pag["imageinfo"][0]
+            meta = ii.get("extmetadata", {})
+            limpio = lambda k: re.sub(r"<[^>]+>", "", meta.get(k, {}).get("value", "")).strip()
+            url, autor, lic = ii.get("thumburl") or ii["url"], limpio("Artist") or "desconocido", limpio("LicenseShortName") or "?"
+            if re.search(r"\bNC\b|\bND\b", lic):
+                print(f"AVISO imagen: {titulo} tiene licencia {lic} (no vale para un canal monetizado); va un fondo liso", flush=True)
+                sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x0b1a2a:s=1080x1920", "-frames:v", "1", destino)
+                continue
+            creditos.append(f"| {i} | [{titulo[5:]}]({ii.get('descriptionurl', '')}) | {autor} | {lic} |")
+        elif im.get("url"):
+            url = im["url"]
+            creditos.append(f"| {i} | {url} | {im.get('autor', '?')} | {im.get('licencia', '?')} |")
+        else:
+            sh("cp", c / "img" / im["archivo"], destino)
+            creditos.append(f"| {i} | {im['archivo']} | {im.get('autor', '?')} | {im.get('licencia', '?')} |")
+            continue
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+            bruto = r.read()
+        tmp = destino.with_suffix(".orig")
+        tmp.write_bytes(bruto)
+        # siempre a JPEG de como mucho 1920 px de lado (Remotion carga más rápido y evita formatos raros)
+        sh("ffmpeg", "-v", "error", "-y", "-i", tmp, "-vf", "scale='min(1920,iw)':-2", "-q:v", "3", destino)
+        tmp.unlink()
+    (c / "imagenes.md").write_text("\n".join(creditos) + "\n", encoding="utf-8")
+
+
 def main(carpeta, voz=False, solo_fotogramas=False):
     c = (RAIZ / carpeta).resolve() if not Path(carpeta).is_absolute() else Path(carpeta)
     g = json.loads((c / "guion.json").read_text(encoding="utf-8"))
@@ -50,6 +114,7 @@ def main(carpeta, voz=False, solo_fotogramas=False):
     pub = REM / "public" / c.name
     pub.mkdir(parents=True, exist_ok=True)
     sh("cp", c / "narracion.mp3", pub / "narracion.mp3")
+    imagenes(g, c, pub)
     dur = duracion_audio(c / "narracion.mp3") + (13 if g.get("formato") == "largo" else 4.5)
     if g.get("musica"):
         sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", RAIZ / "musica" / g["musica"], "-t", f"{dur:.1f}",

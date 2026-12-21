@@ -1,7 +1,7 @@
 // Motor genérico: convierte videos/<carpeta>/guion.json + palabras.json en un vídeo.
 // Cada escena empieza en su primera palabra narrada; mapa, etiquetas, rutas y tarjetas se sincronizan solos.
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
 import {FPS, TemaProvider, useTema, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, Capitulo, PantallaFinal, ventana, sube} from './comun.jsx';
 
 export const OFFSET = 0.5;
@@ -106,8 +106,10 @@ function TarjetaEscena({t, e, b}) {
   const {width, height} = useVideoConfig();
   const horizontal = width > height;
   const alta = d.tipo === 'hemiciclo' || (d.tipo === 'barras' && d.datos.length > 3) || ((d.tipo === 'lista' || d.tipo === 'cronologia') && (d.items || d.filas).length > 3);
-  const y = d.posicion === 'arriba' || (alta && d.posicion !== 'abajo') ? 460 : 1000;
-  const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} {...props} />;
+  const altaNueva = ['versus', 'pregunta', 'pasos'].includes(d.tipo);
+  const y = d.posicion === 'arriba' ? 460 : d.posicion === 'abajo' ? 1000 : e.imagen ? 1000
+    : (alta || altaNueva || e.fondo === 'liso') ? 460 : 1000;
+  const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} centro={e.fondo === 'liso'} {...props} />;
   const fmt = (v, dec) => v.toFixed(dec).replace('.', ',');
   if (d.tipo === 'cifra') {
     const dec = d.decimales ?? (Number.isInteger(d.cifra) ? 0 : 1);
@@ -185,6 +187,86 @@ function TarjetaEscena({t, e, b}) {
       <Fuente txt={d.fuente} />
     </T>);
   }
+  if (d.tipo === 'cita') {
+    // Cita textual: comillas grandes, texto con serifa y autor
+    return (<T>
+      <div style={{fontSize: horizontal ? 50 : 54, fontFamily: '"Playfair Display", serif', fontStyle: 'italic', fontWeight: 700, lineHeight: 1.22}}>
+        <span style={{color: C.oro, fontSize: '1.5em', lineHeight: 0.5}}>« </span>{d.texto}<span style={{color: C.oro, fontSize: '1.5em', lineHeight: 0.5}}> »</span></div>
+      <div style={{fontSize: 34, fontWeight: 800, marginTop: 22, color: C.oro}}>— {d.autor}</div>
+      {d.obra && <div style={{fontSize: 28, color: C.gris, marginTop: 4}}>{d.obra}</div>}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'concepto') {
+    // Entrada de diccionario: término, categoría, definición y caso real
+    const kk = sube(t, a + 0.9, a + 1.5);
+    return (<T>
+      <Ante txt={d.categoria || 'Concepto'} />
+      <div style={{fontSize: horizontal ? 84 : 92, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: C.oro, lineHeight: 1.02, marginTop: 8}}>{d.termino}</div>
+      <div style={{fontSize: 38, fontWeight: 600, lineHeight: 1.25, marginTop: 16}}>{d.definicion}</div>
+      {d.ejemplo && <div style={{marginTop: 22, paddingLeft: 20, borderLeft: `6px solid ${C.oro}`, fontSize: 34, fontWeight: 700, opacity: kk, transform: `translateX(${(1 - kk) * -20}px)`}}>
+        <span style={{color: C.gris, fontWeight: 600}}>{d.antes_ejemplo || 'En la práctica:'} </span>{d.ejemplo}</div>}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'versus') {
+    // Dos columnas enfrentadas (sistemas, autores, partidos, épocas)
+    const lados = [d.izq, d.der];
+    return (<T>
+      <Ante txt={d.titulo} />
+      <div style={{display: 'flex', gap: 22, marginTop: 18}}>
+        {lados.map((l, j) => {
+          const col = l.color || (j ? C.rojo : C.oro);
+          const kj = sube(t, a + 0.2 + j * 0.5, a + 0.8 + j * 0.5);
+          return (<div key={j} style={{flex: 1, opacity: kj, transform: `translateY(${(1 - kj) * 30}px)`, borderTop: `8px solid ${col}`, paddingTop: 14}}>
+            <div style={{fontSize: 44, fontWeight: C.pesoTitulo, fontFamily: C.titulo, color: col, lineHeight: 1.05}}>{l.nombre}</div>
+            {(l.items || []).map((x, k) => {
+              const ki = sube(t, a + 1.0 + j * 0.3 + k * 0.45, a + 1.4 + j * 0.3 + k * 0.45);
+              return <div key={k} style={{fontSize: 32, fontWeight: 700, lineHeight: 1.2, marginTop: 14, opacity: ki}}>{x}</div>;
+            })}
+          </div>);
+        })}
+      </div>
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'pregunta') {
+    // Pregunta al espectador con opciones; la correcta se revela al final de la escena (o en d.revelar s)
+    const rev = a + (d.revelar ?? Math.max(1.6, b - a - 1.4));
+    const kr = sube(t, rev, rev + 0.4);
+    return (<T>
+      <Ante txt={d.antetitulo || '¿Lo sabías?'} />
+      <div style={{fontSize: horizontal ? 50 : 54, fontWeight: C.pesoTitulo, fontFamily: C.titulo, lineHeight: 1.12, marginTop: 8}}>{d.pregunta}</div>
+      {d.opciones.map((o, k) => {
+        const ok = k === d.correcta;
+        const ko = sube(t, a + 0.5 + k * 0.3, a + 0.8 + k * 0.3);
+        return (<div key={k} style={{marginTop: 16, padding: '16px 24px', borderRadius: Math.min(C.radio, 18), fontSize: 36, fontWeight: 800,
+          border: `3px solid ${ok && kr > 0 ? C.oro : C.barraB}`, background: ok ? `rgba(255,255,255,${0.02 + kr * 0.06})` : 'transparent',
+          color: ok ? (kr > 0.5 ? C.oro : C.texto) : C.texto, opacity: ko * (ok ? 1 : 1 - kr * 0.6), transform: `scale(${1 + (ok ? kr * 0.04 : 0)})`}}>
+          {String.fromCharCode(65 + k)}. {o}{ok && kr > 0.5 ? '  ✓' : ''}</div>);
+      })}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'pasos') {
+    // Diagrama de proceso: cajas unidas por flechas que aparecen una a una
+    const n = d.pasos.length;
+    const paso = Math.max(0.4, Math.min(1.3, (b - a - 1) / Math.max(1, n)));
+    return (<T>
+      <Ante txt={d.titulo} />
+      {d.pasos.map((x, k) => {
+        const kk = sube(t, a + 0.2 + k * paso, a + 0.6 + k * paso);
+        return (<div key={k} style={{opacity: kk, transform: `translateY(${(1 - kk) * 20}px)`}}>
+          {k > 0 && <div style={{textAlign: 'center', fontSize: 34, color: C.oro, lineHeight: 1, margin: '6px 0'}}>▼</div>}
+          <div style={{display: 'flex', gap: 18, alignItems: 'center', padding: '14px 20px', borderRadius: Math.min(C.radio, 16), background: C.barra}}>
+            <div style={{fontSize: 34, fontWeight: 900, color: C.oro, minWidth: 40}}>{k + 1}</div>
+            <div style={{fontSize: 34, fontWeight: 700, lineHeight: 1.2}}>{x}</div>
+          </div>
+        </div>);
+      })}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
   // texto
   return (<T>
     <Ante txt={d.antetitulo} />
@@ -193,6 +275,42 @@ function TarjetaEscena({t, e, b}) {
     {d.texto && <div style={{fontSize: 36, fontWeight: 600, marginTop: 14, color: C.gris}}>{d.texto}</div>}
     <Fuente txt={d.fuente} />
   </T>);
+}
+
+// Fondo propio de una escena: foto o grabado de archivo (Wikimedia Commons, con «efecto Ken Burns») o fondo liso.
+// Tapa el mapa mientras dura la escena; las tarjetas y subtítulos van encima.
+export const archivoImagen = (e, i) => e.imagen.archivo || `img${i}.jpg`;
+function Escenario({t, e, i, b, id}) {
+  const C = useTema();
+  const {width, height} = useVideoConfig();
+  const k = ventana(t, e.s - 0.2, b, 0.35);
+  if (k <= 0) return null;
+  const u = Math.min(1, Math.max(0, (t - e.s + 0.2) / Math.max(1, b - e.s + 0.2)));
+  if (e.imagen) {
+    const im = e.imagen;
+    const [z0, z1] = im.zoom || [1.05, 1.18];
+    const [fx, fy] = im.foco || [50, 30];
+    const dx = (im.deriva || [0, 0])[0] * u, dy = (im.deriva || [0, 0])[1] * u;
+    const color = im.tinte === 'color';
+    return (
+      <AbsoluteFill style={{opacity: k, overflow: 'hidden', background: C.oscuro}}>
+        <Img src={staticFile(`${id}/img/${archivoImagen(e, i)}`)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${fx}% ${fy}%`,
+          transform: `scale(${z0 + (z1 - z0) * u}) translate(${dx}%, ${dy}%)`, transformOrigin: `${fx}% ${fy}%`,
+          filter: color ? 'saturate(0.85) contrast(1.05)' : 'grayscale(1) contrast(1.18) brightness(0.95)'}} />
+        {!color && <AbsoluteFill style={{background: C.oro, mixBlendMode: 'multiply', opacity: 0.28}} />}
+        <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.oscuro}cc 0%, transparent 22%, transparent 48%, ${C.oscuro}f0 100%)`}} />
+        <AbsoluteFill style={{boxShadow: `inset 0 0 ${width * 0.25}px ${C.oscuro}`}} />
+        {im.credito && <div style={{position: 'absolute', right: 24, top: width > height ? 1030 : 150, fontSize: 20, color: '#ffffffaa', fontFamily: C.font, textShadow: '0 1px 4px #000'}}>{im.credito}</div>}
+      </AbsoluteFill>
+    );
+  }
+  // fondo liso con rejilla tenue (escenas de concepto, cita o pregunta)
+  return (
+    <AbsoluteFill style={{opacity: k, background: `radial-gradient(ellipse at 50% 30%, ${mix(C.fondo, C.oro, 0.10)} 0%, ${C.fondo} 65%)`}}>
+      <AbsoluteFill style={{opacity: 0.5, backgroundImage: `linear-gradient(${C.grat} 1.5px, transparent 1.5px), linear-gradient(90deg, ${C.grat} 1.5px, transparent 1.5px)`,
+        backgroundSize: '90px 90px', backgroundPosition: `${u * 40}px ${u * 60}px`}} />
+    </AbsoluteFill>
+  );
 }
 
 function LeyendaCoropleta({t, e, b}) {
@@ -225,6 +343,7 @@ function efectos(escenas) {
         ef.push(['whoosh', e.s - 0.45, 0.22]);
       prev = e.cam;
     }
+    if (e.imagen || e.fondo === 'liso') ef.push(['whoosh', e.s - 0.35, 0.18]);
     if (e.tarjeta) ef.push(['pop', e.s + 0.3, 0.28]);
   });
   return ef;
@@ -283,6 +402,7 @@ function Contenido({guion, palabras, id}) {
   return (
     <AbsoluteFill style={{background: C.fondo}}>
       <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
+      {escenas.map((e, i) => (e.imagen || e.fondo === 'liso') && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={e} b={finDe(i, e.tarjeta.hasta || 0)} />)}
       <Cabecera t={t} fin={fin} />

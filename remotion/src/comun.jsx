@@ -270,7 +270,7 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
   );
 };
 
-export const Tarjeta = ({t, a, b, offset, children, y = 560, yH = 170}) => {
+export const Tarjeta = ({t, a, b, offset, children, y = 560, yH = 170, centro = false}) => {
   const C = useTema();
   const {fps, width: W, height: H} = useVideoConfig();
   const horizontal = W > H;
@@ -280,7 +280,7 @@ export const Tarjeta = ({t, a, b, offset, children, y = 560, yH = 170}) => {
   const s = spring({frame: frame - Math.round((a + offset) * fps), fps, config: {damping: 14, mass: 0.7}});
   return (
     <div style={{
-      position: 'absolute', ...(horizontal ? {right: 90, width: 760, top: yH} : {left: 70, right: 70, top: y}), padding: '44px 52px', borderRadius: C.radio,
+      position: 'absolute', ...(horizontal ? (centro ? {left: (W - 1240) / 2, width: 1240, top: 200} : {right: 90, width: 760, top: yH}) : {left: 70, right: 70, top: y}), padding: '44px 52px', borderRadius: C.radio,
       background: C.tarjeta, border: `1.5px solid ${C.oroSuave}`, boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
       opacity: k, transform: `translateY(${(1 - s) * 60}px) scale(${0.94 + s * 0.06})`, fontFamily: C.font, color: C.texto,
     }}>{children}</div>

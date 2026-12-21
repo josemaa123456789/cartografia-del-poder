@@ -48,3 +48,19 @@ Campos generales nuevos:
 - `relieve` (0-1, por defecto 0,7): relieve sombreado sobre la tierra (Terrain Tiles de AWS Open Data; `scripts/relieve.py` lo genera, el flujo de producción lo cachea). `0` lo quita.
 - `sfx` (por defecto `true`): efectos de sonido sintéticos (`scripts/sfx.py`): «whoosh» en los movimientos de cámara y «pop» al entrar una tarjeta. `false` los quita.
 - La música baja sola mientras habla la voz y sube un poco en las pausas.
+
+## Escenas sin mapa (desde el 21/12/2026)
+
+Campos de escena:
+- `imagen`: foto, cuadro o documento de archivo a pantalla completa, con movimiento lento («Ken Burns») y el color del tema (`tinte: "color"` para dejar el color original).
+  `{"commons": ["Nombre en Commons.jpg", "alternativa.jpg"], "foco": [x%, y%], "zoom": [1.05, 1.2], "deriva": [dx%, dy%], "credito": "Autor · licencia"}`.
+  En vez de `commons` vale `url` (con `autor` y `licencia`) o `archivo` (en `videos/<carpeta>/img/`). Si no se encuentra, sale un fondo liso y un «AVISO imagen» en el registro.
+  `foco` es el punto que no se recorta (la cara: suele ser `[50, 25-35]`). Con imagen, la tarjeta va abajo; que sea corta (`cita`, `concepto`, `texto`).
+- `fondo: "liso"`: tapa el mapa con un fondo del tema y una rejilla tenue; la tarjeta va arriba (Short) o centrada y ancha (largo).
+
+Tarjetas nuevas:
+- `cita`: `texto, autor, obra, fuente` (comillas y letra con serifa)
+- `concepto`: `categoria, termino, definicion, ejemplo, antes_ejemplo, fuente` (entrada de diccionario con el caso real)
+- `versus`: `titulo, izq: {nombre, items, color}, der: {nombre, items, color}, fuente` (dos columnas)
+- `pregunta`: `antetitulo, pregunta, opciones: [...], correcta (índice), revelar (s desde el inicio de la escena; por defecto, al final), fuente`. Con `revelar: 99` no se revela (la respuesta va en la escena siguiente).
+- `pasos`: `titulo, pasos: [...]` (diagrama de proceso con flechas)
