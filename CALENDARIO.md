@@ -48,6 +48,13 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Dom 20 · Short · tema del día (titulares.py) o de la reserva
 - Reserva (14/12): Largo «¿Por qué Ceuta y Melilla son España?» (evergreen, para un viernes) · Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
+## Semana 52 · propuestas del 21/12 (`investigacion/2026-S52-tendencias.md`)
+
+- Mar 22 · Short · Te toca el GORDO: Hacienda se queda 72.000 € de tu décimo (el día del sorteo)
+- Mié 23 · Short · PP y Vox toman el CONGRESO: así se reparten los 9 puestos de la Mesa (sesión constitutiva)
+- **Largo de la semana · ORMUZ vuelve a arder: la «nueva fase» de Irán y por qué te afecta** (el viernes 25 es Navidad: adelantar o pasar al sábado 26; se puede reaprovechar el guion de «Los 7 estrechos del petróleo»)
+- Reserva S52: Short el mapa del hackeo de diciembre (de Redsys a Singapur) · Short las bajas laborales en máximos (+11 %, INE)
+
 ## Catálogo de temas que no caducan (ideas)
 
 - Estrechos: Ormuz, Malaca, Bab el-Mandeb, Bósforo, Gibraltar, Panamá, Suez.
