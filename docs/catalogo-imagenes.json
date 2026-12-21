@@ -1,500 +1,478 @@
 {
- "_nota": "Catálogo de imágenes de archivo. Cada entrada: «buscar» (consulta en Wikimedia Commons) y, si se conoce, «commons» (nombres exactos). El flujo «Catálogo de imágenes» (catalogo-imagenes.yml) lo comprueba y escribe docs/catalogo-imagenes.md con el archivo elegido, autor, licencia y una hoja de miniaturas.",
- "imagenes": {
-  "maquiavelo": {
-   "buscar": "Santi di Tito Niccolò Machiavelli portrait",
-   "commons": [
-    "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
-    "Santi di Tito - Niccolo Machiavelli's portrait headcrop.jpg"
-   ],
-   "elegida": {
-    "archivo": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
-    "ancho": 1244,
-    "alto": 1600,
-    "mime": "image/jpeg",
-    "autor": "Santi di Tito",
-    "licencia": "Public domain"
-   },
-   "alternativas": []
-  },
-  "hobbes": {
-   "buscar": "Thomas Hobbes portrait John Michael Wright",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "leviatan_frontispicio": {
-   "buscar": "Leviathan frontispiece Abraham Bosse 1651",
-   "elegida": {
-    "archivo": "Leviathan frontispiece cropped British Library.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1920px-Leviathan_frontispiece_cropped_British_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
-    "ancho": 1930,
-    "alto": 3078,
-    "mime": "image/jpeg",
-    "autor": "Abraham Bosse",
-    "licencia": "CC0"
-   },
-   "alternativas": [
-    "Leviathan frontispiece cropped British Museum.jpg",
-    "Leviathan frontispiece.jpg",
-    "Leviathan - Hobbes' Leviathan (1651), title page - BL.jpg"
-   ]
-  },
-  "locke": {
-   "buscar": "John Locke portrait Godfrey Kneller",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "montesquieu": {
-   "buscar": "Montesquieu portrait 1728",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "rousseau": {
-   "buscar": "Jean-Jacques Rousseau portrait Maurice Quentin de La Tour",
-   "elegida": {
-    "archivo": "Jean-Jacques Rousseau (painted portrait).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
-    "ancho": 1448,
-    "alto": 2016,
-    "mime": "image/jpeg",
-    "autor": "Maurice Quentin de La Tour",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - WGA12360.jpg",
-    "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg",
-    "Maurice Quentin de La Tour - Portrait de Jean-Jacques Rousseau (1712-1778), écrivain et philosophe - P210 - Musée Carnavalet.jpg"
-   ]
-  },
-  "weber": {
-   "buscar": "Max Weber 1918 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "tucidides": {
-   "buscar": "Thucydides bust Royal Ontario Museum",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "bentham": {
-   "buscar": "Jeremy Bentham portrait Henry William Pickersgill",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "panoptico": {
-   "buscar": "Panopticon Willey Reveley 1791 plan",
-   "elegida": {
-    "archivo": "Plan of Jeremy Bentham's panopticon prison, drawn by Willey Reveley in 1791.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Plan_of_Jeremy_Bentham%27s_panopticon_prison%2C_drawn_by_Willey_Reveley_in_1791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Plan_of_Jeremy_Bentham%27s_panopticon_prison,_drawn_by_Willey_Reveley_in_1791.jpg",
-    "ancho": 1920,
-    "alto": 2116,
-    "mime": "image/jpeg",
-    "autor": "Plinio the elder",
-    "licencia": "CC BY-SA 4.0"
-   },
-   "alternativas": [
-    "Reveley Plan of Houses of Inspection c. 1791.png"
-   ]
-  },
-  "gramsci": {
-   "buscar": "Antonio Gramsci 1922 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "thoreau": {
-   "buscar": "Henry David Thoreau daguerreotype 1856",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "condorcet": {
-   "buscar": "Marquis de Condorcet portrait",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "federalista": {
-   "buscar": "The Federalist 1788 title page",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "madison": {
-   "buscar": "James Madison portrait John Vanderlyn",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "hamilton": {
-   "buscar": "Alexander Hamilton portrait John Trumbull",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "marx": {
-   "buscar": "Karl Marx 1875 photograph John Mayall",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "tocqueville": {
-   "buscar": "Alexis de Tocqueville portrait Théodore Chassériau",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "platon": {
-   "buscar": "Plato Silanion Musei Capitolini",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "aristoteles": {
-   "buscar": "Aristotle bust Altemps",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "costa": {
-   "buscar": "Joaquín Costa retrato",
-   "elegida": {
-    "archivo": "Joaquín Costa, de Victoriano Balasanz.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Joaqu%C3%ADn_Costa%2C_de_Victoriano_Balasanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Costa,_de_Victoriano_Balasanz.jpg",
-    "ancho": 1396,
-    "alto": 2348,
-    "mime": "image/jpeg",
-    "autor": "Victoriano Balasanz (1854-1929)",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Joaquín Costa de espaldas, fotografiado con fines médicos.jpg",
-    "Joaquín Costa, de José Villegas Cordero.jpg",
-    "MNCR 66 -Jose Joaquin Rodriguez por Emil Span.jpg"
-   ]
-  },
-  "fernando_catolico": {
-   "buscar": "Fernando II de Aragón retrato Museo del Prado",
-   "commons": [
-    "Fernando II de Aragón (Museo del Prado).jpg",
-    "Ferdinand of Aragon.jpg"
-   ],
-   "elegida": {
-    "archivo": "Fernando II de Aragón (Museo del Prado).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Fernando_II_de_Arag%C3%B3n_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Fernando_II_de_Arag%C3%B3n_(Museo_del_Prado).jpg",
-    "ancho": 1802,
-    "alto": 2952,
-    "mime": "image/jpeg",
-    "autor": "Bernardino Montañés",
-    "licencia": "Public domain"
-   },
-   "alternativas": []
-  },
-  "isabel_catolica": {
-   "buscar": "Isabel la Católica retrato Juan de Flandes",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "carlos_v": {
-   "buscar": "Carlos V Tiziano Mühlberg",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "felipe_ii": {
-   "buscar": "Felipe II Sofonisba Anguissola Prado",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "olivares": {
-   "buscar": "Conde-duque de Olivares Velázquez",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "godoy": {
-   "buscar": "Manuel Godoy Goya",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "espartero": {
-   "buscar": "Baldomero Espartero retrato",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "canovas": {
-   "buscar": "Antonio Cánovas del Castillo retrato",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "sagasta": {
-   "buscar": "Práxedes Mateo Sagasta retrato",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "campoamor": {
-   "buscar": "Clara Campoamor 1931",
-   "elegida": {
-    "archivo": "Clara Campoamor-2.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Clara_Campoamor-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg",
-    "ancho": 877,
-    "alto": 1339,
-    "mime": "image/jpeg",
-    "autor": "Virgilio Muro (1891-1967)",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo1.jpg",
-    "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo3.jpg",
-    "Clara Campoamor Rodríguez.jpg"
-   ]
-  },
-  "azana": {
-   "buscar": "Manuel Azaña fotografía",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "suarez": {
-   "buscar": "Adolfo Suárez 1977",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "capitulaciones_santa_fe": {
-   "buscar": "Capitulaciones de Santa Fe 1492 documento",
-   "elegida": {
-    "archivo": "Capitulacionsori.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Capitulacionsori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Capitulacionsori.jpg",
-    "ancho": 1600,
-    "alto": 1017,
-    "mime": "image/jpeg",
-    "autor": "XpoferenS",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Capitulaciones de Santa Fe, Juan Manuel Núñez Báñez.jpg",
-    "Capitulaciones de Santa Fe, Archivo General de Indias.jpg"
-   ]
-  },
-  "constitucion_1812": {
-   "buscar": "Constitución de Cádiz 1812 portada",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "cortes_cadiz": {
-   "buscar": "Juramento de las Cortes de Cádiz José Casado del Alisal",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "constitucion_1978": {
-   "buscar": "Constitución española 1978 ejemplar",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "congreso_diputados": {
-   "buscar": "Palacio de las Cortes Madrid fachada",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "hemiciclo_congreso": {
-   "buscar": "Hemiciclo Congreso de los Diputados",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "rendicion_breda": {
-   "buscar": "La rendición de Breda Velázquez",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "fusilamientos": {
-   "buscar": "El 3 de mayo en Madrid Goya",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "tratado_munster": {
-   "buscar": "Ratification of the Treaty of Münster Gerard ter Borch",
-   "elegida": {
-    "archivo": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg/1920px-Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg",
-    "ancho": 6000,
-    "alto": 4649,
-    "mime": "image/jpeg",
-    "autor": "Gerard ter Borch",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
-    "Stadtmuseum Münster-Borch-Beschwörung des Spanisch-Niederländischen Friedens-Kopie DSC9848.jpg",
-    "Het sluiten van de Vrede van Munster Rijksmuseum SK-C-1683.jpeg"
-   ]
-  },
-  "llivia": {
-   "buscar": "Llívia vista aérea",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "isla_faisanes": {
-   "buscar": "Isla de los Faisanes",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "gibraltar_peñon": {
-   "buscar": "Rock of Gibraltar from La Línea",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "utrecht_tratado": {
-   "buscar": "Treaty of Utrecht 1713 document",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "richelieu": {
-   "buscar": "Cardinal Richelieu Philippe de Champaigne triple portrait",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "metternich": {
-   "buscar": "Klemens von Metternich Thomas Lawrence",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "congreso_viena": {
-   "buscar": "Congress of Vienna Jean-Baptiste Isabey",
-   "elegida": {
-    "archivo": "Congresso de Viena, 1819.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Congresso_de_Viena%2C_1819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Congresso_de_Viena,_1819.jpg",
-    "ancho": 1396,
-    "alto": 1017,
-    "mime": "image/jpeg",
-    "autor": "Anonymous engraver, after Jean-Baptiste Isabey.",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Congres de vienne.png",
-    "Congress of Vienna.PNG",
-    "Wiener Kongress.jpg"
-   ]
-  },
-  "bismarck": {
-   "buscar": "Otto von Bismarck 1890 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "lincoln": {
-   "buscar": "Abraham Lincoln November 1863 Alexander Gardner",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "churchill": {
-   "buscar": "Winston Churchill 1941 photograph Yousuf Karsh",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "de_gaulle": {
-   "buscar": "Charles de Gaulle 1942 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "adenauer": {
-   "buscar": "Konrad Adenauer 1952 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "bolivar": {
-   "buscar": "Simón Bolívar retrato José Gil de Castro",
-   "elegida": {
-    "archivo": "Simon-Bolivar - Gil de Castro.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Simon-Bolivar_-_Gil_de_Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Simon-Bolivar_-_Gil_de_Castro.jpg",
-    "ancho": 1920,
-    "alto": 2708,
-    "mime": "image/jpeg",
-    "autor": "José Gil de Castro",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Simón Bolívar. Grabado realizado y publicado por Charles Turner, basado en una obra de José Gil de Castro.jpg",
-    "Simón Bolívar, 1825.jpg",
-    "Simón Bolívar, 1825 (cropped).jpg"
-   ]
-  },
-  "ataturk": {
-   "buscar": "Mustafa Kemal Atatürk 1930 portrait",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "mandela": {
-   "buscar": "Nelson Mandela 1994 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "gorbachov": {
-   "buscar": "Mikhail Gorbachev 1987 photograph",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "monnet": {
-   "buscar": "Jean Monnet photograph",
-   "elegida": {
-    "archivo": "Place Jean-Monnet, Paris 16e 1.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Place_Jean-Monnet%2C_Paris_16e_1.jpg/1920px-Place_Jean-Monnet%2C_Paris_16e_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Place_Jean-Monnet,_Paris_16e_1.jpg",
-    "ancho": 3225,
-    "alto": 3770,
-    "mime": "image/jpeg",
-    "autor": "Thank you to indicate this credit line next to the image in case of reuse:\n\nCredit: Polymagou - CC BY-SA\n\nI'd appreciate",
-    "licencia": "CC BY-SA 4.0"
-   },
-   "alternativas": [
-    "Original Jean Monnet building, April 2009.jpg",
-    "Jean Monnet 2 building construction, 8 March 2026.jpg",
-    "Panneaux entrée Auvergne Rhône Alpes Ain avenue Jean Monnet Crottet 1.jpg"
-   ]
-  },
-  "schuman": {
-   "buscar": "Robert Schuman photograph",
-   "elegida": {
-    "archivo": "20180907 Schuman roundabout.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20180907_Schuman_roundabout.jpg/1920px-20180907_Schuman_roundabout.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:20180907_Schuman_roundabout.jpg",
-    "ancho": 5691,
-    "alto": 3799,
-    "mime": "image/jpeg",
-    "autor": "Flocci Nivis",
-    "licencia": "CC BY-SA 4.0"
-   },
-   "alternativas": [
-    "Robert-Schuman-Gymnasium Cham.jpg",
-    "Stadtbahnhaltestelle-robert-schuman-platz-2016-01.jpg",
-    "Robert Schuman Memorial at Berat.jpg"
-   ]
-  },
-  "gerrymander": {
-   "buscar": "The Gerry-Mander 1812 Boston Gazette cartoon",
-   "commons": [
-    "The Gerry-Mander Edit.png"
-   ],
-   "elegida": {
-    "archivo": "The Gerry-Mander Edit.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Gerry-Mander_Edit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png",
-    "ancho": 1764,
-    "alto": 1847,
-    "mime": "image/png",
-    "autor": "Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart)[1]",
-    "licencia": "Public domain"
-   },
-   "alternativas": []
-  },
-  "declaracion_independencia": {
-   "buscar": "United States Declaration of Independence engrossed copy",
-   "elegida": {
-    "archivo": "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 1).jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg/1920px-William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_(page_1).jpg",
-    "ancho": 6522,
-    "alto": 7825,
-    "mime": "image/jpeg",
-    "autor": "Department of State. Office of the Secretary. (9/1789)",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 3).jpg",
-    "US-original-Declaration-1776.jpg"
-   ]
-  },
-  "gettysburg": {
-   "buscar": "Gettysburg Address Bliss copy",
-   "elegida": {
-    "archivo": "Gettysburg Address Bliss copy.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Gettysburg_Address_Bliss_copy.jpg/1920px-Gettysburg_Address_Bliss_copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Gettysburg_Address_Bliss_copy.jpg",
-    "ancho": 3827,
-    "alto": 1588,
-    "mime": "image/jpeg",
-    "autor": "Abraham Lincoln",
-    "licencia": "Public domain"
-   },
-   "alternativas": [
-    "Blisscopy-3.jpg",
-    "Blisscopy-1.jpg",
-    "Blisscopy-2.jpg"
-   ]
-  },
-  "carta_magna": {
-   "buscar": "Magna Carta British Library Cotton",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "versalles": {
-   "buscar": "Signing of the Treaty of Versailles William Orpen",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "yalta": {
-   "buscar": "Yalta Conference 1945 Churchill Roosevelt Stalin",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "onu_asamblea": {
-   "buscar": "United Nations General Assembly hall",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "muro_berlin": {
-   "buscar": "Berlin Wall 1989 Brandenburg Gate",
-   "fallo": "sin imagen libre de 800 px o más"
-  },
-  "parlamento_europeo": {
-   "buscar": "European Parliament Strasbourg hemicycle",
-   "fallo": "sin imagen libre de 800 px o más"
+  "_nota": "Catálogo de imágenes de archivo. Cada entrada: «buscar» (consulta en Wikimedia Commons) y, si se conoce, «commons» (nombres exactos). El flujo «Catálogo de imágenes» (catalogo-imagenes.yml) lo comprueba y escribe docs/catalogo-imagenes.md con el archivo elegido, autor, licencia y una hoja de miniaturas.",
+  "imagenes": {
+    "maquiavelo": {
+      "buscar": "Santi di Tito Niccolò Machiavelli portrait",
+      "commons": [
+        "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+        "Santi di Tito - Niccolo Machiavelli's portrait headcrop.jpg"
+      ],
+      "elegida": {
+        "archivo": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+        "ancho": 1244,
+        "alto": 1600,
+        "mime": "image/jpeg",
+        "autor": "Santi di Tito",
+        "licencia": "Public domain"
+      },
+      "alternativas": []
+    },
+    "hobbes": {
+      "buscar": "Thomas Hobbes portrait John Michael Wright",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "leviatan_frontispicio": {
+      "buscar": "Leviathan frontispiece Abraham Bosse 1651",
+      "elegida": {
+        "archivo": "Leviathan frontispiece cropped British Library.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1920px-Leviathan_frontispiece_cropped_British_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+        "ancho": 1930,
+        "alto": 3078,
+        "mime": "image/jpeg",
+        "autor": "Abraham Bosse",
+        "licencia": "CC0"
+      },
+      "alternativas": [
+        "Leviathan frontispiece cropped British Museum.jpg",
+        "Leviathan frontispiece.jpg",
+        "Leviathan - Hobbes' Leviathan (1651), title page - BL.jpg"
+      ]
+    },
+    "locke": {
+      "buscar": "John Locke portrait Godfrey Kneller",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "montesquieu": {
+      "buscar": "Montesquieu portrait 1728",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "rousseau": {
+      "buscar": "Jean-Jacques Rousseau portrait Maurice Quentin de La Tour",
+      "elegida": {
+        "archivo": "Jean-Jacques Rousseau (painted portrait).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
+        "ancho": 1448,
+        "alto": 2016,
+        "mime": "image/jpeg",
+        "autor": "Maurice Quentin de La Tour",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - WGA12360.jpg",
+        "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg",
+        "Maurice Quentin de La Tour - Portrait de Jean-Jacques Rousseau (1712-1778), écrivain et philosophe - P210 - Musée Carnavalet.jpg"
+      ]
+    },
+    "weber": {
+      "buscar": "Max Weber 1918 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "tucidides": {
+      "buscar": "Thucydides bust Royal Ontario Museum",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "bentham": {
+      "buscar": "Jeremy Bentham portrait Henry William Pickersgill",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "panoptico": {
+      "buscar": "Panopticon Willey Reveley 1791 plan",
+      "elegida": {
+        "archivo": "Plan of Jeremy Bentham's panopticon prison, drawn by Willey Reveley in 1791.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Plan_of_Jeremy_Bentham%27s_panopticon_prison%2C_drawn_by_Willey_Reveley_in_1791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Plan_of_Jeremy_Bentham%27s_panopticon_prison,_drawn_by_Willey_Reveley_in_1791.jpg",
+        "ancho": 1920,
+        "alto": 2116,
+        "mime": "image/jpeg",
+        "autor": "Plinio the elder",
+        "licencia": "CC BY-SA 4.0"
+      },
+      "alternativas": [
+        "Reveley Plan of Houses of Inspection c. 1791.png"
+      ]
+    },
+    "gramsci": {
+      "buscar": "Antonio Gramsci 1922 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "thoreau": {
+      "buscar": "Henry David Thoreau daguerreotype 1856",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "condorcet": {
+      "buscar": "Marquis de Condorcet portrait",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "federalista": {
+      "buscar": "The Federalist 1788 title page",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "madison": {
+      "buscar": "James Madison portrait John Vanderlyn",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "hamilton": {
+      "buscar": "Alexander Hamilton portrait John Trumbull",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "marx": {
+      "buscar": "Karl Marx 1875 photograph John Mayall",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "tocqueville": {
+      "buscar": "Alexis de Tocqueville portrait Théodore Chassériau",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "platon": {
+      "buscar": "Plato Silanion Musei Capitolini",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "aristoteles": {
+      "buscar": "Aristotle bust Altemps",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "costa": {
+      "buscar": "Joaquín Costa retrato",
+      "elegida": {
+        "archivo": "Joaquín Costa, de Victoriano Balasanz.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Joaqu%C3%ADn_Costa%2C_de_Victoriano_Balasanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Costa,_de_Victoriano_Balasanz.jpg",
+        "ancho": 1396,
+        "alto": 2348,
+        "mime": "image/jpeg",
+        "autor": "Victoriano Balasanz (1854-1929)",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Joaquín Costa de espaldas, fotografiado con fines médicos.jpg",
+        "Joaquín Costa, de José Villegas Cordero.jpg",
+        "MNCR 66 -Jose Joaquin Rodriguez por Emil Span.jpg"
+      ]
+    },
+    "fernando_catolico": {
+      "buscar": "Fernando II de Aragón retrato Museo del Prado",
+      "commons": [
+        "Fernando II de Aragón (Museo del Prado).jpg",
+        "Ferdinand of Aragon.jpg"
+      ],
+      "elegida": {
+        "archivo": "Fernando II de Aragón (Museo del Prado).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Fernando_II_de_Arag%C3%B3n_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fernando_II_de_Arag%C3%B3n_(Museo_del_Prado).jpg",
+        "ancho": 1802,
+        "alto": 2952,
+        "mime": "image/jpeg",
+        "autor": "Bernardino Montañés",
+        "licencia": "Public domain"
+      },
+      "alternativas": []
+    },
+    "isabel_catolica": {
+      "buscar": "Isabel la Católica retrato Juan de Flandes",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "carlos_v": {
+      "buscar": "Carlos V Tiziano Mühlberg",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "felipe_ii": {
+      "buscar": "Felipe II Sofonisba Anguissola Prado",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "olivares": {
+      "buscar": "Conde-duque de Olivares Velázquez",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "godoy": {
+      "buscar": "Manuel Godoy Goya",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "espartero": {
+      "buscar": "Baldomero Espartero retrato",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "canovas": {
+      "buscar": "Antonio Cánovas del Castillo retrato",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "sagasta": {
+      "buscar": "Práxedes Mateo Sagasta retrato",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "campoamor": {
+      "buscar": "Clara Campoamor 1931",
+      "elegida": {
+        "archivo": "Clara Campoamor-2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Clara_Campoamor-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg",
+        "ancho": 877,
+        "alto": 1339,
+        "mime": "image/jpeg",
+        "autor": "Virgilio Muro (1891-1967)",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo1.jpg",
+        "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo3.jpg",
+        "Clara Campoamor Rodríguez.jpg"
+      ]
+    },
+    "azana": {
+      "buscar": "Manuel Azaña fotografía",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "suarez": {
+      "buscar": "Adolfo Suárez 1977",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "capitulaciones_santa_fe": {
+      "buscar": "Capitulaciones de Santa Fe 1492 documento",
+      "elegida": {
+        "archivo": "Capitulacionsori.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Capitulacionsori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Capitulacionsori.jpg",
+        "ancho": 1600,
+        "alto": 1017,
+        "mime": "image/jpeg",
+        "autor": "XpoferenS",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Capitulaciones de Santa Fe, Juan Manuel Núñez Báñez.jpg",
+        "Capitulaciones de Santa Fe, Archivo General de Indias.jpg"
+      ]
+    },
+    "constitucion_1812": {
+      "buscar": "Constitución de Cádiz 1812 portada",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "cortes_cadiz": {
+      "buscar": "Juramento de las Cortes de Cádiz José Casado del Alisal",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "constitucion_1978": {
+      "buscar": "Constitución española 1978 ejemplar",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "congreso_diputados": {
+      "buscar": "Palacio de las Cortes Madrid fachada",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "hemiciclo_congreso": {
+      "buscar": "Hemiciclo Congreso de los Diputados",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "rendicion_breda": {
+      "buscar": "La rendición de Breda Velázquez",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "fusilamientos": {
+      "buscar": "El 3 de mayo en Madrid Goya",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "tratado_munster": {
+      "buscar": "Ratification of the Treaty of Münster Gerard ter Borch",
+      "elegida": {
+        "archivo": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg/1920px-Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg",
+        "ancho": 6000,
+        "alto": 4649,
+        "mime": "image/jpeg",
+        "autor": "Gerard ter Borch",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
+        "Stadtmuseum Münster-Borch-Beschwörung des Spanisch-Niederländischen Friedens-Kopie DSC9848.jpg",
+        "Het sluiten van de Vrede van Munster Rijksmuseum SK-C-1683.jpeg"
+      ]
+    },
+    "llivia": {
+      "buscar": "Llívia vista aérea",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "isla_faisanes": {
+      "buscar": "Isla de los Faisanes",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "gibraltar_peñon": {
+      "buscar": "Rock of Gibraltar from La Línea",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "utrecht_tratado": {
+      "buscar": "Treaty of Utrecht 1713 document",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "richelieu": {
+      "buscar": "Cardinal Richelieu Philippe de Champaigne triple portrait",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "metternich": {
+      "buscar": "Klemens von Metternich Thomas Lawrence",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "congreso_viena": {
+      "buscar": "Congress of Vienna Jean-Baptiste Isabey",
+      "elegida": {
+        "archivo": "Congresso de Viena, 1819.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Congresso_de_Viena%2C_1819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Congresso_de_Viena,_1819.jpg",
+        "ancho": 1396,
+        "alto": 1017,
+        "mime": "image/jpeg",
+        "autor": "Anonymous engraver, after Jean-Baptiste Isabey.",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Congres de vienne.png",
+        "Congress of Vienna.PNG",
+        "Wiener Kongress.jpg"
+      ]
+    },
+    "bismarck": {
+      "buscar": "Otto von Bismarck 1890 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "lincoln": {
+      "buscar": "Abraham Lincoln November 1863 Alexander Gardner",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "churchill": {
+      "buscar": "Winston Churchill 1941 photograph Yousuf Karsh",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "de_gaulle": {
+      "buscar": "Charles de Gaulle 1942 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "adenauer": {
+      "buscar": "Konrad Adenauer 1952 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "bolivar": {
+      "buscar": "Simón Bolívar retrato José Gil de Castro",
+      "elegida": {
+        "archivo": "Simon-Bolivar - Gil de Castro.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Simon-Bolivar_-_Gil_de_Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Simon-Bolivar_-_Gil_de_Castro.jpg",
+        "ancho": 1920,
+        "alto": 2708,
+        "mime": "image/jpeg",
+        "autor": "José Gil de Castro",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Simón Bolívar. Grabado realizado y publicado por Charles Turner, basado en una obra de José Gil de Castro.jpg",
+        "Simón Bolívar, 1825.jpg",
+        "Simón Bolívar, 1825 (cropped).jpg"
+      ]
+    },
+    "ataturk": {
+      "buscar": "Mustafa Kemal Atatürk 1930 portrait",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "mandela": {
+      "buscar": "Nelson Mandela 1994 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "gorbachov": {
+      "buscar": "Mikhail Gorbachev 1987 photograph",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "monnet": {
+      "buscar": "Jean Monnet photograph",
+      "alternativas": [],
+      "debe": [
+        "Monnet"
+      ]
+    },
+    "schuman": {
+      "buscar": "Robert Schuman photograph",
+      "alternativas": [],
+      "debe": [
+        "Schuman"
+      ]
+    },
+    "gerrymander": {
+      "buscar": "The Gerry-Mander 1812 Boston Gazette cartoon",
+      "commons": [
+        "The Gerry-Mander Edit.png"
+      ],
+      "elegida": {
+        "archivo": "The Gerry-Mander Edit.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Gerry-Mander_Edit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pagina": "https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png",
+        "ancho": 1764,
+        "alto": 1847,
+        "mime": "image/png",
+        "autor": "Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart)[1]",
+        "licencia": "Public domain"
+      },
+      "alternativas": []
+    },
+    "declaracion_independencia": {
+      "buscar": "United States Declaration of Independence engrossed copy",
+      "elegida": {
+        "archivo": "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg/1920px-William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pagina": "https://commons.wikimedia.org/wiki/File:William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_(page_1).jpg",
+        "ancho": 6522,
+        "alto": 7825,
+        "mime": "image/jpeg",
+        "autor": "Department of State. Office of the Secretary. (9/1789)",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 3).jpg",
+        "US-original-Declaration-1776.jpg"
+      ]
+    },
+    "gettysburg": {
+      "buscar": "Gettysburg Address Bliss copy",
+      "elegida": {
+        "archivo": "Gettysburg Address Bliss copy.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Gettysburg_Address_Bliss_copy.jpg/1920px-Gettysburg_Address_Bliss_copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Gettysburg_Address_Bliss_copy.jpg",
+        "ancho": 3827,
+        "alto": 1588,
+        "mime": "image/jpeg",
+        "autor": "Abraham Lincoln",
+        "licencia": "Public domain"
+      },
+      "alternativas": [
+        "Blisscopy-3.jpg",
+        "Blisscopy-1.jpg",
+        "Blisscopy-2.jpg"
+      ]
+    },
+    "carta_magna": {
+      "buscar": "Magna Carta British Library Cotton",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "versalles": {
+      "buscar": "Signing of the Treaty of Versailles William Orpen",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "yalta": {
+      "buscar": "Yalta Conference 1945 Churchill Roosevelt Stalin",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "onu_asamblea": {
+      "buscar": "United Nations General Assembly hall",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "muro_berlin": {
+      "buscar": "Berlin Wall 1989 Brandenburg Gate",
+      "fallo": "sin imagen libre de 800 px o más"
+    },
+    "parlamento_europeo": {
+      "buscar": "European Parliament Strasbourg hemicycle",
+      "fallo": "sin imagen libre de 800 px o más"
+    }
   }
- }
 }

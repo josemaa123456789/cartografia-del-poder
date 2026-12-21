@@ -17,20 +17,38 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 CAT = RAIZ / "docs" / "catalogo-imagenes.json"
-UA = {"User-Agent": "CartografiaDelPoder/1.0 (canal educativo; catálogo de imágenes)"}
+UA = {"User-Agent": "CartografiaDelPoder/1.1 (https://github.com/josemaa123456789/cartografia-del-poder; canal educativo) python-urllib"}
 API = "https://commons.wikimedia.org/w/api.php?"
 LIBRE = re.compile(r"public domain|^pd|cc0|cc[ -]by(?![ -]?(nc|nd))(-sa)?|cc[ -]by-sa", re.I)
 
 
 def api(**q):
     q.update(format="json", formatversion="2")
-    for k in range(4):
+    time.sleep(1.2)   # Wikimedia limita a los bots: mejor despacio que con 429
+    for k in range(5):
         try:
             with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers=UA), timeout=60) as r:
                 return json.load(r)
         except Exception as e:
-            print(f"  reintento ({e})", flush=True); time.sleep(3 * (k + 1))
+            espera = 15 * 2 ** k if "429" in str(e) else 3 * (k + 1)
+            print(f"  reintento en {espera} s ({e})", flush=True); time.sleep(espera)
     return {}
+
+
+NO = re.compile(r"\b(place|square|plaza|street|rue|avenue|avenida|calle|roundabout|statue|estatua|tomb|grave|tumba|plaque|placa|"
+                r"signature|firma|stamp|sello|coin|moneda|banknote|billete|logo|monument|monumento|bust of .* in|map of)\b", re.I)
+COMUNES = {"portrait", "photograph", "retrato", "fotografía", "painting", "copy", "museum", "museo", "the", "of", "de", "del", "la", "el"}
+
+
+def nucleo(consulta):
+    """Palabras que tienen que estar en el nombre del archivo (el apellido o el nombre propio)."""
+    pal = [w for w in re.findall(r"[\wÀ-ÿ'-]+", consulta) if w[0].isupper() and w.lower() not in COMUNES and not w.isdigit()]
+    return pal[:3]
+
+
+def sin_acentos(x):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", x.lower()) if unicodedata.category(c) != "Mn")
 
 
 def info(titulos):
@@ -68,13 +86,23 @@ def elegir(e):
                 return c, []
     if not e.get("buscar"):
         return None, []
-    r = api(action="query", list="search", srsearch=e["buscar"] + " filetype:bitmap", srnamespace="6", srlimit="10")
-    titulos = [x["title"] for x in r.get("query", {}).get("search", [])]
-    if not titulos:
-        return None, []
-    cand = info(titulos)
-    buenas = [cand[t] for t in titulos if t in cand and valida(cand[t])]
-    return (buenas[0] if buenas else None), [b["archivo"] for b in buenas[1:4]]
+    claves = [sin_acentos(w) for w in (e.get("debe") or nucleo(e["buscar"]))]
+    consultas = [e["buscar"], " ".join(e["buscar"].split()[:3])]
+    for consulta in consultas:
+        r = api(action="query", list="search", srsearch=consulta, srnamespace="6", srlimit="20")
+        titulos = [x["title"] for x in r.get("query", {}).get("search", [])
+                   if not NO.search(x["title"]) and (not claves or any(c in sin_acentos(x["title"]) for c in claves))]
+        if not titulos:
+            print(f"  sin candidatos para «{consulta}» (claves {claves})", flush=True)
+            continue
+        cand = {}
+        for j in range(0, len(titulos), 10):
+            cand.update(info(titulos[j:j + 10]))
+        buenas = [cand[t] for t in titulos if t in cand and valida(cand[t])]
+        if buenas:
+            return buenas[0], [b["archivo"] for b in buenas[1:4]]
+        print(f"  {len(titulos)} candidatos, ninguno libre y de 800 px o más", flush=True)
+    return None, []
 
 
 def hoja(cat):
