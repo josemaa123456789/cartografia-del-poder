@@ -51,7 +51,11 @@ def imagenes(g, c, pub):
     El nombre en public/ es el de «archivo» o img<n>.jpg (n = índice de la escena), igual que en motor.jsx.
     """
     import urllib.parse, urllib.request
-    escenas = [(i, e["imagen"]) for i, e in enumerate(g["escenas"]) if e.get("imagen")]
+    escenas = [(f"img{i}.jpg", e["imagen"], i) for i, e in enumerate(g["escenas"]) if e.get("imagen")]
+    escenas = [(im.get("archivo") or n, im, i) for n, im, i in escenas]
+    for i, e in enumerate(g["escenas"]):   # retratos en fila (tarjeta «retratos»)
+        if (e.get("tarjeta") or {}).get("tipo") == "retratos":
+            escenas += [(f"img{i}_{k}.jpg", p, f"{i}.{k}") for k, p in enumerate(e["tarjeta"].get("personas", []))]
     if not escenas:
         return
     (pub / "img").mkdir(parents=True, exist_ok=True)
@@ -60,13 +64,13 @@ def imagenes(g, c, pub):
     ruta_cat = RAIZ / "docs" / "catalogo-imagenes.json"
     if ruta_cat.exists():
         catalogo = json.loads(ruta_cat.read_text(encoding="utf-8")).get("imagenes", {})
-    for i, im in escenas:
-        destino = pub / "img" / (im.get("archivo") or f"img{i}.jpg")
+    for nombre, im, i in escenas:
+        destino = pub / "img" / nombre
         if im.get("catalogo"):   # imagen ya comprobada en docs/catalogo-imagenes.json
             e = catalogo.get(im["catalogo"], {})
             if e.get("elegida"):
-                c = e["elegida"]
-                im = {**im, "url": c["url"], "autor": c["autor"], "licencia": c["licencia"]}
+                ce = e["elegida"]
+                im = {**im, "url": ce["url"], "autor": ce["autor"], "licencia": ce["licencia"]}
             else:
                 im = {**im, "commons": e.get("commons") or [], "buscar": e.get("buscar")}
                 if not im["commons"]:
@@ -76,8 +80,8 @@ def imagenes(g, c, pub):
         if im.get("commons"):
             # «commons» puede ser un nombre o una lista de alternativas (se usa la primera que exista)
             pag, titulo = {}, None
-            for nombre in ([im["commons"]] if isinstance(im["commons"], str) else im["commons"]):
-                titulo = nombre if nombre.startswith("File:") else "File:" + nombre
+            for alt in ([im["commons"]] if isinstance(im["commons"], str) else im["commons"]):
+                titulo = alt if alt.startswith("File:") else "File:" + alt
                 q = urllib.parse.urlencode({"action": "query", "titles": titulo, "prop": "imageinfo", "format": "json", "redirects": "1",
                                             "iiprop": "url|extmetadata", "iiurlwidth": "1920"})
                 try:

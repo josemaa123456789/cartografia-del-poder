@@ -106,7 +106,7 @@ function TarjetaEscena({t, e, b}) {
   const {width, height} = useVideoConfig();
   const horizontal = width > height;
   const alta = d.tipo === 'hemiciclo' || (d.tipo === 'barras' && d.datos.length > 3) || ((d.tipo === 'lista' || d.tipo === 'cronologia') && (d.items || d.filas).length > 3);
-  const altaNueva = ['versus', 'pregunta', 'pasos'].includes(d.tipo);
+  const altaNueva = ['versus', 'pregunta', 'pasos', 'linea', 'organigrama', 'retratos', 'documento'].includes(d.tipo);
   const y = d.posicion === 'arriba' ? 460 : d.posicion === 'abajo' ? 1000 : e.imagen ? 1000
     : (alta || altaNueva || e.fondo === 'liso') ? 460 : 1000;
   const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} centro={e.fondo === 'liso'} {...props} />;
@@ -248,6 +248,113 @@ function TarjetaEscena({t, e, b}) {
       <Fuente txt={d.fuente} />
     </T>);
   }
+  if (d.tipo === 'linea') {
+    // Gráfico de líneas que se dibuja: series [{nombre, color, valores: [..]}] sobre d.etiquetas (eje X)
+    const series = d.series || [{nombre: '', valores: d.valores}];
+    const todos = series.flatMap((x) => x.valores);
+    const lo = d.min ?? Math.min(0, ...todos), hi = d.max ?? Math.max(...todos);
+    const Wg = horizontal ? 660 : 840, Hg = horizontal ? 300 : 380, n = series[0].valores.length;
+    const X = (j) => 20 + (j / Math.max(1, n - 1)) * (Wg - 40), Y = (v) => Hg - 30 - ((v - lo) / Math.max(1e-9, hi - lo)) * (Hg - 60);
+    const kk = sube(t, a + 0.3, a + Math.max(1.5, Math.min(4, b - a - 1)), Easing.inOut(Easing.cubic));
+    const fmtv = (v) => fmt(v, Number.isInteger(v) ? 0 : 1) + (d.sufijo || '');
+    return (<T>
+      <Ante txt={d.titulo} />
+      <svg width={Wg} height={Hg} style={{display: 'block', marginTop: 14}}>
+        {[0, 0.5, 1].map((q, j) => <line key={j} x1={20} x2={Wg - 20} y1={Y(lo + (hi - lo) * q)} y2={Y(lo + (hi - lo) * q)} stroke={C.barra} strokeWidth={2} />)}
+        {series.map((sr, j) => {
+          const col = sr.color === 'rojo' ? C.rojo : sr.color === 'gris' ? C.barraB : (sr.color || (j ? C.barraB : C.oro));
+          const pts = sr.valores.map((v, q) => [X(q), Y(v)]);
+          const largoT = pts.slice(1).reduce((acc, p, q) => acc + Math.hypot(p[0] - pts[q][0], p[1] - pts[q][1]), 0);
+          const fin = pts[Math.min(pts.length - 1, Math.floor(kk * (pts.length - 1) + 1e-6))];
+          return (<g key={j}>
+            <polyline points={pts.map((p) => p.join(',')).join(' ')} fill="none" stroke={col} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round"
+              strokeDasharray={largoT} strokeDashoffset={largoT * (1 - kk)} />
+            {kk > 0.98 && <circle cx={pts[pts.length - 1][0]} cy={pts[pts.length - 1][1]} r={11} fill={col} />}
+            {kk > 0.98 && <text x={Math.min(Wg - 10, pts[pts.length - 1][0])} y={pts[pts.length - 1][1] - 22} textAnchor="end" fill={col} fontSize={34} fontWeight={900} fontFamily={C.font}>{fmtv(sr.valores[sr.valores.length - 1])}</text>}
+            {fin && kk < 0.98 && <circle cx={fin[0]} cy={fin[1]} r={8} fill={col} />}
+          </g>);
+        })}
+      </svg>
+      {d.etiquetas && <div style={{display: 'flex', justifyContent: 'space-between', fontSize: 26, color: C.gris, fontWeight: 700, width: Wg}}>
+        <span>{d.etiquetas[0]}</span><span>{d.etiquetas[d.etiquetas.length - 1]}</span></div>}
+      {series.length > 1 && <div style={{display: 'flex', gap: 24, marginTop: 10, fontSize: 28, fontWeight: 700}}>{series.map((sr, j) =>
+        <span key={j}><span style={{color: sr.color === 'rojo' ? C.rojo : (sr.color || (j ? C.barraB : C.oro))}}>●</span> {sr.nombre}</span>)}</div>}
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'documento') {
+    // Hoja de un texto legal o histórico con la frase clave subrayada con rotulador
+    const kk = sube(t, a + 0.9, a + 1.9, Easing.inOut(Easing.cubic));
+    const papel = '#f3ecdc', tinta = '#2a2218';
+    return (<T>
+      <div style={{background: papel, color: tinta, borderRadius: 6, padding: '30px 34px', boxShadow: '0 10px 30px rgba(0,0,0,0.35)', transform: `rotate(${d.giro ?? -1.2}deg)`}}>
+        <div style={{fontFamily: '"Playfair Display", serif', fontSize: 30, fontWeight: 900, letterSpacing: 1, textTransform: 'uppercase', borderBottom: `2px solid ${tinta}`, paddingBottom: 10}}>{d.titulo}</div>
+        {d.articulo && <div style={{fontFamily: '"Playfair Display", serif', fontSize: 28, fontWeight: 700, marginTop: 14}}>{d.articulo}</div>}
+        <div style={{fontFamily: '"Playfair Display", serif', fontSize: horizontal ? 32 : 36, lineHeight: 1.45, marginTop: 10}}>
+          {d.antes}{' '}
+          <span style={{backgroundImage: `linear-gradient(${C.oro}aa, ${C.oro}aa)`, backgroundRepeat: 'no-repeat', backgroundSize: `${kk * 100}% 100%`, fontWeight: 700, padding: '0 4px'}}>{d.destacado}</span>
+          {' '}{d.despues}
+        </div>
+      </div>
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'organigrama') {
+    // Raíz arriba y ramas debajo (poderes del Estado, instituciones, quién elige a quién)
+    const hijos = d.ramas || [];
+    const kr = sube(t, a + 0.2, a + 0.6);
+    return (<T>
+      <Ante txt={d.titulo} />
+      <div style={{textAlign: 'center', marginTop: 14, opacity: kr}}>
+        <div style={{display: 'inline-block', padding: '16px 30px', borderRadius: Math.min(C.radio, 16), background: C.oro, color: C.fondo, fontSize: 38, fontWeight: 900}}>{d.raiz}</div>
+      </div>
+      <div style={{height: 34, width: 4, background: C.barraB, margin: '0 auto', opacity: kr}} />
+      <div style={{display: 'flex', gap: 14, justifyContent: 'center', borderTop: `4px solid ${C.barraB}`, paddingTop: 18, opacity: kr}}>
+        {hijos.map((h, k) => {
+          const kk = sube(t, a + 0.7 + k * 0.4, a + 1.1 + k * 0.4);
+          return (<div key={k} style={{flex: 1, textAlign: 'center', opacity: kk, transform: `translateY(${(1 - kk) * 20}px)`}}>
+            <div style={{padding: '14px 10px', borderRadius: Math.min(C.radio, 14), background: C.barra, fontSize: 32, fontWeight: 800, lineHeight: 1.1}}>{h.nombre}</div>
+            {h.texto && <div style={{fontSize: 26, color: C.gris, marginTop: 8, lineHeight: 1.2}}>{h.texto}</div>}
+          </div>);
+        })}
+      </div>
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'retratos') {
+    // 2-3 retratos de archivo en fila, con nombre y años (imágenes: img<escena>_<n>.jpg, las baja montar.py)
+    const ps = d.personas || [];
+    return (<T>
+      <Ante txt={d.titulo} />
+      <div style={{display: 'flex', gap: 18, marginTop: 16}}>
+        {ps.map((p, k) => {
+          const kk = sube(t, a + 0.2 + k * 0.45, a + 0.7 + k * 0.45);
+          return (<div key={k} style={{flex: 1, opacity: kk, transform: `scale(${0.9 + 0.1 * kk})`}}>
+            <div style={{height: horizontal ? 300 : 380, borderRadius: Math.min(C.radio, 14), overflow: 'hidden', border: `3px solid ${p.destacar ? C.oro : C.barraB}`, position: 'relative'}}>
+              <Img src={staticFile(`${e._id}/img/img${e._i}_${k}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `50% ${p.foco ?? 25}%`, filter: 'grayscale(1) contrast(1.15)'}} />
+              <AbsoluteFill style={{background: C.oro, mixBlendMode: 'multiply', opacity: 0.25}} />
+            </div>
+            <div style={{fontSize: 32, fontWeight: 900, marginTop: 10, color: p.destacar ? C.oro : C.texto, lineHeight: 1.05}}>{p.nombre}</div>
+            {p.texto && <div style={{fontSize: 26, color: C.gris, marginTop: 4}}>{p.texto}</div>}
+          </div>);
+        })}
+      </div>
+      <Fuente txt={d.fuente} />
+    </T>);
+  }
+  if (d.tipo === 'titular') {
+    // Frase grande palabra a palabra (cambio de ritmo; para escenas sobre fondo liso)
+    const palabras = d.texto.split(' ');
+    return (<div style={{position: 'absolute', left: horizontal ? 160 : 60, right: horizontal ? 160 : 60, top: horizontal ? 300 : 520, textAlign: 'center', fontFamily: C.titulo, fontWeight: C.pesoTitulo,
+      fontSize: horizontal ? 110 : 112, lineHeight: 1.05, color: C.texto, textTransform: C.mayus ? 'uppercase' : 'none', opacity: ventana(t, a - 0.2, b, 0.3)}}>
+      {d.antetitulo && <div style={{fontSize: 36, letterSpacing: 6, color: C.gris, marginBottom: 20, fontFamily: C.font}}>{d.antetitulo}</div>}
+      {palabras.map((w, k) => {
+        const kk = sube(t, a + k * (d.ritmo ?? 0.18), a + k * (d.ritmo ?? 0.18) + 0.25, Easing.out(Easing.back(2)));
+        const oro = (d.destacar || []).includes(k);
+        return <span key={k} style={{display: 'inline-block', margin: '0 14px', opacity: kk, transform: `translateY(${(1 - kk) * 40}px) scale(${0.7 + 0.3 * kk})`, color: oro ? C.oro : C.texto}}>{w}</span>;
+      })}
+    </div>);
+  }
   if (d.tipo === 'pasos') {
     // Diagrama de proceso: cajas unidas por flechas que aparecen una a una
     const n = d.pasos.length;
@@ -280,6 +387,16 @@ function TarjetaEscena({t, e, b}) {
 // Fondo propio de una escena: foto o grabado de archivo (Wikimedia Commons, con «efecto Ken Burns») o fondo liso.
 // Tapa el mapa mientras dura la escena; las tarjetas y subtítulos van encima.
 export const archivoImagen = (e, i) => e.imagen.archivo || `img${i}.jpg`;
+// Entrada de una escena con fondo propio: fundido (por defecto), barrido, cortinilla, zoom o corte seco
+function entrada(tipo, t, s, k, width) {
+  const p = sube(t, s - 0.25, s + 0.25, Easing.inOut(Easing.cubic));
+  if (tipo === 'barrido') return {opacity: k > 0 && t > s ? Math.min(1, k * 3) : k, clipPath: `inset(0 ${(1 - p) * 100}% 0 0)`};
+  if (tipo === 'cortinilla') return {opacity: Math.min(1, k * 3), clipPath: `circle(${p * 75}% at 50% 45%)`};
+  if (tipo === 'zoom') return {opacity: k, transform: `scale(${1.25 - 0.25 * p})`};
+  if (tipo === 'corte') return {opacity: t >= s - 0.05 && k > 0 ? 1 : 0};
+  return {opacity: k};
+}
+
 function Escenario({t, e, i, b, id}) {
   const C = useTema();
   const {width, height} = useVideoConfig();
@@ -288,14 +405,20 @@ function Escenario({t, e, i, b, id}) {
   const u = Math.min(1, Math.max(0, (t - e.s + 0.2) / Math.max(1, b - e.s + 0.2)));
   if (e.imagen) {
     const im = e.imagen;
-    const [z0, z1] = im.zoom || [1.05, 1.18];
+    // Movimientos de cámara sobre la imagen: acercar (por defecto), alejar, izquierda, derecha, subir, bajar, detalle, quieta
+    const MOV = {acercar: [[1.05, 1.18], [0, 0]], alejar: [[1.25, 1.05], [0, 0]], izquierda: [[1.18, 1.18], [4, 0]], derecha: [[1.18, 1.18], [-4, 0]],
+      subir: [[1.2, 1.2], [0, 4]], bajar: [[1.2, 1.2], [0, -4]], detalle: [[1.1, 1.6], [0, 0]], quieta: [[1.04, 1.04], [0, 0]]};
+    const mov = MOV[im.mov] || MOV.acercar;
+    const [z0, z1] = im.zoom || mov[0];
     const [fx, fy] = im.foco || [50, 30];
-    const dx = (im.deriva || [0, 0])[0] * u, dy = (im.deriva || [0, 0])[1] * u;
+    const der = im.deriva || mov[1];
+    const ease = Easing.inOut(Easing.sin)(u);
+    const dx = der[0] * ease, dy = der[1] * ease;
     const color = im.tinte === 'color';
     return (
-      <AbsoluteFill style={{opacity: k, overflow: 'hidden', background: C.oscuro}}>
+      <AbsoluteFill style={{...entrada(e.transicion, t, e.s, k, width), overflow: 'hidden', background: C.oscuro}}>
         <Img src={staticFile(`${id}/img/${archivoImagen(e, i)}`)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${fx}% ${fy}%`,
-          transform: `scale(${z0 + (z1 - z0) * u}) translate(${dx}%, ${dy}%)`, transformOrigin: `${fx}% ${fy}%`,
+          transform: `scale(${z0 + (z1 - z0) * ease}) translate(${dx}%, ${dy}%)`, transformOrigin: `${fx}% ${fy}%`,
           filter: color ? 'saturate(0.85) contrast(1.05)' : 'grayscale(1) contrast(1.18) brightness(0.95)'}} />
         {!color && <AbsoluteFill style={{background: C.oro, mixBlendMode: 'multiply', opacity: 0.28}} />}
         <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.oscuro}cc 0%, transparent 22%, transparent 48%, ${C.oscuro}f0 100%)`}} />
@@ -306,7 +429,7 @@ function Escenario({t, e, i, b, id}) {
   }
   // fondo liso con rejilla tenue (escenas de concepto, cita o pregunta)
   return (
-    <AbsoluteFill style={{opacity: k, background: `radial-gradient(ellipse at 50% 30%, ${mix(C.fondo, C.oro, 0.10)} 0%, ${C.fondo} 65%)`}}>
+    <AbsoluteFill style={{...entrada(e.transicion, t, e.s, k, width), background: `radial-gradient(ellipse at 50% 30%, ${mix(C.fondo, C.oro, 0.10)} 0%, ${C.fondo} 65%)`}}>
       <AbsoluteFill style={{opacity: 0.5, backgroundImage: `linear-gradient(${C.grat} 1.5px, transparent 1.5px), linear-gradient(90deg, ${C.grat} 1.5px, transparent 1.5px)`,
         backgroundSize: '90px 90px', backgroundPosition: `${u * 40}px ${u * 60}px`}} />
     </AbsoluteFill>
@@ -404,7 +527,7 @@ function Contenido({guion, palabras, id}) {
       <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
       {escenas.map((e, i) => (e.imagen || e.fondo === 'liso') && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
-      {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={e} b={finDe(i, e.tarjeta.hasta || 0)} />)}
+      {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={{...e, _id: id, _i: i}} b={finDe(i, e.tarjeta.hasta || 0)} />)}
       <Cabecera t={t} fin={fin} />
       <Subtitulos t={t} bloques={bloques} fin={fin} />
       {largo && escenas.map((e, i) => e.capitulo && <Capitulo key={i} t={t} a={e.s - 0.1} b={e.s + 2.8} num={e.num || ''} titulo={e.capitulo} />)}

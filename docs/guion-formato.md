@@ -56,6 +56,9 @@ Campos de escena:
   `{"commons": ["Nombre en Commons.jpg", "alternativa.jpg"], "foco": [x%, y%], "zoom": [1.05, 1.2], "deriva": [dx%, dy%], "credito": "Autor · licencia"}`.
   En vez de `commons` vale `url` (con `autor` y `licencia`) o `archivo` (en `videos/<carpeta>/img/`). Si no se encuentra, sale un fondo liso y un «AVISO imagen» en el registro.
   `foco` es el punto que no se recorta (la cara: suele ser `[50, 25-35]`). Con imagen, la tarjeta va abajo; que sea corta (`cita`, `concepto`, `texto`).
+  En vez de `commons`, lo más cómodo es `"catalogo": "<clave>"` (imagen ya comprobada en `docs/catalogo-imagenes.md`, con su autor y licencia).
+  `mov` (movimiento): `acercar` (por defecto), `alejar`, `izquierda`, `derecha`, `subir`, `bajar`, `detalle` (zoom fuerte al `foco`) o `quieta`. Alterna movimientos entre escenas seguidas.
+- `transicion` (escenas con `imagen` o `fondo`): `fundido` (por defecto), `barrido`, `cortinilla` (círculo), `zoom` o `corte` (seco, para golpes de efecto). No uses la misma tres veces seguidas.
 - `fondo: "liso"`: tapa el mapa con un fondo del tema y una rejilla tenue; la tarjeta va arriba (Short) o centrada y ancha (largo).
 
 Tarjetas nuevas:
@@ -64,3 +67,10 @@ Tarjetas nuevas:
 - `versus`: `titulo, izq: {nombre, items, color}, der: {nombre, items, color}, fuente` (dos columnas)
 - `pregunta`: `antetitulo, pregunta, opciones: [...], correcta (índice), revelar (s desde el inicio de la escena; por defecto, al final), fuente`. Con `revelar: 99` no se revela (la respuesta va en la escena siguiente).
 - `pasos`: `titulo, pasos: [...]` (diagrama de proceso con flechas)
+- `linea`: `titulo, etiquetas: ["1976", …, "2024"], series: [{nombre, color (oro|rojo|gris), valores: [...]}], sufijo, min, max, fuente` (la línea se dibuja durante la escena)
+- `documento`: `titulo, articulo, antes, destacado, despues, giro, fuente` (hoja de papel con la frase clave subrayada con rotulador: leyes, tratados, cartas)
+- `organigrama`: `titulo, raiz, ramas: [{nombre, texto}], fuente` (poderes, instituciones, quién elige a quién)
+- `retratos`: `titulo, personas: [{nombre, texto, destacar, foco, catalogo | commons | url}], fuente` (2-3 retratos en fila; `montar.py` baja las imágenes)
+- `titular`: `antetitulo, texto, destacar: [índices de palabras en color], ritmo` (frase enorme palabra a palabra, sin caja; para cambiar de ritmo sobre `fondo: "liso"`)
+
+Variedad mínima por Short: 3 tipos de escena, como mucho la mitad con mapa, 2 movimientos de imagen distintos y 2 transiciones distintas.
