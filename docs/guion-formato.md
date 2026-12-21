@@ -57,7 +57,7 @@ Campos de escena:
   En vez de `commons` vale `url` (con `autor` y `licencia`) o `archivo` (en `videos/<carpeta>/img/`). Si no se encuentra, sale un fondo liso y un «AVISO imagen» en el registro.
   `foco` es el punto que no se recorta (la cara: suele ser `[50, 25-35]`). Con imagen, la tarjeta va abajo; que sea corta (`cita`, `concepto`, `texto`).
   En vez de `commons`, lo más cómodo es `"catalogo": "<clave>"` (imagen ya comprobada en `docs/catalogo-imagenes.md`, con su autor y licencia).
-  `mov` (movimiento): `acercar` (por defecto), `alejar`, `izquierda`, `derecha`, `subir`, `bajar`, `detalle` (zoom fuerte al `foco`) o `quieta`. Alterna movimientos entre escenas seguidas.
+  `mov` (movimiento): `acercar` (por defecto), `alejar`, `izquierda`, `derecha`, `subir`, `bajar`, `detalle` (zoom fuerte al `foco`) o `quieta`; `paneo` / `paneo-inverso` recorre de lado a lado un cuadro ancho (batallas, asambleas, tratados). Alterna movimientos entre escenas seguidas.
 - `transicion` (escenas con `imagen` o `fondo`): `fundido` (por defecto), `barrido`, `cortinilla` (círculo), `zoom` o `corte` (seco, para golpes de efecto). No uses la misma tres veces seguidas.
 - `fondo: "liso"`: tapa el mapa con un fondo del tema y una rejilla tenue; la tarjeta va arriba (Short) o centrada y ancha (largo).
 
@@ -74,4 +74,6 @@ Tarjetas nuevas:
 - `titular`: `antetitulo, texto, destacar: [índices de palabras en color], ritmo` (frase enorme palabra a palabra, sin caja; para cambiar de ritmo sobre `fondo: "liso"`)
 
 Variedad mínima por Short: 3 tipos de escena, como mucho la mitad con mapa, 2 movimientos de imagen distintos y 2 transiciones distintas.
+- `fondo: "duo"` + `imagenes: [{…}, {…}]`: dos imágenes enfrentadas (arriba/abajo en Short, lado a lado en largo) con rótulo (`etiqueta`) y un «VS». Para personajes cara a cara (Maquiavelo contra Hobbes, Cánovas y Sagasta). Cada imagen admite `catalogo`, `commons`, `url` o `archivo`, `foco` y `tinte`.
+- `fondo: "mosaico"` + `imagenes` (3 a 6): rejilla que se va llenando, con `destacar` (índice que sale en oro). Para «los 6 que…», familias de ideas o una galería de reyes; deja sitio a una tarjeta debajo.
 - `fondo: "globo"`: globo terráqueo que gira de `globo.de` a `globo.a` (`[lon, lat]`), con `resalte` (códigos ISO-3) y `puntos` que laten. Ideal para abrir un tema internacional o para «¿dónde está…?»; la escena siguiente puede seguir con el mapa plano de la zona.

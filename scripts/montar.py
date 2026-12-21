@@ -50,12 +50,14 @@ def imagenes(g, c, pub):
     - "archivo": "x.jpg"            -> videos/<carpeta>/img/x.jpg
     El nombre en public/ es el de «archivo» o img<n>.jpg (n = índice de la escena), igual que en motor.jsx.
     """
-    import urllib.parse, urllib.request
+    import time, urllib.parse, urllib.request
     escenas = [(f"img{i}.jpg", e["imagen"], i) for i, e in enumerate(g["escenas"]) if e.get("imagen")]
     escenas = [(im.get("archivo") or n, im, i) for n, im, i in escenas]
     for i, e in enumerate(g["escenas"]):   # retratos en fila (tarjeta «retratos»)
         if (e.get("tarjeta") or {}).get("tipo") == "retratos":
             escenas += [(f"img{i}_{k}.jpg", p, f"{i}.{k}") for k, p in enumerate(e["tarjeta"].get("personas", []))]
+        if e.get("fondo") in ("duo", "mosaico"):   # varias imágenes a la vez
+            escenas += [(f"img{i}_m{k}.jpg", p, f"{i}.{k}") for k, p in enumerate(e.get("imagenes", []))]
     if not escenas:
         return
     (pub / "img").mkdir(parents=True, exist_ok=True)
@@ -112,8 +114,21 @@ def imagenes(g, c, pub):
             sh("cp", c / "img" / im["archivo"], destino)
             creditos.append(f"| {i} | {im['archivo']} | {im.get('autor', '?')} | {im.get('licencia', '?')} |")
             continue
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
-            bruto = r.read()
+        bruto = None
+        for intento in range(4):   # upload.wikimedia.org también responde 429 si se va deprisa
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+                    bruto = r.read()
+                break
+            except Exception as err:
+                print(f"AVISO imagen: descarga fallida de {url[:90]} ({err})", flush=True)
+                time.sleep(10 * (intento + 1) if "429" in str(err) else 2)
+        if bruto is None:
+            print(f"AVISO imagen: escena {i} sin imagen; va un fondo liso", flush=True)
+            sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x0b1a2a:s=1080x1920", "-frames:v", "1", destino)
+            creditos.pop()
+            continue
+        time.sleep(0.5)
         tmp = destino.with_suffix(".orig")
         tmp.write_bytes(bruto)
         # siempre a JPEG de como mucho 1920 px de lado (Remotion carga más rápido y evita formatos raros)

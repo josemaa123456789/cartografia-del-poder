@@ -445,10 +445,13 @@ function Escenario({t, e, i, b, id}) {
     const im = e.imagen;
     // Movimientos de cámara sobre la imagen: acercar (por defecto), alejar, izquierda, derecha, subir, bajar, detalle, quieta
     const MOV = {acercar: [[1.05, 1.18], [0, 0]], alejar: [[1.25, 1.05], [0, 0]], izquierda: [[1.18, 1.18], [4, 0]], derecha: [[1.18, 1.18], [-4, 0]],
-      subir: [[1.2, 1.2], [0, 4]], bajar: [[1.2, 1.2], [0, -4]], detalle: [[1.1, 1.6], [0, 0]], quieta: [[1.04, 1.04], [0, 0]]};
+      subir: [[1.2, 1.2], [0, 4]], bajar: [[1.2, 1.2], [0, -4]], detalle: [[1.1, 1.6], [0, 0]], quieta: [[1.04, 1.04], [0, 0]],
+      paneo: [[1.08, 1.12], [0, 0]], 'paneo-inverso': [[1.08, 1.12], [0, 0]]};
     const mov = MOV[im.mov] || MOV.acercar;
     const [z0, z1] = im.zoom || mov[0];
-    const [fx, fy] = im.foco || [50, 30];
+    let [fx, fy] = im.foco || [50, 30];
+    // «paneo»: recorre de lado a lado un cuadro ancho (batallas, asambleas) sin recortarlo a la fuerza
+    if (im.mov === 'paneo' || im.mov === 'paneo-inverso') fx = im.mov === 'paneo' ? 100 * Easing.inOut(Easing.sin)(u) : 100 - 100 * Easing.inOut(Easing.sin)(u);
     const der = im.deriva || mov[1];
     const ease = Easing.inOut(Easing.sin)(u);
     const dx = der[0] * ease, dy = der[1] * ease;
@@ -462,6 +465,45 @@ function Escenario({t, e, i, b, id}) {
         <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.oscuro}cc 0%, transparent 22%, transparent 48%, ${C.oscuro}f0 100%)`}} />
         <AbsoluteFill style={{boxShadow: `inset 0 0 ${width * 0.25}px ${C.oscuro}`}} />
         {im.credito && <div style={{position: 'absolute', right: 24, top: width > height ? 1030 : 150, fontSize: 20, color: '#ffffffaa', fontFamily: C.font, textShadow: '0 1px 4px #000'}}>{im.credito}</div>}
+      </AbsoluteFill>
+    );
+  }
+  // «duo»: dos imágenes enfrentadas (arriba/abajo en vertical, izquierda/derecha en horizontal) con su rótulo.
+  // «mosaico»: de 3 a 6 imágenes que aparecen una tras otra en rejilla. Campo «imagenes»: [{catalogo|commons|archivo, etiqueta, foco}]
+  if ((e.fondo === 'duo' || e.fondo === 'mosaico') && e.imagenes) {
+    const hz = width > height;
+    const ims = e.imagenes;
+    const n = ims.length;
+    const duo = e.fondo === 'duo';
+    const cols = duo ? (hz ? 2 : 1) : (hz ? Math.min(3, Math.ceil(n / 2)) : 2);
+    const filas = Math.ceil(n / cols);
+    const zona = duo ? {top: 0, h: height} : (hz ? {top: 140, h: height - 280} : {top: 170, h: 820});
+    const w = width / cols, h = zona.h / filas;
+    const paso = Math.min(0.6, Math.max(0.25, (b - e.s - 1) / Math.max(1, n)));
+    return (
+      <AbsoluteFill style={{...entrada(e.transicion, t, e.s, k, width), background: C.oscuro}}>
+        {ims.map((p, j) => {
+          const a = e.s + (duo ? j * 0.5 : j * paso);
+          const q = sube(t, a - 0.2, a + 0.3, Easing.out(Easing.cubic));
+          const x = (j % cols) * w, y = zona.top + Math.floor(j / cols) * h;
+          const zz = 1.04 + 0.08 * Math.min(1, Math.max(0, (t - a) / 6));
+          return (
+            <div key={j} style={{position: 'absolute', left: x, top: y, width: w, height: h, overflow: 'hidden', opacity: q,
+              transform: `translateY(${(1 - q) * 40}px)`, boxShadow: `inset 0 0 0 4px ${C.oscuro}`}}>
+              <Img src={staticFile(`${id}/img/img${i}_m${j}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover',
+                objectPosition: `50% ${(p.foco || [50, 25])[1]}%`, transform: `scale(${zz})`,
+                filter: p.tinte === 'color' ? 'saturate(0.85)' : 'grayscale(1) contrast(1.15)'}} />
+              <AbsoluteFill style={{background: `linear-gradient(180deg, transparent 55%, ${C.oscuro}e6 100%)`}} />
+              {p.etiqueta && <div style={{position: 'absolute', left: 0, right: 0, textAlign: 'center',
+                // en vertical el rótulo de abajo va arriba de su mitad: la parte baja la tapan los botones de Shorts
+                ...(duo && !hz && j === 1 ? {top: 90} : {bottom: duo ? (hz ? 60 : 90) : 18}),
+                fontFamily: C.titulo, fontWeight: C.pesoTitulo, fontSize: duo ? 64 : 38, color: j === e.destacar ? C.oro : C.texto,
+                textShadow: '0 3px 12px #000', textTransform: 'uppercase'}}>{p.etiqueta}</div>}
+            </div>);
+        })}
+        {duo && <div style={{position: 'absolute', left: hz ? width / 2 - 55 : width / 2 - 55, top: hz ? height / 2 - 55 : height / 2 - 55, width: 110, height: 110,
+          borderRadius: 55, background: C.rojo, color: '#fff', fontFamily: C.titulo, fontWeight: 900, fontSize: 48, display: 'flex',
+          alignItems: 'center', justifyContent: 'center', opacity: sube(t, e.s + 0.6, e.s + 0.9), boxShadow: '0 6px 30px #000a'}}>VS</div>}
       </AbsoluteFill>
     );
   }
@@ -504,7 +546,7 @@ function efectos(escenas) {
         ef.push(['whoosh', e.s - 0.45, 0.22]);
       prev = e.cam;
     }
-    if (e.imagen || e.fondo === 'liso' || e.fondo === 'globo') ef.push(['whoosh', e.s - 0.35, 0.18]);
+    if (e.imagen || ['liso', 'globo', 'duo', 'mosaico'].includes(e.fondo)) ef.push(['whoosh', e.s - 0.35, 0.18]);
     if (e.tarjeta) ef.push(['pop', e.s + 0.3, 0.28]);
   });
   return ef;
@@ -563,7 +605,7 @@ function Contenido({guion, palabras, id}) {
   return (
     <AbsoluteFill style={{background: C.fondo}}>
       <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
-      {escenas.map((e, i) => (e.imagen || e.fondo === 'liso') && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
+      {escenas.map((e, i) => (e.imagen || ['liso', 'duo', 'mosaico'].includes(e.fondo)) && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
       {escenas.map((e, i) => e.fondo === 'globo' && <Globo key={'g' + i} t={t} e={e} b={finDe(i, e.hasta || 0)} />)}
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={{...e, _id: id, _i: i}} b={finDe(i, e.tarjeta.hasta || 0)} />)}
