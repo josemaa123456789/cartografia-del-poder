@@ -4,7 +4,7 @@
     python3 scripts/catalogo_imagenes.py            # solo las entradas sin «elegida»
     python3 scripts/catalogo_imagenes.py --todas    # vuelve a comprobarlas todas
 
-Para cada entrada busca en Wikimedia Commons («commons» primero; si no, la consulta «buscar»), se queda
+Para cada entrada busca en Wikimedia Commons («commons» primero; luego la imagen principal del artículo «wiki»; si no, la consulta «buscar»), se queda
 con la primera imagen de licencia libre (dominio público, CC0, CC BY o CC BY-SA) de al menos 800 px y
 apunta archivo, autor, licencia y enlace en «elegida». Escribe docs/catalogo-imagenes.md (tabla) y
 docs/catalogo-imagenes.jpg (hoja de miniaturas para revisar de un vistazo).
@@ -22,12 +22,12 @@ API = "https://commons.wikimedia.org/w/api.php?"
 LIBRE = re.compile(r"public domain|^pd|cc0|cc[ -]by(?![ -]?(nc|nd))(-sa)?|cc[ -]by-sa", re.I)
 
 
-def api(**q):
+def api(base=API, **q):
     q.update(format="json", formatversion="2")
     time.sleep(1.2)   # Wikimedia limita a los bots: mejor despacio que con 429
     for k in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(API + urllib.parse.urlencode(q), headers=UA), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(base + urllib.parse.urlencode(q), headers=UA), timeout=60) as r:
                 return json.load(r)
         except Exception as e:
             espera = 15 * 2 ** k if "429" in str(e) else 3 * (k + 1)
@@ -36,7 +36,7 @@ def api(**q):
 
 
 NO = re.compile(r"\b(place|square|plaza|street|rue|avenue|avenida|calle|roundabout|statue|estatua|tomb|grave|tumba|plaque|placa|"
-                r"signature|firma|stamp|sello|coin|moneda|banknote|billete|logo|monument|monumento|bust of .* in|map of)\b", re.I)
+                r"signature|firma|stamp|sello|coin|moneda|banknote|billete|logo|monument|monumento|memorial|bust of .* in|map of|building|edificio|bridge|br(ü|ue)cke|puente|gymnasium|school|colegio|instituto|station|haltestelle|estación|airport|aeropuerto|street ?sign|ship|barco)\b", re.I)
 COMUNES = {"portrait", "photograph", "retrato", "fotografía", "painting", "copy", "museum", "museo", "the", "of", "de", "del", "la", "el"}
 
 
@@ -84,6 +84,21 @@ def elegir(e):
         for c in cand.values():
             if valida(c):
                 return c, []
+    # «wiki»: la imagen principal del artículo de Wikipedia (en inglés salvo «es:Título»); para personas es
+    # casi siempre el retrato canónico, mucho más fiable que buscar por palabras.
+    if e.get("wiki"):
+        lang, _, tit = e["wiki"].rpartition(":") if e["wiki"][:3] in ("es:", "en:", "fr:", "de:", "it:") else ("en", "", e["wiki"])
+        r = api(base=f"https://{lang or 'en'}.wikipedia.org/w/api.php?", action="query", titles=tit, redirects="1",
+                prop="pageimages", piprop="name", pilicense="free")
+        pags = r.get("query", {}).get("pages", [])
+        nombre = pags and pags[0].get("pageimage")
+        if nombre:
+            c = next(iter(info(["File:" + nombre]).values()), None)
+            if valida(c):
+                return c, []
+            print(f"  la imagen de Wikipedia ({nombre}) no vale: {c and c['licencia']}", flush=True)
+        else:
+            print(f"  Wikipedia «{e['wiki']}» sin imagen libre", flush=True)
     if not e.get("buscar"):
         return None, []
     claves = [sin_acentos(w) for w in (e.get("debe") or nucleo(e["buscar"]))]
@@ -120,7 +135,7 @@ def hoja(cat):
         f = ImageFont.load_default()
     for i, (k, c) in enumerate(items):
         x, y = (i % col) * w, (i // col) * h
-        url = re.sub(r"/(\d+)px-", "/300px-", c["url"]) if "/thumb/" in c["url"] else c["url"]
+        url = re.sub(r"/(\d+)px-", "/330px-", c["url"]) if "/thumb/" in c["url"] else c["url"]
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 im = Image.open(io.BytesIO(r.read())).convert("RGB")
