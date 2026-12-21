@@ -1,7 +1,7 @@
 // Plantilla común de Cartografía del Poder: mapa animado, tarjetas, subtítulos y cierre.
 // Cada vídeo define sus datos (cámara, etiquetas, capas, tarjetas) y reutiliza estas piezas.
 import React, {createContext, useContext} from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig, interpolate, spring, Easing} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig, interpolate, spring, Easing, staticFile, delayRender, continueRender} from 'remotion';
 import {geoMercator, geoPath, geoGraticule10} from 'd3-geo';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/600.css';
@@ -17,6 +17,22 @@ import '@fontsource/montserrat/600.css';
 import '@fontsource/montserrat/800.css';
 import '@fontsource/montserrat/900.css';
 import paises from '../public/paises.json';
+import planchas from '../public/relieve/planchas.json';
+import ccaa from '../public/espana-ccaa.json';
+
+// ---------- Relieve sombreado (scripts/relieve.py) ----------
+// Planchas en Web Mercator con transparencia (blanco = luz, negro = sombra, mar transparente).
+const PLANCHAS = [['mundo', 999, 120], ['europa', 70, 40], ['iberia', 22, 12]];   // [nombre, ancho máx., ancho de fundido]
+const cargadas = {};
+function precargar(nombre) {
+  if (cargadas[nombre]) return;
+  const h = delayRender('relieve ' + nombre);
+  const img = new Image();
+  img.onload = img.onerror = () => continueRender(h);
+  img.src = staticFile(planchas[nombre].archivo);
+  cargadas[nombre] = img;
+}
+export const REGIONES = {ccaa};
 
 // Caja de cada país (se calcula una vez) para dibujar solo los visibles en cada fotograma
 function caja(c, b = [180, 90, -180, -90]) {
@@ -109,8 +125,12 @@ function mezcla(a, b, k) {
  * lineas: [{pts, a, b, dibujo:[a,b]?, color?, ancho?, discontinua?, particulas?:{n, vel}}]
  * marcadores: [{p, a, b, tipo:'pulso'|'explosion', color?}]
  * atenuar: [[a, b, opacidad]]
+ * relieve: intensidad del relieve sombreado (0 = sin relieve; 0.5-0.9 recomendado)
+ * regiones: [{capa:'ccaa', a, b, valores:{id: color}}] coropleta por comunidades (colores ya calculados);
+ *   si Canarias queda fuera de cuadro se dibuja en un recuadro
  */
-export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = []}) => {
+export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcadores = [], atenuar = [], relieve = 0, regiones = []}) => {
+  const regs = Array.isArray(regiones) ? regiones : regiones ? [regiones] : [];
   const C = useTema();
   const {width: W, height: H} = useVideoConfig();
   const [lon, lat, ancho] = camara(cam, t);
@@ -146,6 +166,30 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
         return <path key={i} d={camino(f)} fill={k > 0 ? mezcla(C.tierra, r[2] || C.resalte, k) : C.tierra}
           stroke={k > 0.01 ? mezcla(C.borde, '#9cc3e8', k) : C.borde} strokeWidth={k > 0.01 ? 1.2 + k * 1.6 : 1} />;
       })}
+      {regs.map((rg, j) => {
+        const k = ventana(t, rg.a, rg.b, 0.6);
+        if (k <= 0) return null;
+        return <g key={'rg' + j}>{REGIONES[rg.capa || 'ccaa'].features.map((f, i) => {
+          const v = rg.valores[f.properties.id];
+          return <path key={i} d={camino(f)} fill={v ? mezcla(C.tierra, v, k) : C.tierra}
+            stroke={C.borde} strokeWidth={1.2} strokeOpacity={k} />;
+        })}</g>;
+      })}
+      {relieve > 0 && (() => {
+        const capas = [];
+        PLANCHAS.forEach(([n, max, fundido]) => {
+          const op = n === 'mundo' ? 1 : interpolate(ancho, [max - fundido, max], [1, 0], CL);
+          const [pl0, pb0, pl1, pb1] = planchas[n].lim;
+          if (op <= 0 || lo1 < pl0 || lo0 > pl1 || la1 < pb0 || la0 > pb1) return;
+          precargar(n);
+          const [x0, y0] = proy([pl0, pb1]); const [x1, y1] = proy([pl1, pb0]);
+          capas.push(<image key={n} href={staticFile(planchas[n].archivo)} x={x0} y={y0} width={x1 - x0} height={y1 - y0}
+            preserveAspectRatio="none" opacity={op} />);
+        });
+        return (
+          <g opacity={relieve}>{capas}</g>
+        );
+      })()}
       {lineas.map((l, i) => {
         const k = ventana(t, l.a, l.b, 0.4);
         if (k <= 0) return null;
@@ -203,6 +247,24 @@ export const Mapa = ({t, cam, resalte = {}, etiquetas = [], lineas = [], marcado
         );
       })}
       <rect width={W} height={H} fill="url(#vin)" />
+      {regs.length > 0 && (() => {
+        const can = REGIONES.ccaa.features.find((f) => f.properties.id === 'Canarias');
+        const [cx, cy] = proy([-15.6, 28.3]);
+        if (cx > -50 && cx < W + 50 && cy > -50 && cy < H + 50) return null;   // ya se ve en el mapa
+        const k = Math.max(...regs.map((rg) => ventana(t, rg.a, rg.b, 0.6)));
+        if (k <= 0) return null;
+        const hz = W > H;
+        const bw = hz ? 380 : 330, bh = hz ? 190 : 165, bx = hz ? 60 : 40, by = hz ? H - 360 : 300;
+        const p2 = geoMercator().fitExtent([[bx + 14, by + 14], [bx + bw - 14, by + bh - 14]], can);
+        const v = regs.map((rg) => rg.valores.Canarias).find(Boolean);
+        return (
+          <g opacity={k}>
+            <rect x={bx} y={by} width={bw} height={bh} rx={12} fill={C.mar} stroke={C.borde} strokeWidth={2} />
+            <path d={geoPath(p2)(can)} fill={v ? mezcla(C.tierra, v, k) : C.tierra} stroke={C.borde} strokeWidth={1.2} />
+            <text x={bx + bw - 14} y={by + bh - 14} textAnchor="end" fontFamily={C.font} fontSize={22} fontWeight={700} fill={C.gris}>CANARIAS</text>
+          </g>
+        );
+      })()}
       <rect width={W} height={H} fill={C.oscuro} opacity={oscuro} />
     </svg>
   );

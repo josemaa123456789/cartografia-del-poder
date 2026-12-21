@@ -13,6 +13,7 @@ import palabras from './palabras.json';
 import {Avatar, Banner} from './branding.jsx';
 import {OrmuzCerrado, DUR as DUR_OC} from './ormuz-cerrado.jsx';
 import {DemoLargo} from './demo-largo.jsx';
+import {DemoRelieve} from './demo-relieve.jsx';
 import {VideoGuion, duracion as durGuion} from './motor.jsx';
 import VIDEOS from './generado/index.js';
 
@@ -411,6 +412,8 @@ registerRoot(() => (
       width={W} height={H} defaultProps={{musica: true}} />
     <Composition id="OrmuzCerrado" component={OrmuzCerrado} defaultProps={{tema: "noche"}} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={W} height={H} />
     <Composition id="OrmuzHorizontal" component={OrmuzCerrado} durationInFrames={Math.round(DUR_OC * FPS)} fps={FPS} width={1920} height={1080} defaultProps={{tema: "brasa"}} />
+    <Composition id="DemoRelieve" component={DemoRelieve} durationInFrames={30} fps={FPS} width={1080} height={1920} defaultProps={{tema: 'noche', modo: 'relieve'}} />
+    <Composition id="DemoRelieveLargo" component={DemoRelieve} durationInFrames={30} fps={FPS} width={1920} height={1080} defaultProps={{tema: 'noche', modo: 'relieve'}} />
     <Composition id="DemoLargo" component={DemoLargo} durationInFrames={16 * FPS} fps={FPS} width={1920} height={1080} defaultProps={{tema: "glaciar"}} />
     {VIDEOS.map((v) => (
       <Composition key={v.id} id={`V-${v.id}`} component={VideoGuion} fps={FPS}

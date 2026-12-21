@@ -6,6 +6,8 @@
   "tema": "noche | brasa | radar | glaciar | papel",
   "musica": "archivo de musica/ (ver musica/README.md)",
   "cierre": "Créditos de la pantalla final (solo Short)",
+  "relieve": 0.7,
+  "sfx": true,
   "gancho": [{"txt": "TEXTO", "estilo": "pequeno | grande | alerta | oro", "a": 0.2}],
   "escenas": [{ ... }]
 }
@@ -25,6 +27,7 @@ Cada escena empieza cuando se narra su primera palabra. Campos de una escena:
 | `atenuar` | 0-0,6: oscurece el mapa (útil con tarjetas grandes) |
 | `hasta` | nº de escenas extra que se mantienen los elementos |
 | `capitulo`, `num` | solo largo: rótulo de capítulo |
+| `coropleta` | mapa por comunidades autónomas: `{"valores": {"Andalucía": 9.1, ...}, "color": "oro | rojo", "titulo": "...", "sufijo": " %", "fuente": "INE", "hasta": 0}`. Nombres exactos de `remotion/public/espana-ccaa.json` (Andalucía, Aragón, Principado de Asturias, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Extremadura, Navarra, Galicia, Illes Balears, La Rioja, Comunidad de Madrid, Melilla, Región de Murcia, País Vasco, Comunitat Valenciana). Si Canarias queda fuera de cuadro sale en un recuadro. Leyenda con mínimo y máximo automática. Usa `cam` de España (`[-3.7, 40, 14]`) y no pongas `atenuar` en esa escena. |
 
 Tarjetas (`tarjeta.tipo`):
 - `cifra`: `antetitulo, cifra, decimales, prefijo, sufijo, texto, nota, fuente` (cuenta animada)
@@ -40,3 +43,8 @@ Coordenadas: usa siempre valores reales (capitales, fronteras). Mapa base: Natur
 Penas de prisión y otras cifras con meses: no las pongas en `barras` con decimales («12,3» por «12 años y 3 meses» confunde). Usa `lista` o `cifra` con el texto «12 años y 3 meses».
 
 Primera escena de un Short: sin `etiquetas` (el gancho ocupa la parte alta de la pantalla y las tapa). Usa solo `marcadores` y `resalte`.
+
+Campos generales nuevos:
+- `relieve` (0-1, por defecto 0,7): relieve sombreado sobre la tierra (Terrain Tiles de AWS Open Data; `scripts/relieve.py` lo genera, el flujo de producción lo cachea). `0` lo quita.
+- `sfx` (por defecto `true`): efectos de sonido sintéticos (`scripts/sfx.py`): «whoosh» en los movimientos de cámara y «pop» al entrar una tarjeta. `false` los quita.
+- La música baja sola mientras habla la voz y sube un poco en las pausas.
