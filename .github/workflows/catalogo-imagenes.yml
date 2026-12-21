@@ -1,0 +1,38 @@
+name: Catálogo de imágenes
+
+# Comprueba en Wikimedia Commons las imágenes de docs/catalogo-imagenes.json (licencia libre y tamaño)
+# y sube docs/catalogo-imagenes.md y docs/catalogo-imagenes.jpg (hoja de miniaturas).
+on:
+  push:
+    paths:
+      - docs/catalogo-imagenes.json
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: "si = volver a comprobar también las que ya tienen imagen"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq fonts-dejavu-core > /dev/null && pip install -q pillow
+      - name: Comprobar el catálogo
+        run: python3 scripts/catalogo_imagenes.py ${{ inputs.todas == 'si' && '--todas' || '' }}
+        # el commit del propio bot no vuelve a lanzar el flujo (GITHUB_TOKEN no dispara workflows)
+      - name: Subir el resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/catalogo-imagenes.json docs/catalogo-imagenes.md docs/catalogo-imagenes.jpg
+          git commit -m "Catálogo de imágenes: comprobación" || exit 0
+          git pull --rebase --autostash -q && git push

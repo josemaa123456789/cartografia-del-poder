@@ -1,0 +1,223 @@
+{
+ "_nota": "Catálogo de imágenes de archivo. Cada entrada: «buscar» (consulta en Wikimedia Commons) y, si se conoce, «commons» (nombres exactos). El flujo «Catálogo de imágenes» (catalogo-imagenes.yml) lo comprueba y escribe docs/catalogo-imagenes.md con el archivo elegido, autor, licencia y una hoja de miniaturas.",
+ "imagenes": {
+  "maquiavelo": {
+   "buscar": "Santi di Tito Niccolò Machiavelli portrait",
+   "commons": [
+    "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+    "Santi di Tito - Niccolo Machiavelli's portrait headcrop.jpg"
+   ]
+  },
+  "hobbes": {
+   "buscar": "Thomas Hobbes portrait John Michael Wright"
+  },
+  "leviatan_frontispicio": {
+   "buscar": "Leviathan frontispiece Abraham Bosse 1651"
+  },
+  "locke": {
+   "buscar": "John Locke portrait Godfrey Kneller"
+  },
+  "montesquieu": {
+   "buscar": "Montesquieu portrait 1728"
+  },
+  "rousseau": {
+   "buscar": "Jean-Jacques Rousseau portrait Maurice Quentin de La Tour"
+  },
+  "weber": {
+   "buscar": "Max Weber 1918 photograph"
+  },
+  "tucidides": {
+   "buscar": "Thucydides bust Royal Ontario Museum"
+  },
+  "bentham": {
+   "buscar": "Jeremy Bentham portrait Henry William Pickersgill"
+  },
+  "panoptico": {
+   "buscar": "Panopticon Willey Reveley 1791 plan"
+  },
+  "gramsci": {
+   "buscar": "Antonio Gramsci 1922 photograph"
+  },
+  "thoreau": {
+   "buscar": "Henry David Thoreau daguerreotype 1856"
+  },
+  "condorcet": {
+   "buscar": "Marquis de Condorcet portrait"
+  },
+  "federalista": {
+   "buscar": "The Federalist 1788 title page"
+  },
+  "madison": {
+   "buscar": "James Madison portrait John Vanderlyn"
+  },
+  "hamilton": {
+   "buscar": "Alexander Hamilton portrait John Trumbull"
+  },
+  "marx": {
+   "buscar": "Karl Marx 1875 photograph John Mayall"
+  },
+  "tocqueville": {
+   "buscar": "Alexis de Tocqueville portrait Théodore Chassériau"
+  },
+  "platon": {
+   "buscar": "Plato Silanion Musei Capitolini"
+  },
+  "aristoteles": {
+   "buscar": "Aristotle bust Altemps"
+  },
+  "costa": {
+   "buscar": "Joaquín Costa retrato"
+  },
+  "fernando_catolico": {
+   "buscar": "Fernando II de Aragón retrato Museo del Prado",
+   "commons": [
+    "Fernando II de Aragón (Museo del Prado).jpg",
+    "Ferdinand of Aragon.jpg"
+   ]
+  },
+  "isabel_catolica": {
+   "buscar": "Isabel la Católica retrato Juan de Flandes"
+  },
+  "carlos_v": {
+   "buscar": "Carlos V Tiziano Mühlberg"
+  },
+  "felipe_ii": {
+   "buscar": "Felipe II Sofonisba Anguissola Prado"
+  },
+  "olivares": {
+   "buscar": "Conde-duque de Olivares Velázquez"
+  },
+  "godoy": {
+   "buscar": "Manuel Godoy Goya"
+  },
+  "espartero": {
+   "buscar": "Baldomero Espartero retrato"
+  },
+  "canovas": {
+   "buscar": "Antonio Cánovas del Castillo retrato"
+  },
+  "sagasta": {
+   "buscar": "Práxedes Mateo Sagasta retrato"
+  },
+  "campoamor": {
+   "buscar": "Clara Campoamor 1931"
+  },
+  "azana": {
+   "buscar": "Manuel Azaña fotografía"
+  },
+  "suarez": {
+   "buscar": "Adolfo Suárez 1977"
+  },
+  "capitulaciones_santa_fe": {
+   "buscar": "Capitulaciones de Santa Fe 1492 documento"
+  },
+  "constitucion_1812": {
+   "buscar": "Constitución de Cádiz 1812 portada"
+  },
+  "cortes_cadiz": {
+   "buscar": "Juramento de las Cortes de Cádiz José Casado del Alisal"
+  },
+  "constitucion_1978": {
+   "buscar": "Constitución española 1978 ejemplar"
+  },
+  "congreso_diputados": {
+   "buscar": "Palacio de las Cortes Madrid fachada"
+  },
+  "hemiciclo_congreso": {
+   "buscar": "Hemiciclo Congreso de los Diputados"
+  },
+  "rendicion_breda": {
+   "buscar": "La rendición de Breda Velázquez"
+  },
+  "fusilamientos": {
+   "buscar": "El 3 de mayo en Madrid Goya"
+  },
+  "tratado_munster": {
+   "buscar": "Ratification of the Treaty of Münster Gerard ter Borch"
+  },
+  "llivia": {
+   "buscar": "Llívia vista aérea"
+  },
+  "isla_faisanes": {
+   "buscar": "Isla de los Faisanes"
+  },
+  "gibraltar_peñon": {
+   "buscar": "Rock of Gibraltar from La Línea"
+  },
+  "utrecht_tratado": {
+   "buscar": "Treaty of Utrecht 1713 document"
+  },
+  "richelieu": {
+   "buscar": "Cardinal Richelieu Philippe de Champaigne triple portrait"
+  },
+  "metternich": {
+   "buscar": "Klemens von Metternich Thomas Lawrence"
+  },
+  "congreso_viena": {
+   "buscar": "Congress of Vienna Jean-Baptiste Isabey"
+  },
+  "bismarck": {
+   "buscar": "Otto von Bismarck 1890 photograph"
+  },
+  "lincoln": {
+   "buscar": "Abraham Lincoln November 1863 Alexander Gardner"
+  },
+  "churchill": {
+   "buscar": "Winston Churchill 1941 photograph Yousuf Karsh"
+  },
+  "de_gaulle": {
+   "buscar": "Charles de Gaulle 1942 photograph"
+  },
+  "adenauer": {
+   "buscar": "Konrad Adenauer 1952 photograph"
+  },
+  "bolivar": {
+   "buscar": "Simón Bolívar retrato José Gil de Castro"
+  },
+  "ataturk": {
+   "buscar": "Mustafa Kemal Atatürk 1930 portrait"
+  },
+  "mandela": {
+   "buscar": "Nelson Mandela 1994 photograph"
+  },
+  "gorbachov": {
+   "buscar": "Mikhail Gorbachev 1987 photograph"
+  },
+  "monnet": {
+   "buscar": "Jean Monnet photograph"
+  },
+  "schuman": {
+   "buscar": "Robert Schuman photograph"
+  },
+  "gerrymander": {
+   "buscar": "The Gerry-Mander 1812 Boston Gazette cartoon",
+   "commons": [
+    "The Gerry-Mander Edit.png"
+   ]
+  },
+  "declaracion_independencia": {
+   "buscar": "United States Declaration of Independence engrossed copy"
+  },
+  "gettysburg": {
+   "buscar": "Gettysburg Address Bliss copy"
+  },
+  "carta_magna": {
+   "buscar": "Magna Carta British Library Cotton"
+  },
+  "versalles": {
+   "buscar": "Signing of the Treaty of Versailles William Orpen"
+  },
+  "yalta": {
+   "buscar": "Yalta Conference 1945 Churchill Roosevelt Stalin"
+  },
+  "onu_asamblea": {
+   "buscar": "United Nations General Assembly hall"
+  },
+  "muro_berlin": {
+   "buscar": "Berlin Wall 1989 Brandenburg Gate"
+  },
+  "parlamento_europeo": {
+   "buscar": "European Parliament Strasbourg hemicycle"
+  }
+ }
+}

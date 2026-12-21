@@ -56,8 +56,23 @@ def imagenes(g, c, pub):
         return
     (pub / "img").mkdir(parents=True, exist_ok=True)
     creditos = ["# Imágenes de archivo", "", "| Escena | Imagen | Autor | Licencia |", "|---|---|---|---|"]
+    catalogo = {}
+    ruta_cat = RAIZ / "docs" / "catalogo-imagenes.json"
+    if ruta_cat.exists():
+        catalogo = json.loads(ruta_cat.read_text(encoding="utf-8")).get("imagenes", {})
     for i, im in escenas:
         destino = pub / "img" / (im.get("archivo") or f"img{i}.jpg")
+        if im.get("catalogo"):   # imagen ya comprobada en docs/catalogo-imagenes.json
+            e = catalogo.get(im["catalogo"], {})
+            if e.get("elegida"):
+                c = e["elegida"]
+                im = {**im, "url": c["url"], "autor": c["autor"], "licencia": c["licencia"]}
+            else:
+                im = {**im, "commons": e.get("commons") or [], "buscar": e.get("buscar")}
+                if not im["commons"]:
+                    print(f"AVISO imagen: «{im['catalogo']}» no está comprobada en el catálogo; va un fondo liso", flush=True)
+                    sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=0x0b1a2a:s=1080x1920", "-frames:v", "1", destino)
+                    continue
         if im.get("commons"):
             # «commons» puede ser un nombre o una lista de alternativas (se usa la primera que exista)
             pag, titulo = {}, None
