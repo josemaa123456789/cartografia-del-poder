@@ -1,0 +1,155 @@
+{
+ "formato": "short",
+ "tema": "radar",
+ "musica": "Patrick_Patrikios_-_Lights.mp3",
+ "cierre": "Datos: Tribunal Supremo, Poder Judicial; La Región, El Progreso, Deia · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "DE 2 AÑOS A 1 MES",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "INDULTO AL EXFISCAL",
+   "estilo": "oro",
+   "a": 0.7
+  },
+  {
+   "txt": "GARCÍA ORTIZ",
+   "estilo": "pequeno",
+   "a": 1.6
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "De dos años de inhabilitación a un mes. El Gobierno ha indultado hoy en parte al exfiscal general Álvaro García Ortiz.",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ],
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Inhabilitación que le queda",
+    "cifra": 1,
+    "sufijo": " mes",
+    "texto": "de los 24 meses de la condena · indulto del 21/12/2026",
+    "fuente": "La Región; El Progreso"
+   }
+  },
+  {
+   "texto": "El Supremo lo condenó por revelación de datos reservados: dos años de inhabilitación, siete mil doscientos euros de multa y diez mil de indemnización.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4,
+   "tarjeta": {
+    "tipo": "lista",
+    "titulo": "La condena del Supremo",
+    "items": [
+     "2 años de inhabilitación especial",
+     "7.200 € de multa",
+     "10.000 € de indemnización a González Amador"
+    ],
+    "fuente": "Poder Judicial; Noticias Jurídicas"
+   }
+  },
+  {
+   "texto": "La multa no se perdona. Y el mes que le queda empieza a contar cuando se publique en el Boletín Oficial del Estado.",
+   "cam": [
+    -3.7,
+    40.0,
+    14
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "atenuar": 0.4
+  },
+  {
+   "texto": "En junio, el Supremo informó en contra: no veía razones de justicia, equidad ni utilidad pública. La Fiscalía, en cambio, apoyaba un indulto parcial.",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "tarjeta": {
+    "tipo": "cronologia",
+    "titulo": "Del juicio al indulto",
+    "filas": [
+     [
+      "NOV 2025",
+      "Condena del Supremo"
+     ],
+     [
+      "MAY 2026",
+      "La Fiscalía, a favor del indulto parcial"
+     ],
+     [
+      "JUN 2026",
+      "El Supremo, en contra"
+     ],
+     [
+      "21 DIC 2026",
+      "Indulto parcial"
+     ]
+    ],
+    "fuente": "Poder Judicial; El Español; Deia"
+   }
+  },
+  {
+   "texto": "Llega dos días antes de que se constituyan las nuevas Cortes. ¿Te parece justo el indulto?",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   }
+  },
+  {
+   "texto": "Porque, al final, de dos años de inhabilitación le queda un mes.",
+   "cam": [
+    -3.69,
+    40.42,
+    4
+   ],
+   "resalte": {
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.69,
+      40.42
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}
