@@ -35,7 +35,7 @@ Generado por `scripts/catalogo_imagenes.py` (flujo «Catálogo de imágenes»). 
 | canovas | [Retrato-de-Antonio-Canovas-del-Castillo-(cropped).jpg](https://commons.wikimedia.org/wiki/File:Retrato-de-Antonio-Canovas-del-Castillo-(cropped).jpg) | Unknown authorUnknown author | CC BY 4.0 | 1437×1745 | Antonio Cánovas del Castillo (Fecha desconocida) - Debas, Fernando, 1842-1914.jpg, Retrato-de-Antonio-Canovas-del-Castillo-Coleccion-del-Ateneo-de-Madrid-(cropped).jpg, Antonio Cánovas del Castillo (Museo del Prado).jpg |
 | sagasta | [Práxedes Mateo Sagasta por Christian Franzen (edit).jpg](https://commons.wikimedia.org/wiki/File:Pr%C3%A1xedes_Mateo_Sagasta_por_Christian_Franzen_(edit).jpg) | Photo: Christian Franzen | Public domain | 1244×1659 |  |
 | campoamor | [Clara Campoamor-2.jpg](https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg) | Virgilio Muro (1891-1967) | Public domain | 877×1339 | Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo1.jpg, Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo3.jpg, Clara Campoamor Rodríguez.jpg |
-| azana | [Alcalá de Henares (ca. 1889) Esteban, Gregorio y Manuel Azaña en la fuente del Juncal.png](https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(ca._1889)_Esteban,_Gregorio_y_Manuel_Aza%C3%B1a_en_la_fuente_del_Juncal.png) | Unknown authorUnknown author | Public domain | 720×937 | Manuel Azaña.JPG |
+| azana | [Familia Azaña (c. 1886) Esteban Azaña, Gregorio Azaña, Félix Díaz-Gallo, Josefina Díaz-Gallo con Carlos Azaña en brazos y Manuel Azaña.png](https://commons.wikimedia.org/wiki/File:Familia_Aza%C3%B1a_(c._1886)_Esteban_Aza%C3%B1a,_Gregorio_Aza%C3%B1a,_F%C3%A9lix_D%C3%ADaz-Gallo,_Josefina_D%C3%ADaz-Gallo_con_Carlos_Aza%C3%B1a_en_brazos_y_Manuel_Aza%C3%B1a.png) | Unknown authorUnknown author | Public domain | 1960×2473 |  |
 | suarez | [President Jimmy Carter with Prime Minister of Spain, Adolfo Suarez.tif](https://commons.wikimedia.org/wiki/File:President_Jimmy_Carter_with_Prime_Minister_of_Spain,_Adolfo_Suarez.tif) | Thomas J. O'Halloran | Public domain | 3657×5261 | President Jimmy Carter with Prime Minister of Spain, Adolfo Suarez.jpg, Spaanse verkiezingen president Adolfo Suarez deelt handtekeningen uit, achter h, Bestanddeelnr 929-2261.jpg, Bezoek Spaanse premier Suarez minister van Buitenlandse Zaken, Oreja Aquirre, Bestanddeelnr 929-3263.jpg |
 | capitulaciones_santa_fe | [Capitulacionsori.jpg](https://commons.wikimedia.org/wiki/File:Capitulacionsori.jpg) | XpoferenS | Public domain | 1600×1017 | Capitulaciones de Santa Fe, Juan Manuel Núñez Báñez.jpg, Capitulaciones de Santa Fe, Archivo General de Indias.jpg |
 | constitucion_1812 | [Constitucion Cadiz 1812.png](https://commons.wikimedia.org/wiki/File:Constitucion_Cadiz_1812.png) | Cortes de Cádiz | Public domain | 597×988 |  |
@@ -92,8 +92,8 @@ Detalles de la fachada de la iglesia del convento de San Esteban, | CC BY 2.0 | 
 | ortega | — | — | — | — | sin imagen libre de 800 px o más |
 | arendt | [Hannah Arendt auf dem 1. Kulturkritikerkongress, Barbara Niggl Radloff, FM-2019-1-5-9-16 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg) | Barbara Niggl Radloff | CC BY-SA 4.0 | 1323×1740 |  |
 | schmitt | [1929 report on Carl Schmitt.jpg](https://commons.wikimedia.org/wiki/File:1929_report_on_Carl_Schmitt.jpg) | ABC | Public domain | 887×1501 |  |
-| sun_tzu | — | — | — | — | sin imagen libre de 800 px o más |
-| confucio | — | — | — | — | sin imagen libre de 800 px o más |
+| sun_tzu | [Enchoen27n3200.jpg](https://commons.wikimedia.org/wiki/File:Enchoen27n3200.jpg) | 663highland | CC BY 2.5 | 681×1024 |  |
+| confucio | [Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg](https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg) | Unknown authorUnknown author | Public domain | 2532×2622 | Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg, Portrait of Confucius by Michinobu Kano.jpg, Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044361055).jpg |
 | ciceron | [Bust of Cicero (1st-cent. BC) - Palazzo Nuovo - Musei Capitolini - Rome 2016.jpg](https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg) | José Luiz | CC BY-SA 4.0 | 3456×5184 |  |
 | agustin | [Saint Augustine by Philippe de Champaigne.jpg](https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg) | Philippe de Champaigne | Public domain | 3135×4000 |  |
 | tomas_aquino | [St-thomas-aquinasFXD.jpg](https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg) | Carlo Crivelli | Public domain | 4004×6000 |  |
@@ -104,7 +104,7 @@ Detalles de la fachada de la iglesia del convento de San Esteban, | CC BY 2.0 | 
 | mahan | [Alfred Thayer Mahan.jpeg](https://commons.wikimedia.org/wiki/File:Alfred_Thayer_Mahan.jpeg) | desconocido | Public domain | 800×1159 |  |
 | keynes | [John Maynard Keynes (1929).jpg](https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg) | Unknown, dedicated to Bettmann Archive | Public domain | 749×999 |  |
 | smith | [Adam Smith The Muir portrait.jpg](https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg) | Unknown authorUnknown author | Public domain | 1893×2307 |  |
-| hayek | — | — | — | — | sin imagen libre de 800 px o más |
+| hayek | [Friedrich August Hayek 03 Upscaled Colorized.png](https://commons.wikimedia.org/wiki/File:Friedrich_August_Hayek_03_Upscaled_Colorized.png) | Vladimír Krupa 81 | CC0 | 2560×3200 | Friedrich August Hayek 01 Upscaled Colorized.png, Friedrich-von-Hayek-Straße Freiburg.jpg, Neustifter Friedhof - Friedrich August Hayek (cropped).jpg |
 | wollstonecraft | [Mary Wollstonecraft Portrait.jpg](https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg) | John Opie | Public domain | 1634×1970 |  |
 | pericles | [Pericles Pio-Clementino Inv269 n2.jpg](https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269_n2.jpg) | Copy of Kresilas | Public domain | 1300×1970 |  |
 | julio_cesar | [Retrato de Julio César (26724093101) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg) | Ángel M. Felicísimo from Mérida, España | Public domain | 1752×2379 |  |
@@ -119,10 +119,10 @@ Detalles de la fachada de la iglesia del convento de San Esteban, | CC BY 2.0 | 
 | castelar | [Emilio Castelar Ripoll 1901 Joaquín Sorolla y Bastida.jpg](https://commons.wikimedia.org/wiki/File:Emilio_Castelar_Ripoll_1901_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg) | Joaquín Sorolla | Public domain | 1910×2598 |  |
 | pi_margall | [Retrato de Francisco Pi y Margall (1869).jpg](https://commons.wikimedia.org/wiki/File:Retrato_de_Francisco_Pi_y_Margall_(1869).jpg) | Biblioteca Nacional de España | CC BY 4.0 | 613×920 |  |
 | maura | [Antonio Maura, de Kaulak.jpg](https://commons.wikimedia.org/wiki/File:Antonio_Maura,_de_Kaulak.jpg) | Kaulak | Public domain | 682×1168 |  |
-| canalejas | — | — | — | — | sin imagen libre de 800 px o más |
+| canalejas | [José Canalejas (cropped).png](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Canalejas_(cropped).png) | Bain News Service, publisher | Public domain | 1104×1656 |  |
 | primo_rivera | [Miguel Primo de Rivera, Kaulak (cropped).jpg](https://commons.wikimedia.org/wiki/File:Miguel_Primo_de_Rivera,_Kaulak_(cropped).jpg) | Kaulak | CC0 | 659×871 |  |
 | alcala_zamora | [Retrato oficial de Niceto Alcalá-Zamora.png](https://commons.wikimedia.org/wiki/File:Retrato_oficial_de_Niceto_Alcal%C3%A1-Zamora.png) | Unknown authorUnknown author | Public domain | 2251×3268 |  |
-| victoria_kent | — | — | — | — | sin imagen libre de 800 px o más |
+| victoria_kent | [Málaga Hace Historia, Victoria Kent 02.jpg](https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Hace_Historia,_Victoria_Kent_02.jpg) | Daniel Capilla | CC BY-SA 4.0 | 4000×3000 | VictoriaKent1931DGP.jpg, Málaga Hace Historia, Victoria Kent 01.jpg, Aquí trabajó Victoria Kent (cropped).JPG |
 | jovellanos | [Francisco de Goya y Lucientes - Gaspar Melchor de Jovellanos.jpg](https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg) | Unknown authorUnknown author | Public domain | 1939×3051 |  |
 | floridablanca | [Pompeo Girolamo Batoni - Don José Moñino y Redondo, Conde de Floridablanca - 1974.386 - Art Institute of Chicago.jpg](https://commons.wikimedia.org/wiki/File:Pompeo_Girolamo_Batoni_-_Don_Jos%C3%A9_Mo%C3%B1ino_y_Redondo,_Conde_de_Floridablanca_-_1974.386_-_Art_Institute_of_Chicago.jpg) | Pompeo Batoni | Public domain | 2171×3000 |  |
 | ensenada | [Zenon de Somodevilla y Bengoechea, Marquis de Ensenada (ca. 1750) - Jacopo Amigoni (Museo El Prado).jpg](https://commons.wikimedia.org/wiki/File:Zenon_de_Somodevilla_y_Bengoechea,_Marquis_de_Ensenada_(ca._1750)_-_Jacopo_Amigoni_(Museo_El_Prado).jpg) | Jacopo Amigoni | Public domain | 2281×2717 |  |
@@ -131,7 +131,7 @@ Detalles de la fachada de la iglesia del convento de San Esteban, | CC BY 2.0 | 
 | cortes_hernan | [Retrato de Hernán Cortés.jpg](https://commons.wikimedia.org/wiki/File:Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg) | Unknown artistUnknown artist | Public domain | 788×928 |  |
 | las_casas | [Fray Bartolomé de las Casas.jpg](https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg) | anonymous / Unidentified painter | Public domain | 1280×1733 |  |
 | nebrija | [Antonio de Nebrija (1892).jpg](https://commons.wikimedia.org/wiki/File:Antonio_de_Nebrija_(1892).jpg) | Reproducción del grabado de Brieva publicado por la Calcografía nacional. | Public domain | 757×1056 |  |
-| tordesillas | — | — | — | — | sin imagen libre de 800 px o más |
+| tordesillas | [Spaintordesillacasasdeltratado01.jpg](https://commons.wikimedia.org/wiki/File:Spaintordesillacasasdeltratado01.jpg) | Daniel Di Palma | CC BY-SA 4.0 | 968×726 |  |
 | armada | [Armadaroute.jpg](https://commons.wikimedia.org/wiki/File:Armadaroute.jpg) | Robert Adams, Augustine Ryther | Public domain | 1330×918 |  |
 | lepanto | [Laureys a Castro - The Battle of Lepanto.jpeg](https://commons.wikimedia.org/wiki/File:Laureys_a_Castro_-_The_Battle_of_Lepanto.jpeg) | Laureys a Castro | Public domain | 2481×1529 |  |
 | trafalgar | [The Battle of Trafalgar by William Clarkson Stanfield.jpg](https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg) | Clarkson Frederick Stanfield | Public domain | 5317×3048 |  |
@@ -165,21 +165,20 @@ Feel free to use my photos, but please mention me as the author and send me | CC
 | acropolis | [1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg) | Giles Laurent | CC BY-SA 4.0 | 8640×5760 |  |
 | muralla_china | [The Great Wall of China at Jinshanling-edit.jpg](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg) | Severin.stalder | CC BY-SA 3.0 | 4288×2848 |  |
 | canal_suez | [Iss016e019375.jpg](https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg) | NASA | Public domain | 2000×3032 |  |
-| canal_panama | — | — | — | — | sin imagen libre de 800 px o más |
+| canal_panama | [Vessels locking into the Panama Canal.jpg](https://commons.wikimedia.org/wiki/File:Vessels_locking_into_the_Panama_Canal.jpg) | Paul Harrison | CC BY-SA 4.0 | 3000×2000 |  |
 | estrecho_ormuz | [Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg](https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg) | MODIS Land Rapid Response Team, NASA GSFC | Public domain | 2320×1860 |  |
 | estrecho_gibraltar | [STS059-238-074 Strait of Gibraltar.jpg](https://commons.wikimedia.org/wiki/File:STS059-238-074_Strait_of_Gibraltar.jpg) | NASA | Public domain | 5275×5222 |  |
-| bosforo | — | — | — | — | sin imagen libre de 800 px o más |
-| malaca | [Strait of Malacca highlighted.png](https://commons.wikimedia.org/wiki/File:Strait_of_Malacca_highlighted.png) | Derives from png uploaded by User:Wolrd blank map | CC BY-SA 3.0 | 850×850 |  |
-| tratado_roma | — | — | — | — | sin imagen libre de 800 px o más |
+| bosforo | [Istanbul and Bosporus big.jpg](https://commons.wikimedia.org/wiki/File:Istanbul_and_Bosporus_big.jpg) | Astronaut photograph ISS008-E-21752 | Public domain | 1000×1163 |  |
+| tratado_roma | [Римський договір.jpg](https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80.jpg) | Рома | CC0 | 800×519 |  |
 | otan_sede | [Brussels NATO Headquarters 02.jpg](https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters_02.jpg) | Ad Meskens
 You are free to use this picture for any purpose as long as you credit its author, Ad Meskens.
 Example:  © Ad | CC BY-SA 4.0 | 3360×3426 |  |
-| consejo_seguridad | — | — | — | — | sin imagen libre de 800 px o más |
-| reichstag | — | — | — | — | sin imagen libre de 800 px o más |
+| consejo_seguridad | [UN Security Council Nov 16 2023.jpg](https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg) | Wikiweeki | CC BY 4.0 | 4000×2556 | UN Security Council 2007-04-03.JPG, Radosław Sikorski at the UN Security Council emergency meeting during 2025 UNGA.jpg, Radosław Sikorski at the UN Security Council, during the opening of 79th UNGA (3).jpg |
+| reichstag | [Reichstagsgebäude von Westen.jpg](https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg) | Jörg Braukmann | CC BY-SA 4.0 | 8483×5000 |  |
 | westminster | [Palace of Westminster as seen from Westminster Bridge.jpg](https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg) | ThatsTheBoss | CC0 | 4032×3024 |  |
 | capitolio | [US Capitol east side.JPG](https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG) | Martin Falbisoner | CC BY-SA 3.0 | 4515×2397 |  |
 | kremlin | [Moscow Kremlin (8281675670).jpg](https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg) | Pavel Kazachkov from Moscow, Russia | CC BY 2.0 | 2961×1986 |  |
 | ciudad_prohibida | [The Forbidden City - View from Coal Hill.jpg](https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg) | Pixelflake | CC BY-SA 3.0 | 4092×2046 |  |
 | tierra_noche | — | — | — | — | sin imagen libre de 800 px o más |
 | canica_azul | [The Blue Marble, AS17-148-22727.jpg](https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg) | Harrison Schmitt / Apollo 17 | Public domain | 6750×6750 |  |
-| corona_castilla | — | — | — | — | sin imagen libre de 800 px o más |
+| corona_castilla | [María de Molina presenta a su hijo a las Cortes de Valladolid 1863 Antonio Gisbert Pérez.JPG](https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_de_Molina_presenta_a_su_hijo_a_las_Cortes_de_Valladolid_1863_Antonio_Gisbert_P%C3%A9rez.JPG) | Antonio Gisbert | Public domain | 3508×2912 |  |
