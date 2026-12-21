@@ -48,12 +48,16 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Dom 20 · Short · tema del día (titulares.py) o de la reserva
 - Reserva (14/12): Largo «¿Por qué Ceuta y Melilla son España?» (evergreen, para un viernes) · Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
-## Semana 52 · propuestas del 21/12 (`investigacion/2026-S52-tendencias.md`)
+## Semana 52 (planificado · `investigacion/2026-S52.md` · tendencias en `2026-S52-tendencias.md`)
 
-- Mar 22 · Short · Te toca el GORDO: Hacienda se queda 72.000 € de tu décimo (el día del sorteo)
-- Mié 23 · Short · PP y Vox toman el CONGRESO: así se reparten los 9 puestos de la Mesa (sesión constitutiva)
-- **Largo de la semana · ORMUZ vuelve a arder: la «nueva fase» de Irán y por qué te afecta** (el viernes 25 es Navidad: adelantar o pasar al sábado 26; se puede reaprovechar el guion de «Los 7 estrechos del petróleo»)
-- Reserva S52: Short el mapa del hackeo de diciembre (de Redsys a Singapur) · Short las bajas laborales en máximos (+11 %, INE)
+- Lun 21 · Short · Indulto al ex fiscal general: de 2 años a 1 mes
+- Mar 22 · Short · Lotería: cuánto se queda Hacienda del Gordo (y dónde cayó)
+- Mié 23 · Short · La Mesa del Congreso, después de la votación
+- Jue 24 · Short · Alquiler: el 54 % de los contratos supera el tope en Cataluña (IDRA)
+- Vie 25 · Short · Bajas laborales: casi 10.000 M€ en seis meses
+- **Vie 25 → Sáb 26 · Largo · Ormuz vuelve a arder: qué le pasa a España** (Navidad: se publica el sábado 26)
+- Sáb 26 y Dom 27 · Short · tema del día (titulares.py) o reserva
+- Reserva S52: Largo «¿Por qué Ceuta y Melilla son España?» · Short mapa del hackeo de diciembre · Short Almaraz y el riesgo de apagón (REE) · Short planeadora de Burela y narcotráfico gallego · Short Malaca (guion listo)
 
 ## Catálogo de temas que no caducan (ideas)
 
