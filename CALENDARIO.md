@@ -23,7 +23,8 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 18/12/2026 | 2026-12-bce-tipos | Short | Tercera subida del BCE: tipos al 2,75 % | brasa | programado 14:00: https://youtu.be/zxjAbtAiukI |
 | 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | público (19/12): https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
 | 19/12/2026 | 2026-12-hipotecas-octubre | Short | Hipotecas: un 19,6 % menos en octubre | noche | programado 14:00: https://youtu.be/2E5bfJ9GIaA |
-| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
+| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | público: https://youtu.be/N_pVCpabaTY (1.ª versión fwKRftOXgUg, privada: «García» mal locutado) |
+| 21/12/2026 | 2026-12-indulto-fiscal | Short | Indulto al exfiscal general: de 2 años a 1 mes | radar | programado 14:00: https://youtu.be/x37M-o19Has (1.ª versión MEhylq2vOWk, privada: «indultado» mal locutado y subtítulo final pegado) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
