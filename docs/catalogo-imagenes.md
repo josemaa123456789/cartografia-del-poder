@@ -5,75 +5,72 @@ Generado por `scripts/catalogo_imagenes.py` (flujo «Catálogo de imágenes»). 
 | Clave | Archivo | Autor | Licencia | Tamaño | Alternativas |
 |---|---|---|---|---|---|
 | maquiavelo | [Portrait of Niccolò Machiavelli by Santi di Tito.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg) | Santi di Tito | Public domain | 1244×1600 |  |
-| hobbes | — | — | — | — | sin imagen libre de 800 px o más |
+| hobbes | [Thomas Hobbes by John Michael Wright (2).jpg](https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(2).jpg) | John Michael Wright | Public domain | 2400×2900 | Thomas Hobbes by John Michael Wright (colour) (3x4 cropped).jpg, Thomas Hobbes by John Michael Wright (colour).jpg, Thomas Hobbes (portrait).jpg |
 | leviatan_frontispicio | [Leviathan frontispiece cropped British Library.jpg](https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg) | Abraham Bosse | CC0 | 1930×3078 | Leviathan frontispiece cropped British Museum.jpg, Leviathan frontispiece.jpg, Leviathan - Hobbes' Leviathan (1651), title page - BL.jpg |
 | locke | — | — | — | — | sin imagen libre de 800 px o más |
-| montesquieu | — | — | — | — | sin imagen libre de 800 px o más |
+| montesquieu | [Montesquieu - Versailles MV 2976.png](https://commons.wikimedia.org/wiki/File:Montesquieu_-_Versailles_MV_2976.png) | After Jacques-Antoine Dassier | Public domain | 1234×1480 | Montesquieu 1.png |
 | rousseau | [Jean-Jacques Rousseau (painted portrait).jpg](https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg) | Maurice Quentin de La Tour | Public domain | 1448×2016 | Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - WGA12360.jpg, Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg, Maurice Quentin de La Tour - Portrait de Jean-Jacques Rousseau (1712-1778), écrivain et philosophe - P210 - Musée Carnavalet.jpg |
 | weber | — | — | — | — | sin imagen libre de 800 px o más |
-| tucidides | — | — | — | — | sin imagen libre de 800 px o más |
-| bentham | — | — | — | — | sin imagen libre de 800 px o más |
+| tucidides | [Thucydides-bust-cutout ROM.jpg](https://commons.wikimedia.org/wiki/File:Thucydides-bust-cutout_ROM.jpg) | desconocido | Public domain | 998×1735 |  |
+| bentham | [Jeremy Bentham by Henry William Pickersgill.jpg](https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill.jpg) | Henry William Pickersgill | Public domain | 2400×3546 | Jeremy Bentham by Thomas Frye.jpg, Jeremy Bentham by Henry William Pickersgill crop.jpg, Jeremy Bentham by Henry William Pickersgill (cropped).jpg |
 | panoptico | [Plan of Jeremy Bentham's panopticon prison, drawn by Willey Reveley in 1791.jpg](https://commons.wikimedia.org/wiki/File:Plan_of_Jeremy_Bentham%27s_panopticon_prison,_drawn_by_Willey_Reveley_in_1791.jpg) | Plinio the elder | CC BY-SA 4.0 | 1920×2116 | Reveley Plan of Houses of Inspection c. 1791.png |
 | gramsci | — | — | — | — | sin imagen libre de 800 px o más |
 | thoreau | — | — | — | — | sin imagen libre de 800 px o más |
-| condorcet | — | — | — | — | sin imagen libre de 800 px o más |
-| federalista | — | — | — | — | sin imagen libre de 800 px o más |
-| madison | — | — | — | — | sin imagen libre de 800 px o más |
+| condorcet | [Anonymous - Portrait de Marie Jean Antoine Nicolas de Caritat, marquis de Condorcet (1743-1794), philosophe, mathématicien et homme politique. - P1668 - Musée Carnavalet.jpg](https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_Marie_Jean_Antoine_Nicolas_de_Caritat,_marquis_de_Condorcet_(1743-1794),_philosophe,_math%C3%A9maticien_et_homme_politique._-_P1668_-_Mus%C3%A9e_Carnavalet.jpg) | anonymous | Public domain | 2222×3000 | Portrait du Marquis de Condorcet, 1786, 1846.png, Marie-Jean-Antoine-Nicolas de Caritat, marquis de Condorcet MET SF2003 492 1.jpg, Portrait of M.-J.-A.-N. de Coritat, Marquis de Condorcet MET DP805436.jpg |
+| federalista | [The Federalist (1st ed, 1788, vol I, title page).jpg](https://commons.wikimedia.org/wiki/File:The_Federalist_(1st_ed,_1788,_vol_I,_title_page).jpg) | Publius (pseudonym) [Alexander Hamilton, John Jay, James Madison]. | Public domain | 600×972 | Federalist-1788.jpg, The Federalist (1788).jpg, The Federalist (2nd ed, 1802, vol I title page).jpg |
+| madison | [MADISON, James-President (BEP engraved portrait).jpg](https://commons.wikimedia.org/wiki/File:MADISON,_James-President_(BEP_engraved_portrait).jpg) | The Bureau of Engraving and Printing | Public domain | 7272×8468 | John Sartain - Portrait of James Madison - B1994.4.1342 - Yale Center for British Art.jpg, GARFIELD, James A-President (BEP engraved portrait).jpg, James Madison by Gilbert Stuart (cropped).jpg |
 | hamilton | — | — | — | — | sin imagen libre de 800 px o más |
-| marx | — | — | — | — | sin imagen libre de 800 px o más |
-| tocqueville | — | — | — | — | sin imagen libre de 800 px o más |
-| platon | — | — | — | — | sin imagen libre de 800 px o más |
-| aristoteles | — | — | — | — | sin imagen libre de 800 px o más |
+| marx | [Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png](https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png) | John Jabez Edwin Mayall | Public domain | 2364×3498 | Karl Marx 001.jpg, Karl Marx by John Jabez Edwin Mayall 1875 (handcolored).jpg, Karl Marx by John Jabez Edwin Mayall 1875 - Restored & Adjusted (3x4 cropped b).png |
+| tocqueville | [Alexis de Tocqueville (Théodore Chassériau - Versailles).jpg](https://commons.wikimedia.org/wiki/File:Alexis_de_Tocqueville_(Th%C3%A9odore_Chass%C3%A9riau_-_Versailles).jpg) | Théodore Chassériau | Public domain | 667×900 | Alexis de tocqueville.jpg, Alexis de Tocqueville.jpg, Cléral de Tocqueville.jpg |
+| platon | [Plato Silanion Musei Capitolini MC1377.jpg](https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg) | Marie-Lan Nguyen | CC BY 2.5 | 2400×3600 | Plato Silanion Musei Capitolini MC1377.png, Plato Silanion Musei Capitolini MC1377 (cropped).jpg |
+| aristoteles | [Aristotle Altemps Inv8575.jpg](https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg) | After Lysippos | Public domain | 1700×2275 | Bust of Aristotle 01.jpg, Bust of Aristotle 02.jpg, Portrait of Aristotle, set on a restored bust, Colosseum.jpg |
 | costa | [Joaquín Costa, de Victoriano Balasanz.jpg](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Costa,_de_Victoriano_Balasanz.jpg) | Victoriano Balasanz (1854-1929) | Public domain | 1396×2348 | Joaquín Costa de espaldas, fotografiado con fines médicos.jpg, Joaquín Costa, de José Villegas Cordero.jpg, MNCR 66 -Jose Joaquin Rodriguez por Emil Span.jpg |
 | fernando_catolico | [Fernando II de Aragón (Museo del Prado).jpg](https://commons.wikimedia.org/wiki/File:Fernando_II_de_Arag%C3%B3n_(Museo_del_Prado).jpg) | Bernardino Montañés | Public domain | 1802×2952 |  |
-| isabel_catolica | — | — | — | — | sin imagen libre de 800 px o más |
+| isabel_catolica | [Retrato de Isabel la Católica, Juan de Flandes.jpg](https://commons.wikimedia.org/wiki/File:Retrato_de_Isabel_la_Cat%C3%B3lica,_Juan_de_Flandes.jpg) | Jl FilpoC | CC BY-SA 4.0 | 2957×3719 | Juan de Flandes - Isabel la Católica (Palacio Real, Madrid, 1500-04. Óleo sobre tabla, 63 x 55 cm).jpg, Juan de Flandes, Isabel la Católica, Patrimonio Nacional (Galería de las Colecciones Reales, inv. 10072266).jpg, Juan de Flandes, c. 1500 (53193393852).jpg |
 | carlos_v | — | — | — | — | sin imagen libre de 800 px o más |
-| felipe_ii | — | — | — | — | sin imagen libre de 800 px o más |
+| felipe_ii | [Portrait of Philip II of Spain by Sofonisba Anguissola - 002b.jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg) | Sofonisba Anguissola | Public domain | 2480×3051 | King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg, Felipe II por Sofonisba Anguissola, 1573.jpg, Sofonisba Anguissola Elisabetta di Valois.jpg |
 | olivares | — | — | — | — | sin imagen libre de 800 px o más |
 | godoy | — | — | — | — | sin imagen libre de 800 px o más |
 | espartero | — | — | — | — | sin imagen libre de 800 px o más |
-| canovas | — | — | — | — | sin imagen libre de 800 px o más |
+| canovas | [Artgate Fondazione Cariplo - Canova Antonio, Allegoria della Giustizia.jpg](https://commons.wikimedia.org/wiki/File:Artgate_Fondazione_Cariplo_-_Canova_Antonio,_Allegoria_della_Giustizia.jpg) | Antonio Canova | CC BY-SA 3.0 | 1500×1472 | Antonio Cánovas del Castillo 1896 (cropped).jpg, Antonio Cánovas del Castillo (Fecha desconocida) - Debas, Fernando, 1842-1914.png, Antonio Cánovas del Castillo (Fecha desconocida) - Debas, Fernando, 1842-1914.jpg |
 | sagasta | — | — | — | — | sin imagen libre de 800 px o más |
 | campoamor | [Clara Campoamor-2.jpg](https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg) | Virgilio Muro (1891-1967) | Public domain | 877×1339 | Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo1.jpg, Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo3.jpg, Clara Campoamor Rodríguez.jpg |
 | azana | — | — | — | — | sin imagen libre de 800 px o más |
 | suarez | — | — | — | — | sin imagen libre de 800 px o más |
 | capitulaciones_santa_fe | [Capitulacionsori.jpg](https://commons.wikimedia.org/wiki/File:Capitulacionsori.jpg) | XpoferenS | Public domain | 1600×1017 | Capitulaciones de Santa Fe, Juan Manuel Núñez Báñez.jpg, Capitulaciones de Santa Fe, Archivo General de Indias.jpg |
 | constitucion_1812 | — | — | — | — | sin imagen libre de 800 px o más |
-| cortes_cadiz | — | — | — | — | sin imagen libre de 800 px o más |
+| cortes_cadiz | [Boceto de El Juramento de las Cortes de Cádiz (Congreso de los Diputados de España).jpg](https://commons.wikimedia.org/wiki/File:Boceto_de_El_Juramento_de_las_Cortes_de_C%C3%A1diz_(Congreso_de_los_Diputados_de_Espa%C3%B1a).jpg) | José Casado del Alisal | Public domain | 1005×867 | El juramento de las Cortes de Cádiz en 1810.jpg, El juramento de las tropas del Marqués de la Romana.jpg, Empedrado en Juramento y Zapiola - BugWarp.jpg |
 | constitucion_1978 | — | — | — | — | sin imagen libre de 800 px o más |
 | congreso_diputados | — | — | — | — | sin imagen libre de 800 px o más |
-| hemiciclo_congreso | — | — | — | — | sin imagen libre de 800 px o más |
-| rendicion_breda | — | — | — | — | sin imagen libre de 800 px o más |
+| hemiciclo_congreso | [Distribución de escaños en el Congreso de los Diputados de la XIII Legislatura.png](https://commons.wikimedia.org/wiki/File:Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png) | Hpa654 | CC BY-SA 4.0 | 1280×1156 | Madrid - Hemiciclo del Congreso - 141203 100858.jpg, Madrid - Hemiciclo del Congreso - 141203 100648.jpg, Madrid - Hemiciclo del Congreso - 141203 100638.jpg |
+| rendicion_breda | [Velazquez-The Surrender of Breda.jpg](https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg) | Diego Velázquez | Public domain | 3051×2516 | Study for Spínola in La rendición de Breda, by Diego Velázquez.jpg, Study 1 for La rendición de Breda, by Diego Velázquez.jpg, Velázquez - de Breda o Las Lanzas (Museo del Prado, 1634-35)FXD.jpg |
 | fusilamientos | — | — | — | — | sin imagen libre de 800 px o más |
 | tratado_munster | [Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg](https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg) | Gerard ter Borch | Public domain | 6000×4649 | The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg, Stadtmuseum Münster-Borch-Beschwörung des Spanisch-Niederländischen Friedens-Kopie DSC9848.jpg, Het sluiten van de Vrede van Munster Rijksmuseum SK-C-1683.jpeg |
 | llivia | — | — | — | — | sin imagen libre de 800 px o más |
 | isla_faisanes | — | — | — | — | sin imagen libre de 800 px o más |
-| gibraltar_peñon | — | — | — | — | sin imagen libre de 800 px o más |
+| gibraltar_peñon | [Gibraltar View of the Rock from La Linea.jpg](https://commons.wikimedia.org/wiki/File:Gibraltar_View_of_the_Rock_from_La_Linea.jpg) | Ymblanter | CC BY-SA 4.0 | 5236×3870 | View of the Rock of Gibraltar from La Línea de la Concepción.jpg, Rock of Gibraltar from La Línea 2.jpg, View of La Línea de la Concepción, from the Rock of Gibraltar.jpg |
 | utrecht_tratado | — | — | — | — | sin imagen libre de 800 px o más |
-| richelieu | — | — | — | — | sin imagen libre de 800 px o más |
-| metternich | — | — | — | — | sin imagen libre de 800 px o más |
+| richelieu | [Triple Portrait of Cardinal de Richelieu probably 1642, Philippe de Champaigne.jpg](https://commons.wikimedia.org/wiki/File:Triple_Portrait_of_Cardinal_de_Richelieu_probably_1642,_Philippe_de_Champaigne.jpg) | Philippe de Champaigne and workshop | Public domain | 5274×4225 | Cardinal de Richelieu.jpg, Portrait of Richelieu - Philippe de Champaigne.jpg, Philippe de Champaigne - Portrait de Cardinal Richelieu (NGL).jpg |
+| metternich | [Prince Metternich by Lawrence.jpeg](https://commons.wikimedia.org/wiki/File:Prince_Metternich_by_Lawrence.jpeg) | Thomas Lawrence | Public domain | 1570×2000 | Klemens von Metternich by Lawrence.jpg, Thomas Lawrence - Portrait of Klemens Wenzel von Metternich - WGA12522.jpg, Metternich by Lawrence (cropped).jpeg |
 | congreso_viena | [Congresso de Viena, 1819.jpg](https://commons.wikimedia.org/wiki/File:Congresso_de_Viena,_1819.jpg) | Anonymous engraver, after Jean-Baptiste Isabey. | Public domain | 1396×1017 | Congres de vienne.png, Congress of Vienna.PNG, Wiener Kongress.jpg |
 | bismarck | — | — | — | — | sin imagen libre de 800 px o más |
 | lincoln | — | — | — | — | sin imagen libre de 800 px o más |
-| churchill | — | — | — | — | sin imagen libre de 800 px o más |
+| churchill | [Sir Winston Churchill - 19086236948.jpg](https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg) | desconocido | Public domain | 3052×3884 | Winston Churchill addressing merchant ships' crews and dockers at Liverpool, April 1941. H9155.jpg, Sir Winston Churchill (cropped).jpg, Sir Winston Churchill.jpg |
 | de_gaulle | — | — | — | — | sin imagen libre de 800 px o más |
-| adenauer | — | — | — | — | sin imagen libre de 800 px o más |
+| adenauer | [Konrad-Adenauer-Bruecke.jpg](https://commons.wikimedia.org/wiki/File:Konrad-Adenauer-Bruecke.jpg) | gipsy | Public domain | 2049×1244 | KAS-Adenauer, Konrad-Bild-394-5.jpg, President Dwight Eisenhower and Chancellor Konrad Adenauer.jpg, President Dwight Eisenhower and Chancellor Konrad Adenauer.tif |
 | bolivar | [Simon-Bolivar - Gil de Castro.jpg](https://commons.wikimedia.org/wiki/File:Simon-Bolivar_-_Gil_de_Castro.jpg) | José Gil de Castro | Public domain | 1920×2708 | Simón Bolívar. Grabado realizado y publicado por Charles Turner, basado en una obra de José Gil de Castro.jpg, Simón Bolívar, 1825.jpg, Simón Bolívar, 1825 (cropped).jpg |
-| ataturk | — | — | — | — | sin imagen libre de 800 px o más |
-| mandela | — | — | — | — | sin imagen libre de 800 px o más |
+| ataturk | [Mustafa Kemal Atatürk Memorial, Kyrenia, Northern Cyprus.jpg](https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_Atat%C3%BCrk_Memorial,_Kyrenia,_Northern_Cyprus.jpg) | Michal Klajban | CC BY-SA 4.0 | 3236×5011 | Atatürk Tokat'ta bir vatandaşı dinliyor (1930).jpg, Atatürk TBMM'den çıkarken.jpg, 20180108 Atatürk 2769 (38931765345)-cropped REST.jpg |
+| mandela | [Nelson Mandela 1994.jpg](https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg) | Kingkongphoto &amp; www.celebrity-photos.com from Laurel | CC BY-SA 2.0 | 1500×1940 | Nelson Mandela 1994 (2).jpg, Nelson Mandela and the Congressional Black Caucus.jpg, Mandela voting in 1994.jpg |
 | gorbachov | — | — | — | — | sin imagen libre de 800 px o más |
-| monnet | [Place Jean-Monnet, Paris 16e 1.jpg](https://commons.wikimedia.org/wiki/File:Place_Jean-Monnet,_Paris_16e_1.jpg) | Thank you to indicate this credit line next to the image in case of reuse:
-
-Credit: Polymagou - CC BY-SA
-
-I'd appreciate | CC BY-SA 4.0 | 3225×3770 | Original Jean Monnet building, April 2009.jpg, Jean Monnet 2 building construction, 8 March 2026.jpg, Panneaux entrée Auvergne Rhône Alpes Ain avenue Jean Monnet Crottet 1.jpg |
-| schuman | [20180907 Schuman roundabout.jpg](https://commons.wikimedia.org/wiki/File:20180907_Schuman_roundabout.jpg) | Flocci Nivis | CC BY-SA 4.0 | 5691×3799 | Robert-Schuman-Gymnasium Cham.jpg, Stadtbahnhaltestelle-robert-schuman-platz-2016-01.jpg, Robert Schuman Memorial at Berat.jpg |
+| monnet | [Original Jean Monnet building, April 2009.jpg](https://commons.wikimedia.org/wiki/File:Original_Jean_Monnet_building,_April_2009.jpg) | Zinneke | CC BY-SA 3.0 | 1600×1200 | Jean Monnet 2 building construction, 8 March 2026.jpg, Bucharest - Strada Jean Monnet sign.jpg, Original Jean Monnet building, November 2006.jpg |
+| schuman | [Robert-Schuman-Gymnasium Cham.jpg](https://commons.wikimedia.org/wiki/File:Robert-Schuman-Gymnasium_Cham.jpg) | Chai003 | CC BY-SA 4.0 | 4160×3120 | Stadtbahnhaltestelle-robert-schuman-platz-2016-01.jpg, Robert Schuman Memorial at Berat.jpg, Robert-Schuman-Europaschule Willich emblem.jpg |
 | gerrymander | [The Gerry-Mander Edit.png](https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png) | Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart)[1] | Public domain | 1764×1847 |  |
 | declaracion_independencia | [William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 1).jpg](https://commons.wikimedia.org/wiki/File:William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_(page_1).jpg) | Department of State. Office of the Secretary. (9/1789) | Public domain | 6522×7825 | William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 3).jpg, US-original-Declaration-1776.jpg |
 | gettysburg | [Gettysburg Address Bliss copy.jpg](https://commons.wikimedia.org/wiki/File:Gettysburg_Address_Bliss_copy.jpg) | Abraham Lincoln | Public domain | 3827×1588 | Blisscopy-3.jpg, Blisscopy-1.jpg, Blisscopy-2.jpg |
-| carta_magna | — | — | — | — | sin imagen libre de 800 px o más |
-| versalles | — | — | — | — | sin imagen libre de 800 px o más |
-| yalta | — | — | — | — | sin imagen libre de 800 px o más |
+| carta_magna | [Magna Carta (British Library Cotton MS Augustus II.106).jpg](https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg) | Original authors were the barons and King John of England. Uploaded by Earthsound. | Public domain | 7200×4800 | Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg, 1215-magna-carta-detail-an-embroidery-cornelia-parker-british-library.jpg |
+| versalles | [William Orpen's famous picture of the signing of The Treaty of Versailles.jpg](https://commons.wikimedia.org/wiki/File:William_Orpen%27s_famous_picture_of_the_signing_of_The_Treaty_of_Versailles.jpg) | William Orpen (deceased 1931) | Public domain | 1710×2048 | Orpen, William (Sir) (RA) - The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 - Google Art Project.jpg, William Orpen – The Signing of Peace in the Hall of Mirrors, Versailles 1919, Ausschnitt.jpg |
+| yalta | [Yalta summit 1945 with Churchill, Roosevelt, Stalin.jpg](https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg) | Photograph from the Army Signal Corps Collection in the U.S. National Archives. | Public domain | 5010×4044 | Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg, Yalta Conference 1945 Churchill, Stalin, Roosevelt.jpg, Yalta Conference 1945 Churchill, Stalin, Roosevelt (cropped 4-3).jpg |
 | onu_asamblea | — | — | — | — | sin imagen libre de 800 px o más |
-| muro_berlin | — | — | — | — | sin imagen libre de 800 px o más |
-| parlamento_europeo | — | — | — | — | sin imagen libre de 800 px o más |
+| muro_berlin | [Juggling on the Berlin Wall 1a.jpg](https://commons.wikimedia.org/wiki/File:Juggling_on_the_Berlin_Wall_1a.jpg) | Juggling_on_the_Berlin_Wall_1.jpg: Yann Forget
+derivative work: Durova (talk) | CC BY-SA 3.0 | 1179×1743 | Berlinermauer.jpg, BerlinWall-BrandenburgGate.jpg, Berlin Wall Ebertstraße 1989.jpg |
+| parlamento_europeo | [European Parliament Strasbourg Hemicycle - Diliff.jpg](https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg) | Diliff | CC BY-SA 3.0 | 6000×3389 | Hemicycle of the European Parliament, Strasbourg 004.jpg, Hemicycle of Louise Weiss building of the European Parliament, Strasbourg.jpg, Hemicycle of European Parliament, Strasbourg, with chamber orchestra performing.jpg |
