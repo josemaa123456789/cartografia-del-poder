@@ -1,0 +1,35 @@
+name: Nicho (vídeos con más vistas)
+
+on:
+  push:
+    paths: [docs/nicho-consultas.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nicho
+
+jobs:
+  nicho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client==2.151.0 google-auth==2.36.0
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/nicho.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add investigacion/nicho-top.md investigacion/nicho-top.json
+          git diff --cached --quiet || git commit -m "Nicho: vídeos con más vistas"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
