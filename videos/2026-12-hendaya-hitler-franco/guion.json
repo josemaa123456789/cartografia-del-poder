@@ -1,0 +1,249 @@
+{
+  "formato": "short",
+  "serie": "Personajes del poder",
+  "tema": "radar",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: El Orden Mundial; Wikipedia (Meeting at Hendaye); P. Preston, «Franco and Hitler: the myth of Hendaye 1940» · Imágenes y vídeos: Wikimedia Commons (dominio público y CC0) · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {
+      "txt": "1940",
+      "estilo": "grande",
+      "a": 0.1
+    },
+    {
+      "txt": "¿POR QUÉ HITLER",
+      "estilo": "oro",
+      "a": 0.6
+    },
+    {
+      "txt": "NO ENTRÓ EN ESPAÑA?",
+      "estilo": "alerta",
+      "a": 1.2
+    }
+  ],
+  "escenas": [
+    {
+      "texto": "En 1940, Hitler dominaba media Europa. ¿Por qué no entró en España?",
+      "clip": {
+        "catalogo": "second-world-war-europe-1939-1942-de",
+        "desde": 40,
+        "tinte": "color",
+        "credito": "Mapa animado · Wikimedia Commons, dominio público"
+      }
+    },
+    {
+      "texto": "El 23 de octubre se vio con Franco en Hendaya, en la frontera con Francia.",
+      "cam": [
+        -1.78,
+        41.6,
+        28
+      ],
+      "resalte": {
+        "ESP": "oro",
+        "FRA": "rojo"
+      },
+      "marcadores": [
+        {
+          "p": [
+            -1.78,
+            43.36
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        }
+      ],
+      "etiquetas": [
+        {
+          "p": [
+            -1.78,
+            43.75
+          ],
+          "txt": "HENDAYA · 23/10/1940",
+          "estilo": "rojo",
+          "tam": 38
+        }
+      ],
+      "tarjeta": {
+        "tipo": "texto",
+        "antetitulo": "23 de octubre de 1940",
+        "titulo": "Estación de Hendaya",
+        "texto": "Hitler y Franco, con sus ministros de Exteriores, Ribbentrop y Serrano Suñer.",
+        "fuente": "Wikipedia, Meeting at Hendaye"
+      }
+    },
+    {
+      "texto": "Hitler quería Gibraltar y una base en Canarias.",
+      "cam": [
+        -10,
+        26.5,
+        5.5
+      ],
+      "resalte": {
+        "ESP": "oro"
+      },
+      "transicion": "barrido",
+      "marcadores": [
+        {
+          "p": [
+            -5.35,
+            36.14
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        },
+        {
+          "p": [
+            -15.5,
+            28.1
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        }
+      ],
+      "etiquetas": [
+        {
+          "p": [
+            -5.35,
+            37.0
+          ],
+          "txt": "GIBRALTAR",
+          "estilo": "rojo",
+          "tam": 40
+        },
+        {
+          "p": [
+            -15.5,
+            29.2
+          ],
+          "txt": "CANARIAS",
+          "estilo": "rojo",
+          "tam": 40
+        }
+      ]
+    },
+    {
+      "texto": "Franco pedía mucho a cambio: Marruecos, parte de Argelia, más África, comida, petróleo y armas.",
+      "imagen": {
+        "catalogo": "francisco-franco-bahamonde-q29179",
+        "foco": [
+          50,
+          25
+        ],
+        "mov": "alejar",
+        "credito": "Wikimedia Commons · CC0"
+      },
+      "tarjeta": {
+        "tipo": "versus",
+        "titulo": "Hendaya, 1940",
+        "izq": {
+          "nombre": "Hitler quería",
+          "items": [
+            "Gibraltar",
+            "Una base en Canarias",
+            "España en la guerra"
+          ],
+          "color": "rojo"
+        },
+        "der": {
+          "nombre": "Franco pedía",
+          "items": [
+            "Marruecos francés",
+            "Parte de Argelia",
+            "Más territorio en África",
+            "Comida, petróleo y armas"
+          ],
+          "color": "oro"
+        },
+        "fuente": "El Orden Mundial; Wikipedia"
+      }
+    },
+    {
+      "texto": "Pero casi todo era de Francia, y Hitler no quería romper con la Francia de Vichy.",
+      "cam": [
+        2,
+        33,
+        4.2
+      ],
+      "resalte": {
+        "MAR": "rojo",
+        "DZA": "rojo",
+        "FRA": "rojo"
+      },
+      "transicion": "cortinilla",
+      "etiquetas": [
+        {
+          "p": [
+            2,
+            47
+          ],
+          "txt": "FRANCIA DE VICHY",
+          "estilo": "rojo",
+          "tam": 36
+        },
+        {
+          "p": [
+            -6.5,
+            31.5
+          ],
+          "txt": "MARRUECOS FRANCÉS",
+          "estilo": "oro",
+          "tam": 30
+        },
+        {
+          "p": [
+            2.5,
+            28.5
+          ],
+          "txt": "ARGELIA FRANCESA",
+          "estilo": "oro",
+          "tam": 30
+        }
+      ]
+    },
+    {
+      "texto": "Solo firmaron un protocolo secreto: España entraría en la guerra en la fecha que ella eligiera.",
+      "fondo": "liso",
+      "transicion": "corte",
+      "tarjeta": {
+        "tipo": "documento",
+        "titulo": "Protocolo secreto de Hendaya",
+        "articulo": "1940 · lo que firmaron (resumen)",
+        "antes": "España",
+        "destacado": "entrará en la guerra",
+        "despues": "en la fecha que ella misma elija.",
+        "fuente": "El Orden Mundial; Wikipedia"
+      }
+    },
+    {
+      "texto": "Esa fecha nunca llegó.",
+      "clip": {
+        "catalogo": "d-day-1944-office-of-war-information",
+        "desde": 120,
+        "credito": "Office of War Information · dominio público"
+      },
+      "tarjeta": {
+        "tipo": "titular",
+        "texto": "ESA FECHA NUNCA LLEGÓ",
+        "destacar": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "texto": "¿Quién crees que salió ganando en Hendaya? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Hendaya, 1940",
+        "pregunta": "¿Quién salió ganando?",
+        "opciones": [
+          "Franco",
+          "Hitler",
+          "Ninguno de los dos"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}
