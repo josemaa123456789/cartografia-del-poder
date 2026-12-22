@@ -24,6 +24,13 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | público (19/12): https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
 | 19/12/2026 | 2026-12-hipotecas-octubre | Short | Hipotecas: un 19,6 % menos en octubre | noche | programado 14:00: https://youtu.be/2E5bfJ9GIaA |
 | 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
+| 22/12/2026 | 2026-12-hendaya-hitler-franco | Short | ¿Por qué Hitler no entró en España? Hendaya (Personajes del poder) | radar | programado 14:00: https://youtu.be/_XbssbAXahY |
+| 23/12/2026 | 2026-12-fronteras-raras-espana | Short | España tiene 3 fronteras que no tienen sentido (Mapas que explican) | glaciar | programado 14:00: https://youtu.be/h_mooWUe2iE |
+| 24/12/2026 | 2026-12-maquiavelo-fernando | Short | El héroe de Maquiavelo era un rey español (Clases de poder) | papel | programado 14:00: https://youtu.be/rMVHda13MWs |
+| 25/12/2026 | 2026-12-portugal-mito | Short | «España nunca conquistó Portugal»: es un mito (Mito o dato) | papel | programado 14:00: https://youtu.be/zdlofHH_csk (1.ª versión vuUFts2_qLA, privada: titular ilegible sobre el retrato) |
+| 26/12/2026 | 2026-12-formas-de-gobierno | Largo | Cada forma de gobierno explicada en 7 minutos (Clase completa) | papel | programado 12:00 (ver resultado.json) |
+| 26/12/2026 | 2026-12-juego-costa | Short | Si tu comunidad tiene costa, desaparece (Mapas que explican) | noche | programado 14:00: https://youtu.be/UWXRVJAyu4Y (1.ª versión pp4gq-0Dzjc, privada: coropleta poco clara) |
+| 27/12/2026 | 2026-12-bolsillo-enero-2027 | Short | 1 de enero: lo que cambia en tu bolsillo (Actualidad) | brasa | programado 14:00: https://youtu.be/r-PUZUq3zjg (1.ª versión PZBWXdnjOAk, privada). Revisar el 26/12 si el Congreso ya votó el decreto de pensiones |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
@@ -48,7 +55,14 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Dom 20 · Short · tema del día (titulares.py) o de la reserva
 - Reserva (14/12): Largo «¿Por qué Ceuta y Melilla son España?» (evergreen, para un viernes) · Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
-## Semana 52 (planificado · `investigacion/2026-S52.md` · tendencias en `2026-S52-tendencias.md`)
+## Semana 52 rehecha (22/12, con el sistema nuevo · Doc «Qué funciona en el nicho y propuesta de la primera semana»)
+
+Jose dejó elegir los temas «a lo que más pueda funcionar» y aprobó publicarlos en público esta semana. Cada vídeo copia una fórmula del nicho con millones de vistas (ver `investigacion/nicho-top.md`):
+
+- Mar 22 · Hendaya (¿Por qué Hitler nunca invadió España?, 3,7 M) · Mié 23 · Fronteras raras (4,6 M) · Jue 24 · Maquiavelo (2,8 M) · Vie 25 · Portugal (5,6 M) · Sáb 26 · Juego de la costa (× 142-279) + largo «Cada forma de gobierno» (cada paradoja, 1,8 M) · Dom 27 · Bolsillo 1 de enero (nuestro Short de hipotecas)
+- Lun 28: pendiente (reserva: «¿Y si el 29-N se hubiera votado como en Reino Unido?»).
+
+## Semana 52 (plan anterior, sustituido el 22/12 · `investigacion/2026-S52.md` · tendencias en `2026-S52-tendencias.md`)
 
 - Lun 21 · Short · Indulto al ex fiscal general: de 2 años a 1 mes
 - Mar 22 · Short · Lotería: cuánto se queda Hacienda del Gordo (y dónde cayó)
