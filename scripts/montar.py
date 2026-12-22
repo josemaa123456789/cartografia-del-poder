@@ -66,6 +66,10 @@ def imagenes(g, c, pub):
     ruta_cat = RAIZ / "docs" / "catalogo-imagenes.json"
     if ruta_cat.exists():
         catalogo = json.loads(ruta_cat.read_text(encoding="utf-8")).get("imagenes", {})
+    for f in sorted((RAIZ / "docs" / "catalogo").glob("*.json")):   # catálogo masivo (scripts/catalogo_masivo.py)
+        if f.name != "consultas.json":
+            for k, e in json.loads(f.read_text(encoding="utf-8")).items():
+                catalogo.setdefault(k, {"elegida": e})
     for nombre, im, i in escenas:
         destino = pub / "img" / nombre
         if im.get("catalogo"):   # imagen ya comprobada en docs/catalogo-imagenes.json

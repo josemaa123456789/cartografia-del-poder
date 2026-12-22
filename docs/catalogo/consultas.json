@@ -1,0 +1,35 @@
+{
+  "_nota": "Recolección masiva de imágenes libres (scripts/catalogo_masivo.py). Cada bloque es una consulta a Wikidata (imagen principal P18 de cada elemento) o una lista de categorías de Wikimedia Commons. Al cambiar este archivo, el workflow «Catálogo masivo» la vuelve a lanzar. Todas las imágenes se comprueban: licencia libre sin NC/ND y al menos 800 px.",
+  "wikidata": {
+    "personas_espana": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 wd:Q5; wdt:P18 ?i; wdt:P27 ?pais; wikibase:sitelinks ?l. VALUES ?pais { wd:Q29 wd:Q80702 } ?e wdt:P106 ?oc. VALUES ?oc { wd:Q82955 wd:Q4964182 wd:Q116 wd:Q189290 wd:Q193391 wd:Q372436 wd:Q201788 wd:Q188094 wd:Q185351 wd:Q2304859 wd:Q11900058 wd:Q250867 wd:Q1930187 wd:Q1622272 } FILTER(?l >= 8) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2500",
+    "personas_mundo": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 wd:Q5; wdt:P18 ?i; wikibase:sitelinks ?l. FILTER(?l >= 70) ?e wdt:P106 ?oc. VALUES ?oc { wd:Q82955 wd:Q4964182 wd:Q116 wd:Q189290 wd:Q193391 wd:Q372436 wd:Q201788 wd:Q188094 wd:Q185351 wd:Q2304859 wd:Q11900058 wd:Q3242115 wd:Q1930187 } } GROUP BY ?e ORDER BY DESC(?links) LIMIT 3000",
+    "batallas_guerras_tratados": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 ?t; wdt:P18 ?i; wikibase:sitelinks ?l. VALUES ?t { wd:Q178561 wd:Q188055 wd:Q131569 wd:Q625298 wd:Q198 wd:Q10931 wd:Q45382 wd:Q1072326 wd:Q103495 wd:Q8465 wd:Q124734 wd:Q1261499 wd:Q350604 } FILTER(?l >= 12) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2500",
+    "lugares_espana": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P17 wd:Q29; wdt:P31 ?t; wdt:P18 ?i; wikibase:sitelinks ?l. VALUES ?t { wd:Q16560 wd:Q23413 wd:Q44613 wd:Q2977 wd:Q10742 wd:Q162620 wd:Q174782 wd:Q57821 wd:Q1129397 wd:Q7138926 wd:Q15243209 wd:Q839954 wd:Q2065736 wd:Q5119 wd:Q2074737 wd:Q35509 wd:Q23442 wd:Q8502 wd:Q4022 wd:Q35666 } FILTER(?l >= 10) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2500",
+    "lugares_poder_mundo": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 ?t; wdt:P18 ?i; wikibase:sitelinks ?l. VALUES ?t { wd:Q7138926 wd:Q16560 wd:Q5119 wd:Q15243209 wd:Q37901 wd:Q4022 wd:Q23442 wd:Q165 wd:Q12284 wd:Q39594 wd:Q1210950 } FILTER(?l >= 45) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2000",
+    "cuadros_de_historia": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 wd:Q3305213; wdt:P18 ?i; wikibase:sitelinks ?l. { ?e wdt:P136 wd:Q742333 } UNION { ?e wdt:P195 wd:Q160112 } FILTER(?l >= 2) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2500",
+    "documentos_y_leyes": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 ?t; wdt:P18 ?i; wikibase:sitelinks ?l. VALUES ?t { wd:Q7748 wd:Q820655 wd:Q49371 wd:Q131569 wd:Q1156854 wd:Q93288 wd:Q178706 wd:Q2334719 wd:Q1149995 wd:Q49848 } FILTER(?l >= 8) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 1500"
+  },
+  "commons": {
+    "mapas_antiguos": [
+      "Old maps of Spain",
+      "Maps of the history of Spain",
+      "Maps of the Spanish Empire",
+      "Old maps of the Iberian Peninsula",
+      "Old maps of Europe",
+      "Maps of the history of Europe",
+      "Old maps of the world",
+      "Maps of the history of Portugal",
+      "Maps of the Reconquista",
+      "Maps of the Spanish Civil War",
+      "Maps of the history of the Mediterranean"
+    ],
+    "grabados_y_estampas": [
+      "Engravings of the Spanish Civil War",
+      "Engravings of battles",
+      "Political cartoons of Spain",
+      "Caricatures of Spanish politicians",
+      "Political cartoons",
+      "Propaganda posters of the Spanish Civil War"
+    ]
+  }
+}
