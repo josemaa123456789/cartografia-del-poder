@@ -45,7 +45,9 @@ for k in range(0, len(ids), 50):
     for v in r["items"]:
         sn, st = v["snippet"], v["statistics"]
         lang = (sn.get("defaultAudioLanguage") or sn.get("defaultLanguage") or "es")[:2]
-        if lang not in ("es", ""):
+        # fuera: otros idiomas, directos y categorías que no son del nicho (música, deportes, juegos, humor)
+        if lang not in ("es", "") or sn.get("liveBroadcastContent") != "none" or dur(v["contentDetails"]["duration"]) == 0 \
+                or sn.get("categoryId") in ("10", "17", "20", "23", "1", "2"):
             continue
         videos.append({"id": v["id"], "titulo": sn["title"], "canal": sn["channelTitle"], "canal_id": sn["channelId"],
                        "fecha": sn["publishedAt"][:10], "segundos": dur(v["contentDetails"]["duration"]),
