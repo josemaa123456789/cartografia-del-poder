@@ -86,6 +86,6 @@ jobs:
           printf '{"video_id": "%s", "url": "https://youtu.be/%s", "duracion": %s, "estado": "privado"}\n' "$ID" "$ID" "$DUR" > "$C/resultado.json"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add "$C/hoja.png" "$C/transcripcion.txt" "$C/resultado.json" "$C/narracion.txt" "$C/palabras.json" "$C/imagenes.md" "$C/narracion.mp3" 2>/dev/null || true
+          for f in hoja.png transcripcion.txt resultado.json narracion.txt palabras.json imagenes.md; do [ -f "$C/$f" ] && git add "$C/$f"; done; true
           git commit -m "Producción: $N" || true
           git pull --rebase --autostash -q && git push
