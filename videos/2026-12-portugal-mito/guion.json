@@ -1,0 +1,86 @@
+{
+  "formato": "short",
+  "serie": "Mito o dato",
+  "tema": "papel",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: Wikipedia (Iberian Union); Muy Interesante · Imágenes: Wikimedia Commons (dominio público) · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {"txt": "«ESPAÑA NUNCA", "estilo": "grande", "a": 0.1},
+    {"txt": "CONQUISTÓ PORTUGAL»", "estilo": "oro", "a": 0.6},
+    {"txt": "MITO", "estilo": "alerta", "a": 1.3}
+  ],
+  "escenas": [
+    {
+      "texto": "Dicen que España nunca conquistó Portugal. Es un mito.",
+      "cam": [-5.5, 40, 14],
+      "resalte": {"ESP": "oro", "PRT": "rojo"},
+      "etiquetas": [{"p": [-8.2, 39.6], "txt": "PORTUGAL", "estilo": "rojo", "tam": 40}]
+    },
+    {
+      "texto": "En mil quinientos ochenta, el rey de Portugal murió sin hijos. Felipe Segundo reclamó el trono.",
+      "imagen": {"catalogo": "felipe_ii", "foco": [50, 25], "mov": "acercar", "credito": "Sofonisba Anguissola · Museo del Prado · dominio público"},
+      "transicion": "barrido",
+      "tarjeta": {"tipo": "texto", "antetitulo": "1580", "titulo": "Felipe II reclama Portugal", "texto": "Era nieto del rey Manuel I por parte de madre.", "fuente": "Wikipedia, Iberian Union"}
+    },
+    {
+      "texto": "Lo ganó con las armas, en la batalla de Alcántara, junto a Lisboa.",
+      "cam": [-9.1, 38.8, 4],
+      "resalte": {"PRT": "rojo"},
+      "transicion": "cortinilla",
+      "marcadores": [{"p": [-9.17, 38.71], "tipo": "explosion", "color": "rojo"}],
+      "etiquetas": [{"p": [-9.17, 39.05], "txt": "ALCÁNTARA · 25/08/1580", "estilo": "rojo", "tam": 36}]
+    },
+    {
+      "texto": "Durante sesenta años, España y Portugal tuvieron el mismo rey.",
+      "cam": [-5.5, 40, 14],
+      "resalte": {"ESP": "oro", "PRT": "oro"},
+      "transicion": "barrido",
+      "tarjeta": {"tipo": "cifra", "antetitulo": "1580 - 1640", "cifra": 60, "sufijo": " años", "texto": "con el mismo rey", "fuente": "Wikipedia; Muy Interesante"}
+    },
+    {
+      "texto": "Felipe Segundo, Felipe Tercero y Felipe Cuarto.",
+      "fondo": "liso",
+      "transicion": "corte",
+      "tarjeta": {
+        "tipo": "retratos",
+        "titulo": "Reyes de España y Portugal",
+        "personas": [
+          {"nombre": "Felipe II", "texto": "1580-1598", "catalogo": "felipe_ii", "foco": [50, 25]},
+          {"nombre": "Felipe III", "texto": "1598-1621", "catalogo": "felipe-iii-a-caballo-q3380043", "foco": [50, 18]},
+          {"nombre": "Felipe IV", "texto": "1621-1640", "catalogo": "felipe_iv", "foco": [50, 22]}
+        ],
+        "fuente": "Wikipedia, Iberian Union"
+      }
+    },
+    {
+      "texto": "Pero Portugal no se fundió con España: guardó sus leyes, su moneda y su gobierno.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "documento",
+        "titulo": "Cortes de Tomar",
+        "articulo": "1581 · lo que prometió Felipe II (resumen)",
+        "antes": "Portugal conserva",
+        "destacado": "sus leyes, su moneda y su gobierno",
+        "despues": ", y sus cargos serán para portugueses.",
+        "fuente": "Wikipedia; Muy Interesante"
+      }
+    },
+    {
+      "texto": "En mil seiscientos cuarenta, Lisboa se rebeló y coronó a su propio rey, Juan Cuarto.",
+      "imagen": {"catalogo": "juan_iv_portugal", "foco": [50, 25], "mov": "alejar", "credito": "Castillo Real de Varsovia · dominio público"},
+      "transicion": "barrido",
+      "tarjeta": {"tipo": "titular", "antetitulo": "1 de diciembre de 1640", "texto": "PORTUGAL VUELVE A SER INDEPENDIENTE", "destacar": [3, 4]}
+    },
+    {
+      "texto": "Entonces, ¿fue una conquista o una herencia? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Portugal, 1580",
+        "pregunta": "¿Conquista o herencia?",
+        "opciones": ["Conquista", "Herencia", "Las dos cosas"],
+        "revelar": 99
+      }
+    }
+  ]
+}
