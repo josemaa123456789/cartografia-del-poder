@@ -264,7 +264,7 @@ def main(carpeta, voz=False, solo_fotogramas=False):
            "-c:a", "aac", "-b:a", "192k", c / "video.mp4")
         fuente = c / "video.mp4"
         tot = duracion_audio(fuente)
-        tiempos = [tot * k / 9 for k in range(1, 9)]
+        tiempos = [tot * k / 13 for k in range(1, 13)]
         fr = []
         for k, ts in enumerate(tiempos):
             f = REM / "out" / f"{c.name}-f{k}.png"
