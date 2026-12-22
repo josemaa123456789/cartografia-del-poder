@@ -193,12 +193,25 @@ def _api(metodo, ruta, cuerpo=None, intentos=4):
 
 
 def _asegurar_voz(voz):
-    """Las voces de la biblioteca hay que añadirlas a «Mis voces» antes de usarlas por la API."""
+    """Las voces de la biblioteca hay que añadirlas a «Mis voces» antes de usarlas por la API.
+
+    Si la clave no tiene permiso para leer o añadir voces, se avisa y se intenta la locución igualmente."""
+    try:
+        _asegurar_voz_con_permiso(voz)
+    except RuntimeError as e:
+        if "missing_permissions" not in str(e) and "permission" not in str(e):
+            raise
+        print(f"AVISO voz: la clave de ElevenLabs no tiene permiso de voces ({str(e)[:120]}); "
+              "se intenta la locución sin comprobar la voz", flush=True)
+
+
+def _asegurar_voz_con_permiso(voz):
     try:
         _api("GET", f"/v1/voices/{voz}")
         return
-    except RuntimeError:
-        pass
+    except RuntimeError as e:
+        if "missing_permissions" in str(e):
+            raise
     import urllib.parse
     lista = _api("GET", "/v1/shared-voices?" + urllib.parse.urlencode({"search": voz, "page_size": 10}))
     for v in lista.get("voices", []):
