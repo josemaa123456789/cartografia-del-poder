@@ -17,7 +17,7 @@
       "etiquetas": [{"p": [-8.2, 39.6], "txt": "PORTUGAL", "estilo": "rojo", "tam": 40}]
     },
     {
-      "texto": "En mil quinientos ochenta, el rey de Portugal murió sin hijos. Felipe Segundo reclamó el trono.",
+      "texto": "En 1580, el rey de Portugal murió sin hijos. Felipe Segundo reclamó el trono.",
       "imagen": {"catalogo": "felipe_ii", "foco": [50, 25], "mov": "acercar", "credito": "Sofonisba Anguissola · Museo del Prado · dominio público"},
       "transicion": "barrido",
       "tarjeta": {"tipo": "texto", "antetitulo": "1580", "titulo": "Felipe II reclama Portugal", "texto": "Era nieto del rey Manuel I por parte de madre.", "fuente": "Wikipedia, Iberian Union"}
@@ -66,7 +66,7 @@
       }
     },
     {
-      "texto": "En mil seiscientos cuarenta, Lisboa se rebeló y coronó a su propio rey, Juan Cuarto.",
+      "texto": "En 1640, Lisboa se rebeló y coronó a su propio rey, Juan Cuarto.",
       "imagen": {"catalogo": "juan_iv_portugal", "foco": [50, 25], "mov": "alejar", "credito": "Castillo Real de Varsovia · dominio público"},
       "transicion": "barrido",
       "tarjeta": {"tipo": "titular", "antetitulo": "1 de diciembre de 1640", "texto": "PORTUGAL VUELVE A SER INDEPENDIENTE", "destacar": [3, 4]}

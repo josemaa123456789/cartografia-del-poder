@@ -1,0 +1,239 @@
+{
+  "formato": "short",
+  "serie": "Mapas que explican",
+  "tema": "noche",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: INE (Estadística continua de población, 1/1/2025, vía CaixaBank); Ministerio de Agricultura, Anuario de Estadística 2025 (superficie) · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {
+      "txt": "SI TU COMUNIDAD",
+      "estilo": "grande",
+      "a": 0.1
+    },
+    {
+      "txt": "TIENE COSTA,",
+      "estilo": "oro",
+      "a": 0.6
+    },
+    {
+      "txt": "DESAPARECE",
+      "estilo": "alerta",
+      "a": 1.1
+    }
+  ],
+  "escenas": [
+    {
+      "texto": "Si tu comunidad tiene costa, desaparece. ¿Qué queda de España?",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Andalucía": 8.66,
+          "Cataluña": 8.12,
+          "Comunidad de Madrid": 7.13,
+          "Comunitat Valenciana": 5.41,
+          "Galicia": 2.72,
+          "Castilla y León": 2.4,
+          "Canarias": 2.26,
+          "País Vasco": 2.24,
+          "Castilla-La Mancha": 2.12,
+          "Región de Murcia": 1.58,
+          "Aragón": 1.35,
+          "Illes Balears": 1.24,
+          "Extremadura": 1.05,
+          "Principado de Asturias": 1.01,
+          "Navarra": 0.68,
+          "Cantabria": 0.59,
+          "La Rioja": 0.33,
+          "Melilla": 0.09,
+          "Ceuta": 0.08
+        },
+        "color": "oro",
+        "titulo": "Habitantes por comunidad",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      }
+    },
+    {
+      "texto": "Adiós a Galicia, Asturias, Cantabria y el País Vasco.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Andalucía": 8.66,
+          "Cataluña": 8.12,
+          "Comunidad de Madrid": 7.13,
+          "Comunitat Valenciana": 5.41,
+          "Castilla y León": 2.4,
+          "Canarias": 2.26,
+          "Castilla-La Mancha": 2.12,
+          "Región de Murcia": 1.58,
+          "Aragón": 1.35,
+          "Illes Balears": 1.24,
+          "Extremadura": 1.05,
+          "Navarra": 0.68,
+          "La Rioja": 0.33,
+          "Melilla": 0.09,
+          "Ceuta": 0.08
+        },
+        "color": "oro",
+        "titulo": "Sin el norte",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      }
+    },
+    {
+      "texto": "Fuera Cataluña, Valencia, Murcia y Baleares.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Andalucía": 8.66,
+          "Comunidad de Madrid": 7.13,
+          "Castilla y León": 2.4,
+          "Canarias": 2.26,
+          "Castilla-La Mancha": 2.12,
+          "Aragón": 1.35,
+          "Extremadura": 1.05,
+          "Navarra": 0.68,
+          "La Rioja": 0.33,
+          "Melilla": 0.09,
+          "Ceuta": 0.08
+        },
+        "color": "oro",
+        "titulo": "Sin el Mediterráneo",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      }
+    },
+    {
+      "texto": "Y se van Andalucía, Canarias, Ceuta y Melilla.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 7.13,
+          "Castilla y León": 2.4,
+          "Castilla-La Mancha": 2.12,
+          "Aragón": 1.35,
+          "Extremadura": 1.05,
+          "Navarra": 0.68,
+          "La Rioja": 0.33
+        },
+        "color": "oro",
+        "titulo": "Sin el sur ni las islas",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      }
+    },
+    {
+      "texto": "Quedan siete comunidades sin una sola playa.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 7.13,
+          "Castilla y León": 2.4,
+          "Castilla-La Mancha": 2.12,
+          "Aragón": 1.35,
+          "Extremadura": 1.05,
+          "Navarra": 0.68,
+          "La Rioja": 0.33
+        },
+        "color": "oro",
+        "titulo": "Las 7 sin costa",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      },
+      "tarjeta": {
+        "tipo": "lista",
+        "titulo": "Sobreviven",
+        "items": [
+          "Castilla y León",
+          "Madrid",
+          "Castilla-La Mancha",
+          "Aragón",
+          "Extremadura",
+          "Navarra",
+          "La Rioja"
+        ]
+      }
+    },
+    {
+      "texto": "Se quedan con más de la mitad del territorio: el 57 %.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 7.13,
+          "Castilla y León": 2.4,
+          "Castilla-La Mancha": 2.12,
+          "Aragón": 1.35,
+          "Extremadura": 1.05,
+          "Navarra": 0.68,
+          "La Rioja": 0.33
+        },
+        "color": "oro",
+        "titulo": "Las 7 sin costa",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025"
+      },
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Territorio que queda",
+        "cifra": 57,
+        "sufijo": " %",
+        "texto": "285.459 de 504.755 km²",
+        "fuente": "Anuario de Estadística 2025"
+      }
+    },
+    {
+      "texto": "Pero solo con el 31 % de la gente: unos 15 millones de personas.",
+      "fondo": "liso",
+      "transicion": "corte",
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Población que queda",
+        "cifra": 31,
+        "sufijo": " %",
+        "texto": "15,1 de 49,1 millones",
+        "fuente": "INE, 1 de enero de 2025"
+      }
+    },
+    {
+      "texto": "¿Tu comunidad sobrevive? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Si tu comunidad tiene costa…",
+        "pregunta": "¿La tuya sobrevive?",
+        "opciones": [
+          "Sí, sobrevivo",
+          "No, desaparezco"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}
