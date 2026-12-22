@@ -192,7 +192,6 @@ Example:  © Ad | CC BY-SA 4.0 | 3360×3426 |  |
 | reconquista | — | — | — | — | sin imagen libre de 800 px o más |
 | bailen | [La Rendición de Bailén (Casado del Alisal).jpg](https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg) | José Casado del Alisal | Public domain | 3051×2063 |  |
 | guerra_civil | — | — | — | — | sin imagen libre de 800 px o más |
-| formas_gobierno | — | — | — | — | sin imagen libre de 800 px o más |
 | monarquia_constitucional | — | — | — | — | sin imagen libre de 800 px o más |
 | republica_presidencial | — | — | — | — | sin imagen libre de 800 px o más |
 | parlamentarismo | — | — | — | — | sin imagen libre de 800 px o más |
@@ -207,12 +206,8 @@ Example:  © Ad | CC BY-SA 4.0 | 3360×3426 |  |
 | felipe_iv | [Philip IV of Spain - Velázquez 1644.jpg](https://commons.wikimedia.org/wiki/File:Philip_IV_of_Spain_-_Vel%C3%A1zquez_1644.jpg) | Diego Velázquez | Public domain | 4860×6352 |  |
 | juan_iv_portugal | [Portrait of John, Duke of Braganza c. 1630 (The Royal Castle in Warsaw).png](https://commons.wikimedia.org/wiki/File:Portrait_of_John,_Duke_of_Braganza_c._1630_(The_Royal_Castle_in_Warsaw).png) | Workshop of Peter Paul Rubens | Public domain | 1947×3000 |  |
 | cortes_toledo | — | — | — | — | sin imagen libre de 800 px o más |
-| ley_dhondt | — | — | — | — | sin imagen libre de 800 px o más |
 | circunscripciones | — | — | — | — | sin imagen libre de 800 px o más |
 | tucidides_historia | [Thucydides Manuscript.jpg](https://commons.wikimedia.org/wiki/File:Thucydides_Manuscript.jpg) | Edward Maunde Thompson | Public domain | 1728×1835 |  |
-| atenas_esparta | [Pelop war en.png](https://commons.wikimedia.org/wiki/File:Pelop_war_en.png) | Translator was Kenmayer | CC BY-SA 3.0 | 1800×992 |  |
+| atenas_esparta | — | — | — | — | sin imagen libre de 800 px o más |
 | mapa_mundi_1570 | [Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg](https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg) | Abraham Ortelius | Public domain | 12136×8263 |  |
-| mapa_espana_ccaa | — | — | — | — | sin imagen libre de 800 px o más |
-| provincias_espana | — | — | — | — | sin imagen libre de 800 px o más |
 | pacto_1978_firma | [Palacio de la Moncloa, Madrid, España edited.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_la_Moncloa,_Madrid,_Espa%C3%B1a_edited.jpg) | Yeray Díaz Zbida from Melilla, España | CC BY 2.0 | 3504×2272 |  |
-| 23f | — | — | — | — | sin imagen libre de 800 px o más |
