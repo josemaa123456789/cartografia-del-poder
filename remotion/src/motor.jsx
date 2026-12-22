@@ -112,7 +112,7 @@ function TarjetaEscena({t, e, b}) {
   const y = d.posicion === 'arriba' ? 460 : d.posicion === 'abajo' ? 1000 : (e.imagen || e.clip) ? 1000
     : (alta || altaNueva || e.fondo === 'liso') ? 460 : 1000;
   const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} centro={e.fondo === 'liso'} {...props} />;
-  const fmt = (v, dec) => v.toFixed(dec).replace('.', ',');
+  const fmt = (v, dec) => { const [ent, fr] = v.toFixed(dec).split('.'); return ent.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (fr ? ',' + fr : ''); };
   if (d.tipo === 'cifra') {
     const dec = d.decimales ?? (Number.isInteger(d.cifra) ? 0 : 1);
     const v = interpolate(t, [a + 0.3, a + 1.6], [0, d.cifra], {...CL, easing: Easing.out(Easing.cubic)});

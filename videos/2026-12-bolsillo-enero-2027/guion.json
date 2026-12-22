@@ -24,16 +24,7 @@
   "escenas": [
     {
       "texto": "El 1 de enero cambian tres cosas en tu bolsillo.",
-      "fondo": "liso",
-      "tarjeta": {
-        "tipo": "titular",
-        "antetitulo": "1 de enero de 2027",
-        "texto": "TRES CAMBIOS EN TU BOLSILLO",
-        "destacar": [
-          2,
-          3
-        ]
-      }
+      "fondo": "liso"
     },
     {
       "texto": "Uno: el salario mínimo sube un 5,3 %, hasta 1.286 euros al mes en 14 pagas.",
