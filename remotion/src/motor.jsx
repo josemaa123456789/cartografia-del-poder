@@ -540,6 +540,7 @@ function LeyendaCoropleta({t, e, b}) {
   const {width, height} = useVideoConfig();
   const hz = width > height;
   const cp = e.coropleta;
+  if (cp.leyenda === false) return null;
   const k = ventana(t, e.s, b, 0.5);
   if (k <= 0) return null;
   const vs = Object.values(cp.valores); const lo = Math.min(...vs), hi = Math.max(...vs);

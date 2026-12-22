@@ -31,30 +31,31 @@
       ],
       "coropleta": {
         "valores": {
-          "Andalucía": 8.66,
-          "Cataluña": 8.12,
-          "Comunidad de Madrid": 7.13,
-          "Comunitat Valenciana": 5.41,
-          "Galicia": 2.72,
-          "Castilla y León": 2.4,
-          "Canarias": 2.26,
-          "País Vasco": 2.24,
-          "Castilla-La Mancha": 2.12,
-          "Región de Murcia": 1.58,
-          "Aragón": 1.35,
-          "Illes Balears": 1.24,
-          "Extremadura": 1.05,
-          "Principado de Asturias": 1.01,
-          "Navarra": 0.68,
-          "Cantabria": 0.59,
-          "La Rioja": 0.33,
-          "Melilla": 0.09,
-          "Ceuta": 0.08
+          "Andalucía": 1,
+          "Cataluña": 1,
+          "Comunidad de Madrid": 1,
+          "Comunitat Valenciana": 1,
+          "Galicia": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "País Vasco": 1,
+          "Castilla-La Mancha": 1,
+          "Región de Murcia": 1,
+          "Aragón": 1,
+          "Illes Balears": 1,
+          "Extremadura": 1,
+          "Principado de Asturias": 1,
+          "Navarra": 1,
+          "Cantabria": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
         },
         "color": "oro",
         "titulo": "Habitantes por comunidad",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       }
     },
     {
@@ -67,26 +68,27 @@
       "transicion": "corte",
       "coropleta": {
         "valores": {
-          "Andalucía": 8.66,
-          "Cataluña": 8.12,
-          "Comunidad de Madrid": 7.13,
-          "Comunitat Valenciana": 5.41,
-          "Castilla y León": 2.4,
-          "Canarias": 2.26,
-          "Castilla-La Mancha": 2.12,
-          "Región de Murcia": 1.58,
-          "Aragón": 1.35,
-          "Illes Balears": 1.24,
-          "Extremadura": 1.05,
-          "Navarra": 0.68,
-          "La Rioja": 0.33,
-          "Melilla": 0.09,
-          "Ceuta": 0.08
+          "Andalucía": 1,
+          "Cataluña": 1,
+          "Comunidad de Madrid": 1,
+          "Comunitat Valenciana": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "Castilla-La Mancha": 1,
+          "Región de Murcia": 1,
+          "Aragón": 1,
+          "Illes Balears": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
         },
         "color": "oro",
         "titulo": "Sin el norte",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       }
     },
     {
@@ -99,22 +101,23 @@
       "transicion": "corte",
       "coropleta": {
         "valores": {
-          "Andalucía": 8.66,
-          "Comunidad de Madrid": 7.13,
-          "Castilla y León": 2.4,
-          "Canarias": 2.26,
-          "Castilla-La Mancha": 2.12,
-          "Aragón": 1.35,
-          "Extremadura": 1.05,
-          "Navarra": 0.68,
-          "La Rioja": 0.33,
-          "Melilla": 0.09,
-          "Ceuta": 0.08
+          "Andalucía": 1,
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
         },
         "color": "oro",
         "titulo": "Sin el Mediterráneo",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       }
     },
     {
@@ -127,18 +130,19 @@
       "transicion": "corte",
       "coropleta": {
         "valores": {
-          "Comunidad de Madrid": 7.13,
-          "Castilla y León": 2.4,
-          "Castilla-La Mancha": 2.12,
-          "Aragón": 1.35,
-          "Extremadura": 1.05,
-          "Navarra": 0.68,
-          "La Rioja": 0.33
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
         },
         "color": "oro",
         "titulo": "Sin el sur ni las islas",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       }
     },
     {
@@ -150,31 +154,19 @@
       ],
       "coropleta": {
         "valores": {
-          "Comunidad de Madrid": 7.13,
-          "Castilla y León": 2.4,
-          "Castilla-La Mancha": 2.12,
-          "Aragón": 1.35,
-          "Extremadura": 1.05,
-          "Navarra": 0.68,
-          "La Rioja": 0.33
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
         },
         "color": "oro",
         "titulo": "Las 7 sin costa",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
-      },
-      "tarjeta": {
-        "tipo": "lista",
-        "titulo": "Sobreviven",
-        "items": [
-          "Castilla y León",
-          "Madrid",
-          "Castilla-La Mancha",
-          "Aragón",
-          "Extremadura",
-          "Navarra",
-          "La Rioja"
-        ]
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       }
     },
     {
@@ -186,18 +178,19 @@
       ],
       "coropleta": {
         "valores": {
-          "Comunidad de Madrid": 7.13,
-          "Castilla y León": 2.4,
-          "Castilla-La Mancha": 2.12,
-          "Aragón": 1.35,
-          "Extremadura": 1.05,
-          "Navarra": 0.68,
-          "La Rioja": 0.33
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
         },
         "color": "oro",
         "titulo": "Las 7 sin costa",
         "sufijo": " M hab.",
-        "fuente": "INE, 1/1/2025"
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
       },
       "tarjeta": {
         "tipo": "cifra",
