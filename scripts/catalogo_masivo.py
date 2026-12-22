@@ -46,13 +46,13 @@ def slug(x):
     return re.sub(r"[^a-z0-9]+", "-", x).strip("-")[:60]
 
 
-def licencias(archivos):
+def licencias(archivos, video=False):
     """archivo -> datos de Commons, solo los que valen (libres, ≥ 800 px, foto)."""
     out = {}
     archivos = list(dict.fromkeys(archivos))
     for j in range(0, len(archivos), 50):
         lote = ["File:" + a for a in archivos[j:j + 50]]
-        d = api(COMMONS, action="query", titles="|".join(lote), prop="imageinfo", iiprop="url|size|extmetadata|mime",
+        d = api(COMMONS, action="query", titles="|".join(lote), prop="imageinfo", iiprop="url|size|extmetadata|mime" + ("|duration" if video else ""),
                 iiurlwidth="1600", iiextmetadatafilter="Artist|LicenseShortName|ImageDescription")
         norm = {n["to"]: n["from"] for n in d.get("query", {}).get("normalized", [])}
         for p in d.get("query", {}).get("pages", []):
@@ -62,13 +62,16 @@ def licencias(archivos):
             meta = ii.get("extmetadata", {})
             limpio = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", meta.get(k, {}).get("value", ""))).strip()
             lic = limpio("LicenseShortName") or "?"
-            if not LIBRE.search(lic) or re.search(r"\b(NC|ND)\b", lic) or max(ii.get("width", 0), ii.get("height", 0)) < 800 \
-                    or ii.get("mime") not in MIMES:
+            if not LIBRE.search(lic) or re.search(r"\b(NC|ND)\b", lic) or max(ii.get("width", 0), ii.get("height", 0)) < (640 if video else 800) \
+                    or ii.get("mime") not in (("video/webm", "video/ogg", "application/ogg", "video/mp4", "video/mpeg") if video else MIMES):
                 continue
             nombre = norm.get(p["title"], p["title"])[5:]
             out[nombre] = {"archivo": p["title"][5:], "url": ii.get("thumburl") or ii["url"], "pagina": ii.get("descriptionurl", ""),
                            "ancho": ii.get("width", 0), "alto": ii.get("height", 0), "autor": limpio("Artist")[:120] or "desconocido",
                            "licencia": lic, "descripcion_commons": limpio("ImageDescription")[:200]}
+            if video:
+                out[nombre]["url"] = ii["url"]
+                out[nombre]["segundos"] = round(ii.get("duration", 0) or 0)
         if j and j % 1000 == 0:
             print(f"  {j}/{len(archivos)} comprobadas", flush=True)
     return out
@@ -108,7 +111,7 @@ def de_wikidata(consulta):
     return res
 
 
-def de_commons(categorias, sub=40, maximo=1500):
+def de_commons(categorias, sub=40, maximo=1500, video=False):
     archivos, cats = [], []
     for c in categorias:
         cats.append(c)
@@ -126,7 +129,7 @@ def de_commons(categorias, sub=40, maximo=1500):
                 break
             cont = {"cmcontinue": r["continue"]["cmcontinue"]}
     print(f"  Commons: {len(archivos)} archivos en {len(set(cats))} categorías", flush=True)
-    ok = licencias(archivos)
+    ok = licencias(archivos, video)
     res = {}
     for a, c in ok.items():
         titulo = re.sub(r"\.\w+$", "", a)
@@ -136,13 +139,14 @@ def de_commons(categorias, sub=40, maximo=1500):
 
 def main(solo):
     cfg = json.loads((DIR / "consultas.json").read_text(encoding="utf-8"))
-    tareas = [(g, "wd", q) for g, q in cfg.get("wikidata", {}).items()] + [(g, "cm", c) for g, c in cfg.get("commons", {}).items()]
+    tareas = [(g, "wd", q) for g, q in cfg.get("wikidata", {}).items()] + [(g, "cm", c) for g, c in cfg.get("commons", {}).items()] \
+        + [(g, "vid", c) for g, c in cfg.get("videos_commons", {}).items()]
     for g, tipo, q in tareas:
         if solo and g not in solo:
             continue
         print(f"· {g}", flush=True)
         try:
-            res = de_wikidata(q) if tipo == "wd" else de_commons(q)
+            res = de_wikidata(q) if tipo == "wd" else de_commons(q, video=(tipo == "vid"))
         except Exception as e:
             print(f"AVISO {g}: {e}", flush=True); continue
         if not res:

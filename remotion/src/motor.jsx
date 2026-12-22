@@ -1,7 +1,7 @@
 // Motor genérico: convierte videos/<carpeta>/guion.json + palabras.json en un vídeo.
 // Cada escena empieza en su primera palabra narrada; mapa, etiquetas, rutas y tarjetas se sincronizan solos.
 import React from 'react';
-import {AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
 import {geoOrthographic, geoPath, geoGraticule10, geoInterpolate} from 'd3-geo';
 import paisesGeo from '../public/paises.json';
 import {FPS, TemaProvider, useTema, Mapa, Tarjeta, Subtitulos, bloquesSubtitulos, Cabecera, Cierre, Capitulo, PantallaFinal, ventana, sube} from './comun.jsx';
@@ -109,7 +109,7 @@ function TarjetaEscena({t, e, b}) {
   const horizontal = width > height;
   const alta = d.tipo === 'hemiciclo' || (d.tipo === 'barras' && d.datos.length > 3) || ((d.tipo === 'lista' || d.tipo === 'cronologia') && (d.items || d.filas).length > 3);
   const altaNueva = ['versus', 'pregunta', 'pasos', 'linea', 'organigrama', 'retratos', 'documento'].includes(d.tipo);
-  const y = d.posicion === 'arriba' ? 460 : d.posicion === 'abajo' ? 1000 : e.imagen ? 1000
+  const y = d.posicion === 'arriba' ? 460 : d.posicion === 'abajo' ? 1000 : (e.imagen || e.clip) ? 1000
     : (alta || altaNueva || e.fondo === 'liso') ? 460 : 1000;
   const T = (props) => <Tarjeta t={t} a={a} b={b} offset={OFFSET} y={y} yH={d.posicion === 'abajo' ? 560 : 170} centro={e.fondo === 'liso'} {...props} />;
   const fmt = (v, dec) => v.toFixed(dec).replace('.', ',');
@@ -441,6 +441,25 @@ function Escenario({t, e, i, b, id}) {
   const k = ventana(t, e.s - 0.2, b, 0.35);
   if (k <= 0) return null;
   const u = Math.min(1, Math.max(0, (t - e.s + 0.2) / Math.max(1, b - e.s + 0.2)));
+  // «clip»: vídeo real de archivo o de banco (Commons, Internet Archive, Pexels, Pixabay), sin sonido, recortado por montar.py
+  // a clips/clip<n>.mp4 y con el mismo tratamiento de color que las fotos (tinte: "color" para dejarlo como viene)
+  if (e.clip) {
+    const cl = e.clip;
+    const color = cl.tinte === 'color';
+    const z = 1.04 + 0.06 * Math.min(1, Math.max(0, (t - e.s + 0.2) / Math.max(1, b - e.s + 0.2)));
+    return (
+      <AbsoluteFill style={{...entrada(e.transicion, t, e.s, k, width), overflow: 'hidden', background: C.oscuro}}>
+        <Sequence from={Math.round((e.s - 0.2 + OFFSET) * FPS)} layout="none">
+          <OffthreadVideo src={staticFile(`${id}/clips/clip${i}.mp4`)} muted
+            style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${(cl.foco || [50, 50])[0]}% ${(cl.foco || [50, 50])[1]}%`,
+              transform: `scale(${z})`, filter: color ? 'saturate(0.9) contrast(1.05)' : 'grayscale(1) contrast(1.2) brightness(0.95)'}} />
+        </Sequence>
+        {!color && <AbsoluteFill style={{background: C.oro, mixBlendMode: 'multiply', opacity: 0.25}} />}
+        <AbsoluteFill style={{background: `linear-gradient(180deg, ${C.oscuro}cc 0%, transparent 22%, transparent 50%, ${C.oscuro}f0 100%)`}} />
+        {cl.credito && <div style={{position: 'absolute', right: 24, top: width > height ? 1030 : 150, fontSize: 20, color: '#ffffffaa', fontFamily: C.font, textShadow: '0 1px 4px #000'}}>{cl.credito}</div>}
+      </AbsoluteFill>
+    );
+  }
   if (e.imagen) {
     const im = e.imagen;
     // Movimientos de cámara sobre la imagen: acercar (por defecto), alejar, izquierda, derecha, subir, bajar, detalle, quieta
@@ -546,7 +565,7 @@ function efectos(escenas) {
         ef.push(['whoosh', e.s - 0.45, 0.22]);
       prev = e.cam;
     }
-    if (e.imagen || ['liso', 'globo', 'duo', 'mosaico'].includes(e.fondo)) ef.push(['whoosh', e.s - 0.35, 0.18]);
+    if (e.imagen || e.clip || ['liso', 'globo', 'duo', 'mosaico'].includes(e.fondo)) ef.push(['whoosh', e.s - 0.35, 0.18]);
     if (e.tarjeta) ef.push(['pop', e.s + 0.3, 0.28]);
   });
   return ef;
@@ -605,7 +624,7 @@ function Contenido({guion, palabras, id}) {
   return (
     <AbsoluteFill style={{background: C.fondo}}>
       <Mapa t={t} cam={cam} {...c} relieve={guion.relieve ?? 0.7} atenuar={[...c.atenuar, [fin + 0.3, fin + 99, 0.6]]} />
-      {escenas.map((e, i) => (e.imagen || ['liso', 'duo', 'mosaico'].includes(e.fondo)) && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
+      {escenas.map((e, i) => (e.imagen || e.clip || ['liso', 'duo', 'mosaico'].includes(e.fondo)) && <Escenario key={'f' + i} t={t} e={e} i={i} id={id} b={finDe(i, e.hasta || 0)} />)}
       {escenas.map((e, i) => e.fondo === 'globo' && <Globo key={'g' + i} t={t} e={e} b={finDe(i, e.hasta || 0)} />)}
       {!largo && <Gancho t={t} lineas={guion.gancho} z={escenas[0].z} />}
       {escenas.map((e, i) => e.tarjeta && <TarjetaEscena key={i} t={t} e={{...e, _id: id, _i: i}} b={finDe(i, e.tarjeta.hasta || 0)} />)}

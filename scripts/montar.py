@@ -141,6 +141,96 @@ def imagenes(g, c, pub):
     (c / "imagenes.md").write_text("\n".join(creditos) + "\n", encoding="utf-8")
 
 
+def clips(g, c, pub, horizontal):
+    """Descarga y recorta los clips de vídeo de las escenas (campo «clip») a remotion/public/<id>/clips/clip<n>.mp4.
+
+    - "commons": "File:Nombre.webm"           -> Wikimedia Commons (vídeos de archivo libres: NARA, NASA, noticiarios antiguos)
+    - "archive": "identificador", "archivo"   -> Internet Archive (solo dominio público o CC sin NC/ND)
+    - "pexels": "consulta"                    -> Pexels (necesita el secreto PEXELS_API_KEY; licencia Pexels, uso comercial)
+    - "pixabay": "consulta"                   -> Pixabay (necesita el secreto PIXABAY_API_KEY; licencia Pixabay)
+    - "url": "https://…" o "archivo": "x.mp4" (videos/<carpeta>/clips/)
+    "desde" (segundos) elige el punto de arranque. Si no hay clip, la escena se queda con un fondo oscuro y un AVISO.
+    """
+    import os, time, urllib.parse, urllib.request
+    escenas = [(i, e["clip"]) for i, e in enumerate(g["escenas"]) if e.get("clip")]
+    if not escenas:
+        return
+    (pub / "clips").mkdir(parents=True, exist_ok=True)
+    lineas = ["", "# Clips de vídeo", "", "| Escena | Clip | Autor | Licencia |", "|---|---|---|---|"]
+    orient = "landscape" if horizontal else "portrait"
+
+    def js(url, cab=None):
+        with urllib.request.urlopen(urllib.request.Request(url, headers={**UA, **(cab or {})}), timeout=60) as r:
+            return json.load(r)
+
+    for i, cl in escenas:
+        destino = pub / "clips" / f"clip{i}.mp4"
+        url = autor = lic = fuente = None
+        try:
+            if cl.get("catalogo"):   # clip del catálogo masivo (docs/catalogo/videos_*.json)
+                for f in sorted((RAIZ / "docs" / "catalogo").glob("videos_*.json")):
+                    e = json.loads(f.read_text(encoding="utf-8")).get(cl["catalogo"])
+                    if e:
+                        cl = {**cl, "commons": e["archivo"]}
+                        break
+                else:
+                    raise RuntimeError(f"«{cl['catalogo']}» no está en el catálogo de vídeos")
+            if cl.get("commons"):
+                t = cl["commons"] if cl["commons"].startswith("File:") else "File:" + cl["commons"]
+                d = js("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(
+                    {"action": "query", "titles": t, "prop": "imageinfo", "iiprop": "url|extmetadata", "format": "json", "redirects": "1"}))
+                ii = next(iter(d["query"]["pages"].values()))["imageinfo"][0]
+                meta = ii.get("extmetadata", {})
+                limpio = lambda k: re.sub(r"<[^>]+>", "", meta.get(k, {}).get("value", "")).strip()
+                url, autor, lic, fuente = ii["url"], limpio("Artist") or "desconocido", limpio("LicenseShortName") or "?", ii.get("descriptionurl", t)
+            elif cl.get("archive"):
+                m = js(f"https://archive.org/metadata/{cl['archive']}")
+                lic = m.get("metadata", {}).get("licenseurl", "") or "dominio público (según Internet Archive)"
+                autor = m.get("metadata", {}).get("creator", "Internet Archive")
+                url, fuente = f"https://archive.org/download/{cl['archive']}/{urllib.parse.quote(cl['archivo'])}", f"https://archive.org/details/{cl['archive']}"
+            elif cl.get("pexels"):
+                clave = os.environ.get("PEXELS_API_KEY")
+                if not clave:
+                    raise RuntimeError("falta el secreto PEXELS_API_KEY")
+                d = js("https://api.pexels.com/videos/search?" + urllib.parse.urlencode({"query": cl["pexels"], "orientation": orient, "per_page": 8}),
+                       {"Authorization": clave})
+                v = d["videos"][cl.get("n", 0)]
+                f = sorted([x for x in v["video_files"] if x.get("width")], key=lambda x: abs((x["height"] if not horizontal else x["width"]) - 1920))[0]
+                url, autor, lic, fuente = f["link"], v["user"]["name"] + " (Pexels)", "Licencia de Pexels", v["url"]
+            elif cl.get("pixabay"):
+                clave = os.environ.get("PIXABAY_API_KEY")
+                if not clave:
+                    raise RuntimeError("falta el secreto PIXABAY_API_KEY")
+                d = js("https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": clave, "q": cl["pixabay"][:100], "per_page": 8, "safesearch": "true"}))
+                v = d["hits"][cl.get("n", 0)]
+                vs = v["videos"]
+                url = (vs.get("large") or {}).get("url") or vs["medium"]["url"]
+                autor, lic, fuente = v.get("user", "?") + " (Pixabay)", "Licencia de Pixabay", v.get("pageURL", "")
+            elif cl.get("url"):
+                url, autor, lic, fuente = cl["url"], cl.get("autor", "?"), cl.get("licencia", "?"), cl["url"]
+            if lic and re.search(r"\bNC\b|\bND\b|/by-nc|/by-nd|-nc-|-nd-", lic, re.I):
+                raise RuntimeError(f"licencia {lic} (no vale para un canal monetizado)")
+            tmp = pub / "clips" / f"clip{i}.orig"
+            if cl.get("archivo") and not cl.get("archive"):
+                sh("cp", c / "clips" / cl["archivo"], tmp)
+                autor, lic, fuente = cl.get("autor", "?"), cl.get("licencia", "?"), cl["archivo"]
+            else:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r:
+                    tmp.write_bytes(r.read())
+            esc = "scale=-2:1920,crop=1080:1920" if not horizontal else "scale=1920:-2,crop=1920:1080"
+            sh("ffmpeg", "-v", "error", "-y", "-ss", str(cl.get("desde", 0)), "-stream_loop", "-1", "-i", tmp, "-t", "14", "-an",
+               "-vf", f"{esc},fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", destino)
+            tmp.unlink()
+            lineas.append(f"| {i} | {fuente} | {autor} | {lic} |")
+        except Exception as err:
+            print(f"AVISO clip: escena {i} sin vídeo ({err}); va un fondo oscuro", flush=True)
+            sh("ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x0b1a2a:s={'1920x1080' if horizontal else '1080x1920'}:d=14:r=30",
+               "-c:v", "libx264", "-pix_fmt", "yuv420p", destino)
+        time.sleep(0.5)
+    with open(c / "imagenes.md", "a", encoding="utf-8") as f:
+        f.write("\n".join(lineas) + "\n")
+
+
 def main(carpeta, voz=False, solo_fotogramas=False):
     c = (RAIZ / carpeta).resolve() if not Path(carpeta).is_absolute() else Path(carpeta)
     g = json.loads((c / "guion.json").read_text(encoding="utf-8"))
@@ -153,6 +243,7 @@ def main(carpeta, voz=False, solo_fotogramas=False):
     pub.mkdir(parents=True, exist_ok=True)
     sh("cp", c / "narracion.mp3", pub / "narracion.mp3")
     imagenes(g, c, pub)
+    clips(g, c, pub, g.get("formato") == "largo")
     dur = duracion_audio(c / "narracion.mp3") + (13 if g.get("formato") == "largo" else 4.5)
     if g.get("musica"):
         sh("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-i", RAIZ / "musica" / g["musica"], "-t", f"{dur:.1f}",

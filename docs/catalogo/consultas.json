@@ -1,5 +1,5 @@
 {
-  "_nota": "Recolección masiva de imágenes libres (scripts/catalogo_masivo.py). Cada bloque es una consulta a Wikidata (imagen principal P18 de cada elemento) o una lista de categorías de Wikimedia Commons. Al cambiar este archivo, el workflow «Catálogo masivo» la vuelve a lanzar. Todas las imágenes se comprueban: licencia libre sin NC/ND y al menos 800 px.",
+  "_nota": "Recolección masiva de imágenes libres (scripts/catalogo_masivo.py). Cada bloque es una consulta a Wikidata (imagen principal P18 de cada elemento) o una lista de categorías de Wikimedia Commons. Al cambiar este archivo, el workflow «Catálogo masivo» la vuelve a lanzar. Todas las imágenes se comprueban: licencia libre sin NC/ND y al menos 800 px. «videos_commons» recoge clips de vídeo libres (escena «clip» con «catalogo»).",
   "wikidata": {
     "personas_espana": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 wd:Q5; wdt:P18 ?i; wdt:P27 ?pais; wikibase:sitelinks ?l. VALUES ?pais { wd:Q29 wd:Q80702 } ?e wdt:P106 ?oc. VALUES ?oc { wd:Q82955 wd:Q4964182 wd:Q116 wd:Q189290 wd:Q193391 wd:Q372436 wd:Q201788 wd:Q188094 wd:Q185351 wd:Q2304859 wd:Q11900058 wd:Q250867 wd:Q1930187 wd:Q1622272 } FILTER(?l >= 8) } GROUP BY ?e ORDER BY DESC(?links) LIMIT 2500",
     "personas_mundo": "SELECT ?e (SAMPLE(?i) AS ?img) (MAX(?l) AS ?links) WHERE { ?e wdt:P31 wd:Q5; wdt:P18 ?i; wikibase:sitelinks ?l. FILTER(?l >= 70) ?e wdt:P106 ?oc. VALUES ?oc { wd:Q82955 wd:Q4964182 wd:Q116 wd:Q189290 wd:Q193391 wd:Q372436 wd:Q201788 wd:Q188094 wd:Q185351 wd:Q2304859 wd:Q11900058 wd:Q3242115 wd:Q1930187 } } GROUP BY ?e ORDER BY DESC(?links) LIMIT 3000",
@@ -30,6 +30,27 @@
       "Caricatures of Spanish politicians",
       "Political cartoons",
       "Propaganda posters of the Spanish Civil War"
+    ]
+  },
+  "videos_commons": {
+    "videos_archivo": [
+      "Videos of World War II",
+      "Videos of World War I",
+      "Videos of the Spanish Civil War",
+      "Videos of Spain",
+      "Historical films",
+      "Newsreels",
+      "Videos from the National Archives and Records Administration",
+      "Videos of the Cold War",
+      "Videos of Madrid",
+      "Videos of parliaments",
+      "Videos of military parades",
+      "Videos of NASA",
+      "Videos of Earth from space",
+      "Time-lapse videos of Earth from the ISS",
+      "Videos of protests",
+      "Videos of ships",
+      "Videos of aircraft"
     ]
   }
 }

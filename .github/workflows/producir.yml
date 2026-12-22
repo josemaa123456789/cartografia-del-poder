@@ -56,6 +56,8 @@ jobs:
         env:
           CP_TORCH_CPU: "1"
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
           CP_ELEVEN_MODELO: ${{ vars.CP_ELEVEN_MODELO }}
           CP_HILOS: "2"
