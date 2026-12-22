@@ -82,7 +82,7 @@ The image prefix (LC-USW3) at the Library of Congress image | Public domain | 19
 | kant | [Immanuel Kant - Gemaelde 1.jpg](https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg) | Johann Gottlieb Becker (1720-1782) | Public domain | 1009×1317 |  |
 | mill | [John Stuart Mill by London Stereoscopic Company, c1870.jpg](https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg) | London Stereoscopic Company | Public domain | 1274×1600 |  |
 | burke | [Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland (cropped).jpg](https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg) | desconocido | Public domain | 4281×4962 |  |
-| bodin | — | — | — | — | sin imagen libre de 800 px o más |
+| bodin | [Image david dangers pierre-jean portrait de jean-francois bodin 1766-1829 administrateur et historien s320 458204.jpg](https://commons.wikimedia.org/wiki/File:Image_david_dangers_pierre-jean_portrait_de_jean-francois_bodin_1766-1829_administrateur_et_historien_s320_458204.jpg) | Musée Carnavalet, Histoire de Paris | CC0 | 3000×2964 | Jean François Bodin (1776–1829), French civil-servant and historian MET 31535.jpg, Mademoiselle Bodin, actrice au Théâtre du Vaudeville - portraits - dessins de Chrétien - btv1b53164514t (4 of 4).jpg, Mademoiselle Bodin, actrice au Théâtre du Vaudeville - portraits - dessins de Chrétien - btv1b53164514t (2 of 4).jpg |
 | grocio | [Michiel Jansz van Mierevelt - Hugo de Groot.jpg](https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg) | Workshop of Michiel Jansz. van Mierevelt | Public domain | 4862×5680 |  |
 | vitoria | [Franciscodevictoria.jpg](https://commons.wikimedia.org/wiki/File:Franciscodevictoria.jpg) | Raúl Hernández González Seguir
 Francisco de Vitoria 3 
@@ -182,3 +182,37 @@ Example:  © Ad | CC BY-SA 4.0 | 3360×3426 |  |
 | tierra_noche | [Blue Marble Western Hemisphere.jpg](https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg) | NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS | Public domain | 3718×3718 | Black Marble Americas.jpg, Black Marble - City Lights 2012 (hd animation) (8246896057).jpg, Black Marble - Asia and Australia (8246893143).jpg |
 | canica_azul | [The Blue Marble, AS17-148-22727.jpg](https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg) | Harrison Schmitt / Apollo 17 | Public domain | 6750×6750 |  |
 | corona_castilla | [María de Molina presenta a su hijo a las Cortes de Valladolid 1863 Antonio Gisbert Pérez.JPG](https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_de_Molina_presenta_a_su_hijo_a_las_Cortes_de_Valladolid_1863_Antonio_Gisbert_P%C3%A9rez.JPG) | Antonio Gisbert | Public domain | 3508×2912 |  |
+| union_iberica | [IberianUnionandCouncils.png](https://commons.wikimedia.org/wiki/File:IberianUnionandCouncils.png) | Gabriel Ziegler | CC BY-SA 4.0 | 7030×3542 |  |
+| hendaya | — | — | — | — | sin imagen libre de 800 px o más |
+| penon_velez | [Velez de la Gomera.jpg](https://commons.wikimedia.org/wiki/File:Velez_de_la_Gomera.jpg) | Ignacio Gavira | Public domain | 1136×848 |  |
+| tratado_pirineos | [Traite-Pyrenees.jpg](https://commons.wikimedia.org/wiki/File:Traite-Pyrenees.jpg) | Jacques Laumosnier | Public domain | 1900×1293 |  |
+| imperio_espanol | — | — | — | — | sin imagen libre de 800 px o más |
+| corona_aragon | — | — | — | — | sin imagen libre de 800 px o más |
+| al_andalus | — | — | — | — | sin imagen libre de 800 px o más |
+| reconquista | — | — | — | — | sin imagen libre de 800 px o más |
+| bailen | [La Rendición de Bailén (Casado del Alisal).jpg](https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg) | José Casado del Alisal | Public domain | 3051×2063 |  |
+| guerra_civil | — | — | — | — | sin imagen libre de 800 px o más |
+| formas_gobierno | — | — | — | — | sin imagen libre de 800 px o más |
+| monarquia_constitucional | — | — | — | — | sin imagen libre de 800 px o más |
+| republica_presidencial | — | — | — | — | sin imagen libre de 800 px o más |
+| parlamentarismo | — | — | — | — | sin imagen libre de 800 px o más |
+| federacion | — | — | — | — | sin imagen libre de 800 px o más |
+| olivenza | [Olivenza 05.jpg](https://commons.wikimedia.org/wiki/File:Olivenza_05.jpg) | Jesusccastillo | CC BY-SA 4.0 | 6000×4000 |  |
+| alboran | [Foto aérea Isla de Alborán.jpg](https://commons.wikimedia.org/wiki/File:Foto_a%C3%A9rea_Isla_de_Albor%C3%A1n.jpg) | AlbertoDV | CC0 | 2800×2100 |  |
+| perejil | [Persil Islet and the strait of jibraltar.jpg](https://commons.wikimedia.org/wiki/File:Persil_Islet_and_the_strait_of_jibraltar.jpg) | Mustapha Bassouh | CC BY-SA 4.0 | 3648×2611 |  |
+| chafarinas | — | — | — | — | sin imagen libre de 800 px o más |
+| enclave_baarle | [P1070673Gemeentehuis.JPG](https://commons.wikimedia.org/wiki/File:P1070673Gemeentehuis.JPG) | G.Lanting | CC BY-SA 3.0 | 3264×2448 |  |
+| tratado_lisboa_1668 | — | — | — | — | sin imagen libre de 800 px o más |
+| restauracion_portugal | [Johannes der vierte König zu Portugal und Algarbe etc, ca 1650.png](https://commons.wikimedia.org/wiki/File:Johannes_der_vierte_K%C3%B6nig_zu_Portugal_und_Algarbe_etc,_ca_1650.png) | Unknown authorUnknown author | Public domain | 1894×1452 |  |
+| felipe_iv | [Philip IV of Spain - Velázquez 1644.jpg](https://commons.wikimedia.org/wiki/File:Philip_IV_of_Spain_-_Vel%C3%A1zquez_1644.jpg) | Diego Velázquez | Public domain | 4860×6352 |  |
+| juan_iv_portugal | [Portrait of John, Duke of Braganza c. 1630 (The Royal Castle in Warsaw).png](https://commons.wikimedia.org/wiki/File:Portrait_of_John,_Duke_of_Braganza_c._1630_(The_Royal_Castle_in_Warsaw).png) | Workshop of Peter Paul Rubens | Public domain | 1947×3000 |  |
+| cortes_toledo | — | — | — | — | sin imagen libre de 800 px o más |
+| ley_dhondt | — | — | — | — | sin imagen libre de 800 px o más |
+| circunscripciones | — | — | — | — | sin imagen libre de 800 px o más |
+| tucidides_historia | [Thucydides Manuscript.jpg](https://commons.wikimedia.org/wiki/File:Thucydides_Manuscript.jpg) | Edward Maunde Thompson | Public domain | 1728×1835 |  |
+| atenas_esparta | [Pelop war en.png](https://commons.wikimedia.org/wiki/File:Pelop_war_en.png) | Translator was Kenmayer | CC BY-SA 3.0 | 1800×992 |  |
+| mapa_mundi_1570 | [Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg](https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg) | Abraham Ortelius | Public domain | 12136×8263 |  |
+| mapa_espana_ccaa | — | — | — | — | sin imagen libre de 800 px o más |
+| provincias_espana | — | — | — | — | sin imagen libre de 800 px o más |
+| pacto_1978_firma | [Palacio de la Moncloa, Madrid, España edited.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_la_Moncloa,_Madrid,_Espa%C3%B1a_edited.jpg) | Yeray Díaz Zbida from Melilla, España | CC BY 2.0 | 3504×2272 |  |
+| 23f | — | — | — | — | sin imagen libre de 800 px o más |
