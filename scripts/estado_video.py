@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cambia la visibilidad de un vídeo del canal.
 
-    python scripts/estado_video.py <id> public|unlisted|private [HH:MM]
+    python scripts/estado_video.py <id> public|unlisted|private [HH:MM | AAAA-MM-DD HH:MM]
 
 Con public y una hora (de Madrid), el vídeo queda programado: privado hasta esa hora
 de hoy y entonces YouTube lo hace público. Si esa hora ya ha pasado, se publica ya.
@@ -21,13 +21,16 @@ actual["privacyStatus"] = estado
 
 if estado == "public" and hora:
     madrid = ZoneInfo("Europe/Madrid")
-    h, m = (int(x) for x in hora.split(":"))
     ahora = dt.datetime.now(madrid)
-    cuando = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
+    if " " in hora or "T" in hora:  # «AAAA-MM-DD HH:MM»: otro día
+        cuando = dt.datetime.fromisoformat(hora.replace(" ", "T")).replace(tzinfo=madrid)
+    else:
+        h, m = (int(x) for x in hora.split(":"))
+        cuando = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
     if cuando > ahora + dt.timedelta(minutes=5):
         actual["privacyStatus"] = "private"
         actual["publishAt"] = cuando.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        print(f"Programado para hoy a las {hora} (Madrid).")
+        print(f"Programado para {hora} (Madrid).")
     else:
         print(f"Las {hora} ya han pasado: se publica ahora.")
 

@@ -11,7 +11,7 @@ on:
         required: true
         default: "public"
       hora:
-        description: "Opcional, HH:MM de Madrid: con public, programa la publicación a esa hora de hoy"
+        description: "Opcional, hora de Madrid (HH:MM hoy, o AAAA-MM-DD HH:MM otro día): con public, programa la publicación"
         required: false
         default: ""
 

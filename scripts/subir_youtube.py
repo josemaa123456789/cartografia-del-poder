@@ -73,7 +73,12 @@ def main(carpeta, video, miniatura=None):
         "containsSyntheticMedia": True,   # etiqueta de contenido hecho con IA
     }
     horas = meta.get("publicar_en_horas")
-    if horas:  # programado: privado hasta la hora indicada
+    if meta.get("publicar_el"):  # "AAAA-MM-DDTHH:MM", hora de Madrid
+        from zoneinfo import ZoneInfo
+        cuando = datetime.fromisoformat(meta["publicar_el"]).replace(tzinfo=ZoneInfo("Europe/Madrid"))
+        if cuando > datetime.now(timezone.utc) + timedelta(minutes=20):
+            estado["publishAt"] = cuando.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    elif horas:  # programado: privado hasta la hora indicada
         cuando = datetime.now(timezone.utc) + timedelta(hours=float(horas))
         estado["publishAt"] = cuando.strftime("%Y-%m-%dT%H:%M:%SZ")
 
