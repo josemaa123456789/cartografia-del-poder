@@ -1,0 +1,118 @@
+{
+  "formato": "short",
+  "serie": "Actualidad",
+  "tema": "brasa",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: BOE (Real Decreto 1013/2026; Reales Decretos-ley 45/2026 y 46/2026); elDerecho; Demócrata; Capital; Qué! · Imagen: Wikimedia Commons · Producido con IA",
+  "gancho": [
+    {
+      "txt": "1 DE ENERO",
+      "estilo": "grande",
+      "a": 0.1
+    },
+    {
+      "txt": "LO QUE CAMBIA",
+      "estilo": "oro",
+      "a": 0.6
+    },
+    {
+      "txt": "EN TU BOLSILLO",
+      "estilo": "alerta",
+      "a": 1.1
+    }
+  ],
+  "escenas": [
+    {
+      "texto": "El 1 de enero cambian tres cosas en tu bolsillo.",
+      "fondo": "liso"
+    },
+    {
+      "texto": "Uno: el salario mínimo sube un 5,3 %, hasta 1.286 euros al mes en 14 pagas.",
+      "fondo": "liso",
+      "transicion": "barrido",
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Salario mínimo 2027",
+        "cifra": 1286,
+        "sufijo": " €",
+        "texto": "al mes, en 14 pagas (+5,3 %)",
+        "nota": "En 2026: 1.221 €",
+        "fuente": "BOE, Real Decreto 1013/2026"
+      }
+    },
+    {
+      "texto": "Dos: las pensiones suben un 3,5 %, y las mínimas, hasta un 14,2 %.",
+      "fondo": "liso",
+      "transicion": "barrido",
+      "tarjeta": {
+        "tipo": "barras",
+        "titulo": "Subida de las pensiones en 2027",
+        "sufijo": " %",
+        "datos": [
+          {
+            "etiqueta": "Contributivas",
+            "valor": 3.5
+          },
+          {
+            "etiqueta": "No contributivas",
+            "valor": 14.1
+          },
+          {
+            "etiqueta": "Mínimas (hasta)",
+            "valor": 14.2,
+            "destacar": true
+          }
+        ],
+        "fuente": "BOE, Real Decreto-ley 46/2026"
+      }
+    },
+    {
+      "texto": "Pero esa subida va por decreto, y el Congreso aún tiene que convalidarla.",
+      "imagen": {
+        "catalogo": "congreso_diputados",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC BY-SA 4.0"
+      },
+      "transicion": "cortinilla",
+      "tarjeta": {
+        "tipo": "texto",
+        "antetitulo": "Pensiones",
+        "titulo": "Falta la convalidación",
+        "texto": "El Congreso tiene 30 días para votar el decreto.",
+        "fuente": "Capital; Qué!"
+      }
+    },
+    {
+      "texto": "Tres: los descuentos del transporte público siguen durante todo 2027.",
+      "fondo": "liso",
+      "transicion": "barrido",
+      "tarjeta": {
+        "tipo": "texto",
+        "antetitulo": "Transporte público",
+        "titulo": "Descuentos prorrogados",
+        "destacado": "todo 2027",
+        "texto": "Abonos de Cercanías, Rodalies, autobús y abono único.",
+        "fuente": "BOE, Real Decreto-ley 45/2026; Demócrata"
+      }
+    },
+    {
+      "texto": "¿Cuál de los tres te toca a ti? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "1 de enero de 2027",
+        "pregunta": "¿Cuál te toca?",
+        "opciones": [
+          "El salario mínimo",
+          "La pensión",
+          "El abono de transporte"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}

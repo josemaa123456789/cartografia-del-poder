@@ -1,0 +1,699 @@
+{
+  "formato": "largo",
+  "serie": "Clase completa",
+  "tema": "papel",
+  "musica": "Silent_Partner_-_Grass.mp3",
+  "cierre": "Fuentes: Constitución española (BOE); Wikipedia (List of countries by system of government; Monarchy); La Nación; admin.ch; Constitución francesa de 1958 · Imágenes: Wikimedia Commons · Mapas: Natural Earth · Producido con IA",
+  "escenas": [
+    {
+      "texto": "El artículo uno de la Constitución española dice que la forma política del Estado es la monarquía parlamentaria. Pero en el mundo hay más de diez formas distintas de gobernar un país, y en algunas el que manda no lo elige nadie.",
+      "imagen": {
+        "catalogo": "constitucion_1978",
+        "foco": [
+          50,
+          40
+        ],
+        "mov": "acercar",
+        "credito": "Wikimedia Commons · dominio público"
+      },
+      "tarjeta": {
+        "tipo": "cita",
+        "texto": "La forma política del Estado español es la Monarquía parlamentaria.",
+        "autor": "Constitución española",
+        "obra": "Artículo 1.3 (1978)",
+        "fuente": "BOE"
+      }
+    },
+    {
+      "texto": "En este vídeo vemos cada forma de gobierno, con un país de ejemplo y quién tiene de verdad el poder en cada una. Al final, una pregunta: ¿cuál de estos sistemas te parece que reparte mejor el poder?",
+      "cam": [
+        15,
+        25,
+        150
+      ],
+      "resalte": {
+        "ESP": "oro",
+        "GBR": "oro",
+        "SAU": "oro",
+        "USA": "oro",
+        "DEU": "oro",
+        "FRA": "oro",
+        "CHE": "oro",
+        "IRN": "oro",
+        "CHN": "oro"
+      }
+    },
+    {
+      "texto": "Antes de empezar, dos preguntas que sirven para todos los casos. La primera: ¿el jefe del Estado es un rey o un presidente? La segunda: ¿quién gobierna de verdad, y quién puede echarlo?",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pasos",
+        "titulo": "Dos preguntas para cualquier país",
+        "pasos": [
+          "¿Rey o presidente?",
+          "¿Quién gobierna?",
+          "¿Quién puede echarlo?"
+        ]
+      }
+    },
+    {
+      "texto": "Aristóteles ya hacía estas preguntas hace más de dos mil trescientos años: distinguía el gobierno de uno, el de unos pocos y el de muchos. Casi todo lo que vamos a ver son variaciones de esa idea.",
+      "imagen": {
+        "catalogo": "aristoteles",
+        "foco": [
+          50,
+          30
+        ],
+        "mov": "alejar",
+        "credito": "Palazzo Altemps · dominio público"
+      },
+      "tarjeta": {
+        "tipo": "pasos",
+        "titulo": "Aristóteles: quién gobierna",
+        "pasos": [
+          "Uno",
+          "Unos pocos",
+          "Muchos"
+        ]
+      }
+    },
+    {
+      "texto": "Empezamos por casa. En una monarquía parlamentaria, el rey es el jefe del Estado, pero no gobierna. Representa al país, firma las leyes y nombra al presidente que propone el Parlamento, pero no decide la política.",
+      "capitulo": "Monarquía parlamentaria",
+      "num": 1,
+      "cam": [
+        -3.7,
+        40.4,
+        14
+      ],
+      "resalte": {
+        "ESP": "oro"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "Monarquía parlamentaria",
+        "definicion": "El rey es jefe del Estado sin poder político; gobierna quien tiene la confianza del Parlamento.",
+        "antes_ejemplo": "Ejemplo:",
+        "ejemplo": "España, Reino Unido, Japón, Suecia",
+        "fuente": "Constitución española, art. 1.3 y 56"
+      }
+    },
+    {
+      "texto": "Quien gobierna es el presidente o el primer ministro, y depende del Parlamento: si pierde una moción de censura, cae. Así funcionan España, Reino Unido, Japón, Suecia o los Países Bajos.",
+      "cam": [
+        10,
+        45,
+        70
+      ],
+      "resalte": {
+        "ESP": "oro",
+        "GBR": "oro",
+        "SWE": "oro",
+        "NLD": "oro",
+        "NOR": "oro",
+        "DNK": "oro",
+        "BEL": "oro"
+      },
+      "transicion": "barrido"
+    },
+    {
+      "texto": "Reino Unido tiene un caso curioso: su rey es también jefe del Estado de otros catorce países, como Canadá, Australia o Nueva Zelanda. Son los quince reinos de la Commonwealth.",
+      "imagen": {
+        "catalogo": "westminster",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC0"
+      },
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Reinos de la Commonwealth",
+        "cifra": 15,
+        "texto": "países con el mismo rey",
+        "fuente": "Wikipedia, Monarchy"
+      }
+    },
+    {
+      "texto": "En el otro extremo está la monarquía absoluta: el rey no solo reina, también gobierna, legisla y no responde ante ningún parlamento elegido. Es la forma que tenía Europa antes de las revoluciones.",
+      "capitulo": "Monarquía absoluta",
+      "num": 2,
+      "imagen": {
+        "catalogo": "luis_xiv",
+        "foco": [
+          50,
+          25
+        ],
+        "mov": "acercar",
+        "credito": "Hyacinthe Rigaud · dominio público"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "Monarquía absoluta",
+        "definicion": "El rey concentra el poder de gobernar y de hacer leyes, sin un parlamento elegido que lo controle.",
+        "antes_ejemplo": "Hoy:",
+        "ejemplo": "Arabia Saudí, Brunéi, Omán, Esuatini, el Vaticano",
+        "fuente": "Wikipedia, Monarchy; La Nación"
+      }
+    },
+    {
+      "texto": "Hoy quedan pocas: Arabia Saudí, Brunéi, Omán, Esuatini en el sur de África, y el Vaticano, donde el monarca absoluto es el papa y no hereda el cargo: lo eligen los cardenales.",
+      "cam": [
+        30,
+        20,
+        90
+      ],
+      "resalte": {
+        "SAU": "oro",
+        "BRN": "oro",
+        "OMN": "oro",
+        "SWZ": "oro"
+      },
+      "transicion": "barrido",
+      "etiquetas": [
+        {
+          "p": [
+            45,
+            24
+          ],
+          "txt": "ARABIA SAUDÍ",
+          "estilo": "oro",
+          "tam": 30
+        },
+        {
+          "p": [
+            57,
+            21
+          ],
+          "txt": "OMÁN",
+          "estilo": "oro",
+          "tam": 26
+        },
+        {
+          "p": [
+            31.5,
+            -26.5
+          ],
+          "txt": "ESUATINI",
+          "estilo": "oro",
+          "tam": 26
+        }
+      ]
+    },
+    {
+      "texto": "Entre los dos extremos hay monarquías donde el rey tiene poder real aunque haya parlamento. En Jordania, el rey puede vetar leyes y disolver el parlamento. En Marruecos, el rey sigue teniendo mucho peso, aunque recortó sus poderes en dos mil once.",
+      "cam": [
+        10,
+        32,
+        30
+      ],
+      "resalte": {
+        "MAR": "oro",
+        "JOR": "oro"
+      },
+      "etiquetas": [
+        {
+          "p": [
+            -6.5,
+            32
+          ],
+          "txt": "MARRUECOS",
+          "estilo": "oro",
+          "tam": 30
+        },
+        {
+          "p": [
+            36.5,
+            31
+          ],
+          "txt": "JORDANIA",
+          "estilo": "oro",
+          "tam": 30
+        }
+      ]
+    },
+    {
+      "texto": "Pasamos a las repúblicas: el jefe del Estado no es un rey, sino un presidente elegido. Y la primera gran familia es la república presidencial.",
+      "capitulo": "República presidencial",
+      "num": 3,
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "titular",
+        "antetitulo": "Sin rey",
+        "texto": "LAS REPÚBLICAS",
+        "destacar": [
+          1
+        ]
+      }
+    },
+    {
+      "texto": "Aquí el presidente es a la vez jefe del Estado y jefe del Gobierno. Lo eligen los ciudadanos, no el Parlamento, y el Parlamento no puede echarlo por una simple votación de confianza.",
+      "imagen": {
+        "catalogo": "capitolio",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC BY-SA 3.0"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "República presidencial",
+        "definicion": "El presidente, elegido por los ciudadanos, es jefe del Estado y del Gobierno; el Congreso no puede echarlo con una moción de censura.",
+        "antes_ejemplo": "Ejemplo:",
+        "ejemplo": "Estados Unidos, Brasil, México, Argentina",
+        "fuente": "Wikipedia, List of countries by system of government"
+      }
+    },
+    {
+      "texto": "Es el modelo de Estados Unidos, y de casi toda América Latina: México, Brasil, Argentina o Colombia. La idea viene de Montesquieu: separar bien los poderes para que ninguno domine a los otros.",
+      "cam": [
+        -75,
+        10,
+        110
+      ],
+      "resalte": {
+        "USA": "oro",
+        "MEX": "oro",
+        "BRA": "oro",
+        "ARG": "oro",
+        "COL": "oro",
+        "CHL": "oro",
+        "PER": "oro"
+      },
+      "transicion": "barrido"
+    },
+    {
+      "texto": "El presidente gobierna, el Congreso hace las leyes y los jueces las interpretan. Para quitar al presidente antes de tiempo hace falta un juicio político, y es muy difícil.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "organigrama",
+        "titulo": "Separación de poderes",
+        "raiz": "Ciudadanos",
+        "ramas": [
+          {
+            "nombre": "Presidente",
+            "texto": "Gobierna"
+          },
+          {
+            "nombre": "Congreso",
+            "texto": "Hace las leyes"
+          },
+          {
+            "nombre": "Jueces",
+            "texto": "Las interpretan"
+          }
+        ],
+        "fuente": "Montesquieu, El espíritu de las leyes (1748)"
+      }
+    },
+    {
+      "texto": "La segunda familia es la república parlamentaria. Se parece mucho a la monarquía parlamentaria, pero en lugar de un rey, el jefe del Estado es un presidente con poco poder.",
+      "capitulo": "República parlamentaria",
+      "num": 4,
+      "imagen": {
+        "catalogo": "reichstag",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "acercar",
+        "credito": "Wikimedia Commons · CC BY-SA 4.0"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "República parlamentaria",
+        "definicion": "Un presidente con funciones sobre todo simbólicas; gobierna un canciller o primer ministro que depende del Parlamento.",
+        "antes_ejemplo": "Ejemplo:",
+        "ejemplo": "Alemania, Italia, Grecia, Irlanda",
+        "fuente": "Wikipedia, List of countries by system of government"
+      }
+    },
+    {
+      "texto": "En Alemania manda el canciller, que elige el Parlamento. El presidente de la República firma, representa y poco más. Igual pasa en Italia, Grecia, Irlanda o Austria.",
+      "cam": [
+        12,
+        46,
+        28
+      ],
+      "resalte": {
+        "DEU": "oro",
+        "ITA": "oro",
+        "GRC": "oro",
+        "IRL": "oro",
+        "AUT": "oro"
+      },
+      "transicion": "barrido"
+    },
+    {
+      "texto": "Francia inventó una mezcla: la república semipresidencial. Aquí hay dos cabezas. Un presidente elegido por los ciudadanos, con mucho poder, y un primer ministro que necesita el apoyo de la Asamblea.",
+      "capitulo": "República semipresidencial",
+      "num": 5,
+      "cam": [
+        2.3,
+        46.5,
+        14
+      ],
+      "resalte": {
+        "FRA": "oro"
+      },
+      "tarjeta": {
+        "tipo": "versus",
+        "titulo": "Francia: dos cabezas",
+        "izq": {
+          "nombre": "Presidente",
+          "items": [
+            "Elegido por los ciudadanos",
+            "Política exterior y defensa",
+            "Puede disolver la Asamblea"
+          ],
+          "color": "oro"
+        },
+        "der": {
+          "nombre": "Primer ministro",
+          "items": [
+            "Lo nombra el presidente",
+            "Depende de la Asamblea",
+            "Gobierno del día a día"
+          ],
+          "color": "rojo"
+        },
+        "fuente": "Constitución francesa de 1958"
+      }
+    },
+    {
+      "texto": "Si el presidente y la Asamblea son del mismo color, el presidente manda mucho. Si no, tiene que compartir el poder con un primer ministro rival. Los franceses lo llaman cohabitación. Portugal y Rumanía también usan variantes de este modelo.",
+      "cam": [
+        0,
+        45,
+        40
+      ],
+      "resalte": {
+        "FRA": "oro",
+        "PRT": "oro",
+        "ROU": "oro"
+      },
+      "transicion": "barrido"
+    },
+    {
+      "texto": "Ahora, el sistema más raro de Europa: el de Suiza. No tiene un presidente que mande. El Gobierno es un consejo de siete personas, el Consejo Federal, que deciden en grupo.",
+      "capitulo": "Directorio: Suiza",
+      "num": 6,
+      "cam": [
+        8.2,
+        46.8,
+        6
+      ],
+      "resalte": {
+        "CHE": "oro"
+      },
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Consejo Federal suizo",
+        "cifra": 7,
+        "texto": "personas gobiernan a la vez",
+        "fuente": "admin.ch; Wikipedia"
+      }
+    },
+    {
+      "texto": "Cada año, uno de los siete hace de presidente, pero solo preside las reuniones y representa al país. Al año siguiente le toca a otro. Y los suizos votan en referéndum varias veces al año: el poder está repartido a propósito.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pasos",
+        "titulo": "Suiza: la presidencia rota",
+        "pasos": [
+          "7 consejeros",
+          "1 preside cada año",
+          "Al año siguiente, otro"
+        ]
+      }
+    },
+    {
+      "texto": "En una teocracia, el poder político se justifica por la religión, y la última palabra la tienen líderes religiosos. El caso más claro hoy es Irán.",
+      "capitulo": "Teocracia",
+      "num": 7,
+      "cam": [
+        53,
+        32,
+        22
+      ],
+      "resalte": {
+        "IRN": "oro"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "Teocracia",
+        "definicion": "El poder se ejerce en nombre de la religión y la autoridad religiosa está por encima de los cargos elegidos.",
+        "antes_ejemplo": "Ejemplo:",
+        "ejemplo": "Irán, el Vaticano",
+        "fuente": "Wikipedia, List of countries by system of government"
+      }
+    },
+    {
+      "texto": "Irán tiene presidente y parlamento elegidos, pero por encima de ellos está el líder supremo, un clérigo que controla el ejército, la justicia y quién puede presentarse a las elecciones. El Vaticano también es una teocracia, además de una monarquía.",
+      "imagen": {
+        "catalogo": "palacio-apostolico-vaticano-q145093",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC BY-SA 4.0"
+      },
+      "transicion": "cortinilla",
+      "tarjeta": {
+        "tipo": "organigrama",
+        "titulo": "Irán: quién está arriba",
+        "raiz": "Líder supremo",
+        "ramas": [
+          {
+            "nombre": "Presidente",
+            "texto": "Elegido"
+          },
+          {
+            "nombre": "Parlamento",
+            "texto": "Elegido"
+          },
+          {
+            "nombre": "Justicia y ejército",
+            "texto": "Los controla el líder"
+          }
+        ],
+        "fuente": "Wikipedia"
+      }
+    },
+    {
+      "texto": "En un Estado de partido único, la Constitución da el poder a un solo partido. Puede haber elecciones, pero no se puede votar para que gobierne otro.",
+      "capitulo": "Estado de partido único",
+      "num": 8,
+      "imagen": {
+        "catalogo": "ciudad_prohibida",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC BY-SA 3.0"
+      },
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "Estado de partido único",
+        "definicion": "Un solo partido tiene reconocido el poder; no hay alternancia posible por las urnas.",
+        "antes_ejemplo": "Ejemplo:",
+        "ejemplo": "China, Vietnam, Laos, Cuba, Corea del Norte, Eritrea",
+        "fuente": "Wikipedia, List of countries by system of government"
+      }
+    },
+    {
+      "texto": "Es el caso de China, Vietnam, Laos, Cuba, Corea del Norte y Eritrea. En China, el cargo que más pesa no es el de presidente del país, sino el de secretario general del Partido Comunista.",
+      "cam": [
+        105,
+        25,
+        80
+      ],
+      "resalte": {
+        "CHN": "oro",
+        "VNM": "oro",
+        "LAO": "oro",
+        "PRK": "oro",
+        "CUB": "oro",
+        "ERI": "oro"
+      },
+      "transicion": "barrido",
+      "etiquetas": [
+        {
+          "p": [
+            103,
+            35
+          ],
+          "txt": "CHINA",
+          "estilo": "oro",
+          "tam": 34
+        },
+        {
+          "p": [
+            106,
+            16
+          ],
+          "txt": "VIETNAM",
+          "estilo": "oro",
+          "tam": 24
+        }
+      ]
+    },
+    {
+      "texto": "Y queda una forma que no está en ninguna Constitución: la dictadura militar. El ejército toma el poder con un golpe de Estado y gobierna sin elecciones, normalmente prometiendo que será algo temporal.",
+      "capitulo": "Dictadura militar",
+      "num": 9,
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "concepto",
+        "categoria": "Forma de gobierno",
+        "termino": "Junta o dictadura militar",
+        "definicion": "Los militares gobiernan tras un golpe de Estado, sin elecciones y con la Constitución suspendida.",
+        "antes_ejemplo": "En España:",
+        "ejemplo": "Primo de Rivera, 1923-1930",
+        "fuente": "Wikipedia"
+      }
+    },
+    {
+      "texto": "España lo vivió en mil novecientos veintitrés: el general Miguel Primo de Rivera dio un golpe, suspendió la Constitución y gobernó siete años con el permiso del rey Alfonso Trece.",
+      "imagen": {
+        "catalogo": "miguel-primo-de-rivera-y-orbaneja-q192894",
+        "foco": [
+          50,
+          28
+        ],
+        "mov": "acercar",
+        "credito": "Kaulak · Wikimedia Commons · CC0"
+      },
+      "transicion": "cortinilla",
+      "tarjeta": {
+        "tipo": "texto",
+        "antetitulo": "13 de septiembre de 1923",
+        "titulo": "Golpe de Primo de Rivera",
+        "texto": "Dictadura hasta 1930, con el rey Alfonso XIII.",
+        "fuente": "Wikipedia; Real Academia de la Historia"
+      }
+    },
+    {
+      "texto": "Una cosa más, que se confunde mucho: cómo se reparte el poder dentro del país no es lo mismo que la forma de gobierno. Un país puede ser federal, como Alemania o Estados Unidos, o unitario, como Francia.",
+      "capitulo": "Federal, unitario… y España",
+      "num": 10,
+      "cam": [
+        10,
+        45,
+        40
+      ],
+      "resalte": {
+        "DEU": "oro",
+        "FRA": "rojo",
+        "ESP": "oro"
+      },
+      "tarjeta": {
+        "tipo": "versus",
+        "titulo": "Cómo se reparte el poder dentro",
+        "izq": {
+          "nombre": "Federal",
+          "items": [
+            "Estados con poder propio",
+            "Alemania, EE. UU., Suiza"
+          ],
+          "color": "oro"
+        },
+        "der": {
+          "nombre": "Unitario",
+          "items": [
+            "El poder está en el centro",
+            "Francia, Portugal"
+          ],
+          "color": "rojo"
+        },
+        "fuente": "Wikipedia"
+      }
+    },
+    {
+      "texto": "España está en medio: no se llama federal, pero sus diecisiete comunidades autónomas tienen parlamento y gobierno propios. Por eso se dice que es un Estado autonómico.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Andalucía": 1,
+          "Aragón": 1,
+          "Principado de Asturias": 1,
+          "Canarias": 1,
+          "Cantabria": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Cataluña": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "Galicia": 1,
+          "Illes Balears": 1,
+          "La Rioja": 1,
+          "Comunidad de Madrid": 1,
+          "Región de Murcia": 1,
+          "País Vasco": 1,
+          "Comunitat Valenciana": 1
+        },
+        "color": "oro",
+        "leyenda": false
+      },
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Estado autonómico",
+        "cifra": 17,
+        "texto": "comunidades con parlamento propio",
+        "fuente": "Constitución española, título VIII"
+      }
+    },
+    {
+      "texto": "Resumiendo: monarquía parlamentaria, monarquía absoluta, república presidencial, parlamentaria y semipresidencial, el directorio suizo, la teocracia, el partido único y la dictadura militar. Nueve formas de responder a la misma pregunta: quién manda y quién puede echarlo.",
+      "capitulo": "Resumen",
+      "num": 11,
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "lista",
+        "titulo": "Nueve formas de gobierno",
+        "items": [
+          "Monarquía parlamentaria",
+          "Monarquía absoluta",
+          "República presidencial",
+          "República parlamentaria",
+          "Semipresidencial",
+          "Directorio",
+          "Teocracia",
+          "Partido único",
+          "Dictadura militar"
+        ]
+      }
+    },
+    {
+      "texto": "¿Cuál de estos sistemas crees que reparte mejor el poder? Te leo en comentarios. Y si quieres más clases como esta, suscríbete: cada semana explicamos una idea del poder con un caso real.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Formas de gobierno",
+        "pregunta": "¿Cuál reparte mejor el poder?",
+        "opciones": [
+          "Parlamentaria",
+          "Presidencial",
+          "Semipresidencial",
+          "Directorio suizo"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}

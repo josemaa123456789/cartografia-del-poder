@@ -1,0 +1,215 @@
+{
+  "formato": "short",
+  "serie": "Mapas que explican",
+  "tema": "glaciar",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: Xataka; Wikipedia (Llívia, Peñón de Vélez de la Gomera); El Orden Mundial; Público; elDiario.es · Imágenes: Wikimedia Commons · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {
+      "txt": "ESPAÑA",
+      "estilo": "grande",
+      "a": 0.1
+    },
+    {
+      "txt": "TIENE 3 FRONTERAS",
+      "estilo": "oro",
+      "a": 0.6
+    },
+    {
+      "txt": "QUE NO TIENEN SENTIDO",
+      "estilo": "alerta",
+      "a": 1.2
+    }
+  ],
+  "escenas": [
+    {
+      "texto": "España tiene tres fronteras que parecen un error.",
+      "cam": [
+        -3.5,
+        39.5,
+        16
+      ],
+      "resalte": {
+        "ESP": "oro",
+        "FRA": "rojo",
+        "MAR": "rojo"
+      },
+      "marcadores": [
+        {
+          "p": [
+            1.98,
+            42.46
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        },
+        {
+          "p": [
+            -1.76,
+            43.34
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        },
+        {
+          "p": [
+            -4.3,
+            35.17
+          ],
+          "tipo": "explosion",
+          "color": "rojo"
+        }
+      ]
+    },
+    {
+      "texto": "La primera es Llívia: un pueblo español rodeado por Francia.",
+      "fondo": "liso",
+      "transicion": "barrido",
+      "tarjeta": {
+        "tipo": "titular",
+        "antetitulo": "Llívia · Cerdaña",
+        "texto": "UN PUEBLO ESPAÑOL DENTRO DE FRANCIA",
+        "destacar": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "texto": "En 1659, España cedió 33 pueblos a Francia. Llívia era una villa, no un pueblo, y se quedó.",
+      "imagen": {
+        "catalogo": "llivia",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "paneo",
+        "credito": "Wikimedia Commons · CC0"
+      },
+      "tarjeta": {
+        "tipo": "documento",
+        "titulo": "Tratado de los Pirineos",
+        "articulo": "1659 · la Cerdaña (resumen)",
+        "antes": "Francia se queda",
+        "destacado": "33 pueblos",
+        "despues": "de la Cerdaña. Llívia, por ser villa, sigue siendo española.",
+        "fuente": "Xataka; Wikipedia"
+      }
+    },
+    {
+      "texto": "La segunda es la isla de los Faisanes, en el río Bidasoa. Cambia de país cada seis meses.",
+      "imagen": {
+        "catalogo": "isla_faisanes",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "acercar",
+        "credito": "Wikimedia Commons · CC BY 2.5"
+      },
+      "transicion": "cortinilla",
+      "tarjeta": {
+        "tipo": "versus",
+        "titulo": "Isla de los Faisanes",
+        "izq": {
+          "nombre": "España",
+          "items": [
+            "De febrero",
+            "a julio"
+          ],
+          "color": "oro"
+        },
+        "der": {
+          "nombre": "Francia",
+          "items": [
+            "De agosto",
+            "a enero"
+          ],
+          "color": "rojo"
+        },
+        "fuente": "El Orden Mundial; Público"
+      }
+    },
+    {
+      "texto": "Ahora mismo es francesa. El 1 de febrero vuelve a ser española.",
+      "fondo": "liso",
+      "transicion": "corte",
+      "tarjeta": {
+        "tipo": "titular",
+        "antetitulo": "Isla de los Faisanes",
+        "texto": "AHORA MISMO ES FRANCESA",
+        "destacar": [
+          3
+        ]
+      }
+    },
+    {
+      "texto": "La tercera es el Peñón de Vélez de la Gomera. Hasta 1930 era una isla.",
+      "imagen": {
+        "catalogo": "penon_velez",
+        "foco": [
+          50,
+          50
+        ],
+        "mov": "alejar",
+        "credito": "Wikimedia Commons · dominio público"
+      },
+      "transicion": "barrido"
+    },
+    {
+      "texto": "Hoy lo une a Marruecos una lengua de arena de 85 metros: una de las fronteras más cortas del mundo.",
+      "cam": [
+        -4.3,
+        35.3,
+        4
+      ],
+      "resalte": {
+        "MAR": "rojo"
+      },
+      "marcadores": [
+        {
+          "p": [
+            -4.3,
+            35.17
+          ],
+          "tipo": "explosion",
+          "color": "oro"
+        }
+      ],
+      "etiquetas": [
+        {
+          "p": [
+            -4.3,
+            35.5
+          ],
+          "txt": "PEÑÓN DE VÉLEZ",
+          "estilo": "oro",
+          "tam": 40
+        }
+      ],
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Frontera con Marruecos",
+        "cifra": 85,
+        "sufijo": " m",
+        "texto": "Una de las más cortas del mundo",
+        "fuente": "Wikipedia; elDiario.es"
+      }
+    },
+    {
+      "texto": "¿Cuál te parece más rara? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Fronteras de España",
+        "pregunta": "¿Cuál es la más rara?",
+        "opciones": [
+          "Llívia",
+          "La isla de los Faisanes",
+          "El Peñón de Vélez"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}

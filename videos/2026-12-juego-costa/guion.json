@@ -1,0 +1,232 @@
+{
+  "formato": "short",
+  "serie": "Mapas que explican",
+  "tema": "noche",
+  "musica": "Silent_Partner_-_Ether.mp3",
+  "cierre": "Fuentes: INE (Estadística continua de población, 1/1/2025, vía CaixaBank); Ministerio de Agricultura, Anuario de Estadística 2025 (superficie) · Mapas: Natural Earth · Producido con IA",
+  "gancho": [
+    {
+      "txt": "SI TU COMUNIDAD",
+      "estilo": "grande",
+      "a": 0.1
+    },
+    {
+      "txt": "TIENE COSTA,",
+      "estilo": "oro",
+      "a": 0.6
+    },
+    {
+      "txt": "DESAPARECE",
+      "estilo": "alerta",
+      "a": 1.1
+    }
+  ],
+  "escenas": [
+    {
+      "texto": "Si tu comunidad tiene costa, desaparece. ¿Qué queda de España?",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Andalucía": 1,
+          "Cataluña": 1,
+          "Comunidad de Madrid": 1,
+          "Comunitat Valenciana": 1,
+          "Galicia": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "País Vasco": 1,
+          "Castilla-La Mancha": 1,
+          "Región de Murcia": 1,
+          "Aragón": 1,
+          "Illes Balears": 1,
+          "Extremadura": 1,
+          "Principado de Asturias": 1,
+          "Navarra": 1,
+          "Cantabria": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
+        },
+        "color": "oro",
+        "titulo": "Habitantes por comunidad",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      }
+    },
+    {
+      "texto": "Adiós a Galicia, Asturias, Cantabria y el País Vasco.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Andalucía": 1,
+          "Cataluña": 1,
+          "Comunidad de Madrid": 1,
+          "Comunitat Valenciana": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "Castilla-La Mancha": 1,
+          "Región de Murcia": 1,
+          "Aragón": 1,
+          "Illes Balears": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
+        },
+        "color": "oro",
+        "titulo": "Sin el norte",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      }
+    },
+    {
+      "texto": "Fuera Cataluña, Valencia, Murcia y Baleares.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Andalucía": 1,
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Canarias": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1,
+          "Melilla": 1,
+          "Ceuta": 1
+        },
+        "color": "oro",
+        "titulo": "Sin el Mediterráneo",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      }
+    },
+    {
+      "texto": "Y se van Andalucía, Canarias, Ceuta y Melilla.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "transicion": "corte",
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
+        },
+        "color": "oro",
+        "titulo": "Sin el sur ni las islas",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      }
+    },
+    {
+      "texto": "Quedan siete comunidades sin una sola playa.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
+        },
+        "color": "oro",
+        "titulo": "Las 7 sin costa",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      }
+    },
+    {
+      "texto": "Se quedan con más de la mitad del territorio: el 57 %.",
+      "cam": [
+        -3.7,
+        40,
+        14
+      ],
+      "coropleta": {
+        "valores": {
+          "Comunidad de Madrid": 1,
+          "Castilla y León": 1,
+          "Castilla-La Mancha": 1,
+          "Aragón": 1,
+          "Extremadura": 1,
+          "Navarra": 1,
+          "La Rioja": 1
+        },
+        "color": "oro",
+        "titulo": "Las 7 sin costa",
+        "sufijo": " M hab.",
+        "fuente": "INE, 1/1/2025",
+        "leyenda": false
+      },
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Territorio que queda",
+        "cifra": 57,
+        "sufijo": " %",
+        "texto": "285.459 de 504.755 km²",
+        "fuente": "Anuario de Estadística 2025"
+      }
+    },
+    {
+      "texto": "Pero solo con el 31 % de la gente: unos 15 millones de personas.",
+      "fondo": "liso",
+      "transicion": "corte",
+      "tarjeta": {
+        "tipo": "cifra",
+        "antetitulo": "Población que queda",
+        "cifra": 31,
+        "sufijo": " %",
+        "texto": "15,1 de 49,1 millones",
+        "fuente": "INE, 1 de enero de 2025"
+      }
+    },
+    {
+      "texto": "¿Tu comunidad sobrevive? Te leo en comentarios.",
+      "fondo": "liso",
+      "tarjeta": {
+        "tipo": "pregunta",
+        "antetitulo": "Si tu comunidad tiene costa…",
+        "pregunta": "¿La tuya sobrevive?",
+        "opciones": [
+          "Sí, sobrevivo",
+          "No, desaparezco"
+        ],
+        "revelar": 99
+      }
+    }
+  ]
+}

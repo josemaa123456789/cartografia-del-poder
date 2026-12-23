@@ -6,3 +6,6 @@ remotion/node_modules/
 remotion/out/
 remotion/public/*.mp3
 __pycache__/
+remotion/public/relieve/
+videos/zz-*/
+remotion/public/zz-*/

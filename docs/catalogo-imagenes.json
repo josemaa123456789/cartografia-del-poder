@@ -1,0 +1,2807 @@
+{
+ "_nota": "Catálogo de imágenes de archivo. Cada entrada: «buscar» (consulta en Wikimedia Commons) y, si se conoce, «commons» (nombres exactos). El flujo «Catálogo de imágenes» (catalogo-imagenes.yml) lo comprueba y escribe docs/catalogo-imagenes.md con el archivo elegido, autor, licencia y una hoja de miniaturas.",
+ "imagenes": {
+  "maquiavelo": {
+   "buscar": "Santi di Tito Niccolò Machiavelli portrait",
+   "commons": [
+    "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+    "Santi di Tito - Niccolo Machiavelli's portrait headcrop.jpg"
+   ],
+   "elegida": {
+    "archivo": "Portrait of Niccolò Machiavelli by Santi di Tito.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg",
+    "ancho": 1244,
+    "alto": 1600,
+    "mime": "image/jpeg",
+    "autor": "Santi di Tito",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "hobbes": {
+   "buscar": "Thomas Hobbes portrait John Michael Wright",
+   "elegida": {
+    "archivo": "Thomas Hobbes by John Michael Wright (2).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Thomas_Hobbes_by_John_Michael_Wright_%282%29.jpg/1920px-Thomas_Hobbes_by_John_Michael_Wright_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(2).jpg",
+    "ancho": 2400,
+    "alto": 2900,
+    "mime": "image/jpeg",
+    "autor": "John Michael Wright",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Thomas Hobbes by John Michael Wright (colour) (3x4 cropped).jpg",
+    "Thomas Hobbes by John Michael Wright (colour).jpg",
+    "Thomas Hobbes (portrait).jpg"
+   ]
+  },
+  "leviatan_frontispicio": {
+   "buscar": "Leviathan frontispiece Abraham Bosse 1651",
+   "elegida": {
+    "archivo": "Leviathan frontispiece cropped British Library.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1920px-Leviathan_frontispiece_cropped_British_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+    "ancho": 1930,
+    "alto": 3078,
+    "mime": "image/jpeg",
+    "autor": "Abraham Bosse",
+    "licencia": "CC0"
+   },
+   "alternativas": [
+    "Leviathan frontispiece cropped British Museum.jpg",
+    "Leviathan frontispiece.jpg",
+    "Leviathan - Hobbes' Leviathan (1651), title page - BL.jpg"
+   ]
+  },
+  "locke": {
+   "buscar": "John Locke portrait Godfrey Kneller",
+   "wiki": "John Locke",
+   "elegida": {
+    "archivo": "Godfrey Kneller - Portrait of John Locke (Hermitage).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1920px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+    "ancho": 2018,
+    "alto": 2460,
+    "mime": "image/jpeg",
+    "autor": "Godfrey Kneller",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "montesquieu": {
+   "buscar": "Montesquieu portrait 1728",
+   "elegida": {
+    "archivo": "Montesquieu - Versailles MV 2976.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Montesquieu_-_Versailles_MV_2976.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Montesquieu_-_Versailles_MV_2976.png",
+    "ancho": 1234,
+    "alto": 1480,
+    "mime": "image/png",
+    "autor": "After Jacques-Antoine Dassier",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Montesquieu 1.png"
+   ]
+  },
+  "rousseau": {
+   "buscar": "Jean-Jacques Rousseau portrait Maurice Quentin de La Tour",
+   "elegida": {
+    "archivo": "Jean-Jacques Rousseau (painted portrait).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jean-Jacques_Rousseau_%28painted_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
+    "ancho": 1448,
+    "alto": 2016,
+    "mime": "image/jpeg",
+    "autor": "Maurice Quentin de La Tour",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - WGA12360.jpg",
+    "Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg",
+    "Maurice Quentin de La Tour - Portrait de Jean-Jacques Rousseau (1712-1778), écrivain et philosophe - P210 - Musée Carnavalet.jpg"
+   ]
+  },
+  "weber": {
+   "buscar": "Max Weber 1918 photograph",
+   "wiki": "Max Weber",
+   "elegida": {
+    "archivo": "Max Weber, 1918.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Max_Weber%2C_1918.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg",
+    "ancho": 1169,
+    "alto": 1600,
+    "mime": "image/jpeg",
+    "autor": "Ernst Gottmann",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tucidides": {
+   "buscar": "Thucydides bust Royal Ontario Museum",
+   "elegida": {
+    "archivo": "Thucydides-bust-cutout ROM.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Thucydides-bust-cutout_ROM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Thucydides-bust-cutout_ROM.jpg",
+    "ancho": 998,
+    "alto": 1735,
+    "mime": "image/jpeg",
+    "autor": "desconocido",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "bentham": {
+   "buscar": "Jeremy Bentham portrait Henry William Pickersgill",
+   "elegida": {
+    "archivo": "Jeremy Bentham by Henry William Pickersgill.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Jeremy_Bentham_by_Henry_William_Pickersgill.jpg/1920px-Jeremy_Bentham_by_Henry_William_Pickersgill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill.jpg",
+    "ancho": 2400,
+    "alto": 3546,
+    "mime": "image/jpeg",
+    "autor": "Henry William Pickersgill",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Jeremy Bentham by Thomas Frye.jpg",
+    "Jeremy Bentham by Henry William Pickersgill crop.jpg",
+    "Jeremy Bentham by Henry William Pickersgill (cropped).jpg"
+   ]
+  },
+  "panoptico": {
+   "buscar": "Panopticon Willey Reveley 1791 plan",
+   "elegida": {
+    "archivo": "Plan of Jeremy Bentham's panopticon prison, drawn by Willey Reveley in 1791.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Plan_of_Jeremy_Bentham%27s_panopticon_prison%2C_drawn_by_Willey_Reveley_in_1791.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plan_of_Jeremy_Bentham%27s_panopticon_prison,_drawn_by_Willey_Reveley_in_1791.jpg",
+    "ancho": 1920,
+    "alto": 2116,
+    "mime": "image/jpeg",
+    "autor": "Plinio the elder",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [
+    "Reveley Plan of Houses of Inspection c. 1791.png"
+   ]
+  },
+  "gramsci": {
+   "buscar": "Antonio Gramsci 1922 photograph",
+   "wiki": "Antonio Gramsci",
+   "elegida": {
+    "archivo": "Gramsci.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Gramsci.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gramsci.png",
+    "ancho": 959,
+    "alto": 1297,
+    "mime": "image/png",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "thoreau": {
+   "buscar": "Henry David Thoreau daguerreotype 1856",
+   "wiki": "Henry David Thoreau",
+   "elegida": {
+    "archivo": "Benjamin D. Maxham - Henry David Thoreau - Restored.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg/1920px-Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg",
+    "ancho": 2484,
+    "alto": 3327,
+    "mime": "image/jpeg",
+    "autor": "Benjamin D. Maxham active 1848 - 1858",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "condorcet": {
+   "buscar": "Marquis de Condorcet portrait",
+   "elegida": {
+    "archivo": "Anonymous - Portrait de Marie Jean Antoine Nicolas de Caritat, marquis de Condorcet (1743-1794), philosophe, mathématicien et homme politique. - P1668 - Musée Carnavalet.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anonymous_-_Portrait_de_Marie_Jean_Antoine_Nicolas_de_Caritat%2C_marquis_de_Condorcet_%281743-1794%29%2C_philosophe%2C_math%C3%A9maticien_et_homme_politique._-_P1668_-_Mus%C3%A9e_Carnavalet.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_Marie_Jean_Antoine_Nicolas_de_Caritat,_marquis_de_Condorcet_(1743-1794),_philosophe,_math%C3%A9maticien_et_homme_politique._-_P1668_-_Mus%C3%A9e_Carnavalet.jpg",
+    "ancho": 2222,
+    "alto": 3000,
+    "mime": "image/jpeg",
+    "autor": "anonymous",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Portrait du Marquis de Condorcet, 1786, 1846.png",
+    "Marie-Jean-Antoine-Nicolas de Caritat, marquis de Condorcet MET SF2003 492 1.jpg",
+    "Portrait of M.-J.-A.-N. de Coritat, Marquis de Condorcet MET DP805436.jpg"
+   ]
+  },
+  "federalista": {
+   "buscar": "The Federalist 1788 title page",
+   "elegida": {
+    "archivo": "The Federalist (1st ed, 1788, vol I, title page).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/The_Federalist_%281st_ed%2C_1788%2C_vol_I%2C_title_page%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Federalist_(1st_ed,_1788,_vol_I,_title_page).jpg",
+    "ancho": 600,
+    "alto": 972,
+    "mime": "image/jpeg",
+    "autor": "Publius (pseudonym) [Alexander Hamilton, John Jay, James Madison].",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Federalist-1788.jpg",
+    "The Federalist (1788).jpg",
+    "The Federalist (2nd ed, 1802, vol I title page).jpg"
+   ]
+  },
+  "madison": {
+   "buscar": "James Madison portrait John Vanderlyn",
+   "elegida": {
+    "archivo": "MADISON, James-President (BEP engraved portrait).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/MADISON%2C_James-President_%28BEP_engraved_portrait%29.jpg/1920px-MADISON%2C_James-President_%28BEP_engraved_portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MADISON,_James-President_(BEP_engraved_portrait).jpg",
+    "ancho": 7272,
+    "alto": 8468,
+    "mime": "image/jpeg",
+    "autor": "The Bureau of Engraving and Printing",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "John Sartain - Portrait of James Madison - B1994.4.1342 - Yale Center for British Art.jpg",
+    "GARFIELD, James A-President (BEP engraved portrait).jpg",
+    "James Madison by Gilbert Stuart (cropped).jpg"
+   ]
+  },
+  "hamilton": {
+   "buscar": "Alexander Hamilton portrait John Trumbull",
+   "wiki": "Alexander Hamilton",
+   "elegida": {
+    "archivo": "Alexander Hamilton (NPG).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Alexander_Hamilton_%28NPG%29.jpg/1920px-Alexander_Hamilton_%28NPG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_(NPG).jpg",
+    "ancho": 3224,
+    "alto": 4000,
+    "mime": "image/jpeg",
+    "autor": "John Trumbull / Giuseppe Ceracchi",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "marx": {
+   "buscar": "Karl Marx 1875 photograph John Mayall",
+   "elegida": {
+    "archivo": "Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png/1920px-Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+    "ancho": 2364,
+    "alto": 3498,
+    "mime": "image/png",
+    "autor": "John Jabez Edwin Mayall",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Karl Marx 001.jpg",
+    "Karl Marx by John Jabez Edwin Mayall 1875 (handcolored).jpg",
+    "Karl Marx by John Jabez Edwin Mayall 1875 - Restored & Adjusted (3x4 cropped b).png"
+   ]
+  },
+  "tocqueville": {
+   "buscar": "Alexis de Tocqueville portrait Théodore Chassériau",
+   "elegida": {
+    "archivo": "Alexis de Tocqueville (Théodore Chassériau - Versailles).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Alexis_de_Tocqueville_%28Th%C3%A9odore_Chass%C3%A9riau_-_Versailles%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alexis_de_Tocqueville_(Th%C3%A9odore_Chass%C3%A9riau_-_Versailles).jpg",
+    "ancho": 667,
+    "alto": 900,
+    "mime": "image/jpeg",
+    "autor": "Théodore Chassériau",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Alexis de tocqueville.jpg",
+    "Alexis de Tocqueville.jpg",
+    "Cléral de Tocqueville.jpg"
+   ]
+  },
+  "platon": {
+   "buscar": "Plato Silanion Musei Capitolini",
+   "elegida": {
+    "archivo": "Plato Silanion Musei Capitolini MC1377.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Plato_Silanion_Musei_Capitolini_MC1377.jpg/1920px-Plato_Silanion_Musei_Capitolini_MC1377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+    "ancho": 2400,
+    "alto": 3600,
+    "mime": "image/jpeg",
+    "autor": "Marie-Lan Nguyen",
+    "licencia": "CC BY 2.5"
+   },
+   "alternativas": [
+    "Plato Silanion Musei Capitolini MC1377.png",
+    "Plato Silanion Musei Capitolini MC1377 (cropped).jpg"
+   ]
+  },
+  "aristoteles": {
+   "buscar": "Aristotle bust Altemps",
+   "elegida": {
+    "archivo": "Aristotle Altemps Inv8575.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+    "ancho": 1700,
+    "alto": 2275,
+    "mime": "image/jpeg",
+    "autor": "After Lysippos",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Bust of Aristotle 01.jpg",
+    "Bust of Aristotle 02.jpg",
+    "Portrait of Aristotle, set on a restored bust, Colosseum.jpg"
+   ]
+  },
+  "costa": {
+   "buscar": "Joaquín Costa retrato",
+   "elegida": {
+    "archivo": "Joaquín Costa, de Victoriano Balasanz.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Joaqu%C3%ADn_Costa%2C_de_Victoriano_Balasanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Costa,_de_Victoriano_Balasanz.jpg",
+    "ancho": 1396,
+    "alto": 2348,
+    "mime": "image/jpeg",
+    "autor": "Victoriano Balasanz (1854-1929)",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Joaquín Costa de espaldas, fotografiado con fines médicos.jpg",
+    "Joaquín Costa, de José Villegas Cordero.jpg",
+    "MNCR 66 -Jose Joaquin Rodriguez por Emil Span.jpg"
+   ]
+  },
+  "fernando_catolico": {
+   "buscar": "Fernando II de Aragón retrato Museo del Prado",
+   "commons": [
+    "Fernando II de Aragón (Museo del Prado).jpg",
+    "Ferdinand of Aragon.jpg"
+   ],
+   "elegida": {
+    "archivo": "Fernando II de Aragón (Museo del Prado).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Fernando_II_de_Arag%C3%B3n_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fernando_II_de_Arag%C3%B3n_(Museo_del_Prado).jpg",
+    "ancho": 1802,
+    "alto": 2952,
+    "mime": "image/jpeg",
+    "autor": "Bernardino Montañés",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "isabel_catolica": {
+   "buscar": "Isabel la Católica retrato Juan de Flandes",
+   "elegida": {
+    "archivo": "Retrato de Isabel la Católica, Juan de Flandes.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Retrato_de_Isabel_la_Cat%C3%B3lica%2C_Juan_de_Flandes.jpg/1920px-Retrato_de_Isabel_la_Cat%C3%B3lica%2C_Juan_de_Flandes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato_de_Isabel_la_Cat%C3%B3lica,_Juan_de_Flandes.jpg",
+    "ancho": 2957,
+    "alto": 3719,
+    "mime": "image/jpeg",
+    "autor": "Jl FilpoC",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [
+    "Juan de Flandes - Isabel la Católica (Palacio Real, Madrid, 1500-04. Óleo sobre tabla, 63 x 55 cm).jpg",
+    "Juan de Flandes, Isabel la Católica, Patrimonio Nacional (Galería de las Colecciones Reales, inv. 10072266).jpg",
+    "Juan de Flandes, c. 1500 (53193393852).jpg"
+   ]
+  },
+  "carlos_v": {
+   "buscar": "Carlos V Tiziano Mühlberg",
+   "wiki": "Charles V, Holy Roman Emperor",
+   "elegida": {
+    "archivo": "Portrait of Charles V, Holy Roman Emperor, seated (1500–1558), formerly attributed to Titian (Alte Pinakothek, Munich).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Portrait_of_Charles_V%2C_Holy_Roman_Emperor%2C_seated_%281500%E2%80%931558%29%2C_formerly_attributed_to_Titian_%28Alte_Pinakothek%2C_Munich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
+    "ancho": 1783,
+    "alto": 3000,
+    "mime": "image/jpeg",
+    "autor": "Attributed to Titian",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "felipe_ii": {
+   "buscar": "Felipe II Sofonisba Anguissola Prado",
+   "elegida": {
+    "archivo": "Portrait of Philip II of Spain by Sofonisba Anguissola - 002b.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg/1920px-Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg",
+    "ancho": 2480,
+    "alto": 3051,
+    "mime": "image/jpeg",
+    "autor": "Sofonisba Anguissola",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg",
+    "Felipe II por Sofonisba Anguissola, 1573.jpg",
+    "Sofonisba Anguissola Elisabetta di Valois.jpg"
+   ]
+  },
+  "olivares": {
+   "buscar": "Conde-duque de Olivares Velázquez",
+   "wiki": "Gaspar de Guzmán, Count-Duke of Olivares",
+   "elegida": {
+    "archivo": "Count-Duke of Olivares.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Count-Duke_of_Olivares.jpg/1920px-Count-Duke_of_Olivares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Count-Duke_of_Olivares.jpg",
+    "ancho": 2311,
+    "alto": 3051,
+    "mime": "image/jpeg",
+    "autor": "Diego Velázquez",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "godoy": {
+   "buscar": "Manuel Godoy Goya",
+   "wiki": "Manuel Godoy",
+   "elegida": {
+    "archivo": "Francisco de Goya - Godoy como general - Google Art Project (recortado).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Francisco_de_Goya_-_Godoy_como_general_-_Google_Art_Project_%28recortado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Godoy_como_general_-_Google_Art_Project_(recortado).jpg",
+    "ancho": 689,
+    "alto": 989,
+    "mime": "image/jpeg",
+    "autor": "Francisco Goya",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "espartero": {
+   "buscar": "Baldomero Espartero retrato",
+   "wiki": "Baldomero Espartero",
+   "elegida": {
+    "archivo": "Baldomero Espartero cropped.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Baldomero_Espartero_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Baldomero_Espartero_cropped.jpg",
+    "ancho": 667,
+    "alto": 955,
+    "mime": "image/jpeg",
+    "autor": "Jean Laurent (1816–1886)",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "canovas": {
+   "buscar": "Antonio Cánovas del Castillo retrato",
+   "alternativas": [
+    "Antonio Cánovas del Castillo (Fecha desconocida) - Debas, Fernando, 1842-1914.jpg",
+    "Retrato-de-Antonio-Canovas-del-Castillo-Coleccion-del-Ateneo-de-Madrid-(cropped).jpg",
+    "Antonio Cánovas del Castillo (Museo del Prado).jpg"
+   ],
+   "wiki": "Antonio Cánovas del Castillo",
+   "elegida": {
+    "archivo": "Retrato-de-Antonio-Canovas-del-Castillo-(cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Retrato-de-Antonio-Canovas-del-Castillo-%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato-de-Antonio-Canovas-del-Castillo-(cropped).jpg",
+    "ancho": 1437,
+    "alto": 1745,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "CC BY 4.0"
+   }
+  },
+  "sagasta": {
+   "buscar": "Práxedes Mateo Sagasta retrato",
+   "wiki": "Práxedes Mateo Sagasta",
+   "elegida": {
+    "archivo": "Práxedes Mateo Sagasta por Christian Franzen (edit).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pr%C3%A1xedes_Mateo_Sagasta_por_Christian_Franzen_%28edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pr%C3%A1xedes_Mateo_Sagasta_por_Christian_Franzen_(edit).jpg",
+    "ancho": 1244,
+    "alto": 1659,
+    "mime": "image/jpeg",
+    "autor": "Photo: Christian Franzen",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "campoamor": {
+   "buscar": "Clara Campoamor 1931",
+   "elegida": {
+    "archivo": "Clara Campoamor-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Clara_Campoamor-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clara_Campoamor-2.jpg",
+    "ancho": 877,
+    "alto": 1339,
+    "mime": "image/jpeg",
+    "autor": "Virgilio Muro (1891-1967)",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo1.jpg",
+    "Clara Campoamor Rodriguez iron sculpture by Dora Salazar - Statue of Clara Campoamor Rodriguez photo3.jpg",
+    "Clara Campoamor Rodríguez.jpg"
+   ]
+  },
+  "azana": {
+   "alternativas": [],
+   "debe": [
+    "Azaña"
+   ],
+   "pendiente": "la búsqueda solo da una foto de familia de la infancia; elegir retrato a mano",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "suarez": {
+   "buscar": "Adolfo Suárez 1977",
+   "wiki": "Adolfo Suárez",
+   "elegida": {
+    "archivo": "President Jimmy Carter with Prime Minister of Spain, Adolfo Suarez.tif",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/President_Jimmy_Carter_with_Prime_Minister_of_Spain%2C_Adolfo_Suarez.tif/lossy-page1-1920px-President_Jimmy_Carter_with_Prime_Minister_of_Spain%2C_Adolfo_Suarez.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:President_Jimmy_Carter_with_Prime_Minister_of_Spain,_Adolfo_Suarez.tif",
+    "ancho": 3657,
+    "alto": 5261,
+    "mime": "image/tiff",
+    "autor": "Thomas J. O'Halloran",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "President Jimmy Carter with Prime Minister of Spain, Adolfo Suarez.jpg",
+    "Spaanse verkiezingen president Adolfo Suarez deelt handtekeningen uit, achter h, Bestanddeelnr 929-2261.jpg",
+    "Bezoek Spaanse premier Suarez minister van Buitenlandse Zaken, Oreja Aquirre, Bestanddeelnr 929-3263.jpg"
+   ]
+  },
+  "capitulaciones_santa_fe": {
+   "buscar": "Capitulaciones de Santa Fe 1492 documento",
+   "elegida": {
+    "archivo": "Capitulacionsori.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Capitulacionsori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Capitulacionsori.jpg",
+    "ancho": 1600,
+    "alto": 1017,
+    "mime": "image/jpeg",
+    "autor": "XpoferenS",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Capitulaciones de Santa Fe, Juan Manuel Núñez Báñez.jpg",
+    "Capitulaciones de Santa Fe, Archivo General de Indias.jpg"
+   ]
+  },
+  "constitucion_1812": {
+   "buscar": "Constitución de Cádiz 1812 portada",
+   "wiki": "Spanish Constitution of 1812",
+   "elegida": {
+    "archivo": "Constitucion Cadiz 1812.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Constitucion_Cadiz_1812.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Constitucion_Cadiz_1812.png",
+    "ancho": 597,
+    "alto": 988,
+    "mime": "image/png",
+    "autor": "Cortes de Cádiz",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "cortes_cadiz": {
+   "buscar": "Juramento de las Cortes de Cádiz José Casado del Alisal",
+   "elegida": {
+    "archivo": "Boceto de El Juramento de las Cortes de Cádiz (Congreso de los Diputados de España).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Boceto_de_El_Juramento_de_las_Cortes_de_C%C3%A1diz_%28Congreso_de_los_Diputados_de_Espa%C3%B1a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Boceto_de_El_Juramento_de_las_Cortes_de_C%C3%A1diz_(Congreso_de_los_Diputados_de_Espa%C3%B1a).jpg",
+    "ancho": 1005,
+    "alto": 867,
+    "mime": "image/jpeg",
+    "autor": "José Casado del Alisal",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "El juramento de las Cortes de Cádiz en 1810.jpg",
+    "El juramento de las tropas del Marqués de la Romana.jpg",
+    "Empedrado en Juramento y Zapiola - BugWarp.jpg"
+   ]
+  },
+  "constitucion_1978": {
+   "buscar": "Constitución española 1978 ejemplar",
+   "wiki": "Spanish Constitution",
+   "elegida": {
+    "archivo": "Constitución Española de 1978.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Constituci%C3%B3n_Espa%C3%B1ola_de_1978.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Constituci%C3%B3n_Espa%C3%B1ola_de_1978.JPG",
+    "ancho": 1000,
+    "alto": 1450,
+    "mime": "image/jpeg",
+    "autor": "Cortes Constituyentes",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "congreso_diputados": {
+   "buscar": "Palacio de las Cortes Madrid fachada",
+   "wiki": "Palacio de las Cortes, Madrid",
+   "elegida": {
+    "archivo": "Congreso de los Diputados (España) 17.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/1920px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg",
+    "ancho": 3672,
+    "alto": 1863,
+    "mime": "image/jpeg",
+    "autor": "Luis García (Zaqarbal)",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "hemiciclo_congreso": {
+   "buscar": "Hemiciclo Congreso de los Diputados",
+   "elegida": {
+    "archivo": "Distribución de escaños en el Congreso de los Diputados de la XIII Legislatura.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Distribuci%C3%B3n_de_esca%C3%B1os_en_el_Congreso_de_los_Diputados_de_la_XIII_Legislatura.png",
+    "ancho": 1280,
+    "alto": 1156,
+    "mime": "image/png",
+    "autor": "Hpa654",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [
+    "Madrid - Hemiciclo del Congreso - 141203 100858.jpg",
+    "Madrid - Hemiciclo del Congreso - 141203 100648.jpg",
+    "Madrid - Hemiciclo del Congreso - 141203 100638.jpg"
+   ]
+  },
+  "rendicion_breda": {
+   "buscar": "La rendición de Breda Velázquez",
+   "elegida": {
+    "archivo": "Velazquez-The Surrender of Breda.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Velazquez-The_Surrender_of_Breda.jpg/1920px-Velazquez-The_Surrender_of_Breda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg",
+    "ancho": 3051,
+    "alto": 2516,
+    "mime": "image/jpeg",
+    "autor": "Diego Velázquez",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Study for Spínola in La rendición de Breda, by Diego Velázquez.jpg",
+    "Study 1 for La rendición de Breda, by Diego Velázquez.jpg",
+    "Velázquez - de Breda o Las Lanzas (Museo del Prado, 1634-35)FXD.jpg"
+   ]
+  },
+  "fusilamientos": {
+   "buscar": "El 3 de mayo en Madrid Goya",
+   "wiki": "The Third of May 1808",
+   "elegida": {
+    "archivo": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/1920px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
+    "ancho": 29294,
+    "alto": 22626,
+    "mime": "image/jpeg",
+    "autor": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg: Francisco de Goya\nderivative work: Papa Lima Whis",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tratado_munster": {
+   "buscar": "Ratification of the Treaty of Münster Gerard ter Borch",
+   "elegida": {
+    "archivo": "Westfaelischer Friede in Muenster (Gerard Terborch 1648).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg/1920px-Westfaelischer_Friede_in_Muenster_%28Gerard_Terborch_1648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg",
+    "ancho": 6000,
+    "alto": 4649,
+    "mime": "image/jpeg",
+    "autor": "Gerard ter Borch",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
+    "Stadtmuseum Münster-Borch-Beschwörung des Spanisch-Niederländischen Friedens-Kopie DSC9848.jpg",
+    "Het sluiten van de Vrede van Munster Rijksmuseum SK-C-1683.jpeg"
+   ]
+  },
+  "llivia": {
+   "buscar": "Llívia vista aérea",
+   "wiki": "Llívia",
+   "elegida": {
+    "archivo": "Llívia des del castell.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ll%C3%ADvia_des_del_castell.jpg/1920px-Ll%C3%ADvia_des_del_castell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ll%C3%ADvia_des_del_castell.jpg",
+    "ancho": 4624,
+    "alto": 3468,
+    "mime": "image/jpeg",
+    "autor": "Bloguer",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "isla_faisanes": {
+   "buscar": "Isla de los Faisanes",
+   "wiki": "Pheasant Island",
+   "elegida": {
+    "archivo": "Isla de los Faisanes-edited.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Isla_de_los_Faisanes-edited.jpg/1920px-Isla_de_los_Faisanes-edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Isla_de_los_Faisanes-edited.jpg",
+    "ancho": 3538,
+    "alto": 1727,
+    "mime": "image/jpeg",
+    "autor": "Isla_de_los_Faisanes.jpg: Ignacio Gavira\nderivative work: Giorgiomonteforti (talk)",
+    "licencia": "CC BY 2.5"
+   },
+   "alternativas": []
+  },
+  "gibraltar_peñon": {
+   "buscar": "Rock of Gibraltar from La Línea",
+   "elegida": {
+    "archivo": "Gibraltar View of the Rock from La Linea.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Gibraltar_View_of_the_Rock_from_La_Linea.jpg/1920px-Gibraltar_View_of_the_Rock_from_La_Linea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gibraltar_View_of_the_Rock_from_La_Linea.jpg",
+    "ancho": 5236,
+    "alto": 3870,
+    "mime": "image/jpeg",
+    "autor": "Ymblanter",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [
+    "View of the Rock of Gibraltar from La Línea de la Concepción.jpg",
+    "Rock of Gibraltar from La Línea 2.jpg",
+    "View of La Línea de la Concepción, from the Rock of Gibraltar.jpg"
+   ]
+  },
+  "utrecht_tratado": {
+   "buscar": "Treaty of Utrecht 1713 document",
+   "wiki": "Peace of Utrecht",
+   "elegida": {
+    "archivo": "The Treaty of Utrecht (clean).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/The_Treaty_of_Utrecht_%28clean%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Treaty_of_Utrecht_(clean).jpg",
+    "ancho": 800,
+    "alto": 553,
+    "mime": "image/jpeg",
+    "autor": "The_Treaty_of_Utrecht.jpg: Original uploader was RedCoat10 at en.wikipedia\nderivative work: Angel paez (talk)",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "richelieu": {
+   "buscar": "Cardinal Richelieu Philippe de Champaigne triple portrait",
+   "elegida": {
+    "archivo": "Triple Portrait of Cardinal de Richelieu probably 1642, Philippe de Champaigne.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Triple_Portrait_of_Cardinal_de_Richelieu_probably_1642%2C_Philippe_de_Champaigne.jpg/1920px-Triple_Portrait_of_Cardinal_de_Richelieu_probably_1642%2C_Philippe_de_Champaigne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Triple_Portrait_of_Cardinal_de_Richelieu_probably_1642,_Philippe_de_Champaigne.jpg",
+    "ancho": 5274,
+    "alto": 4225,
+    "mime": "image/jpeg",
+    "autor": "Philippe de Champaigne and workshop",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Cardinal de Richelieu.jpg",
+    "Portrait of Richelieu - Philippe de Champaigne.jpg",
+    "Philippe de Champaigne - Portrait de Cardinal Richelieu (NGL).jpg"
+   ]
+  },
+  "metternich": {
+   "buscar": "Klemens von Metternich Thomas Lawrence",
+   "elegida": {
+    "archivo": "Prince Metternich by Lawrence.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Prince_Metternich_by_Lawrence.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Prince_Metternich_by_Lawrence.jpeg",
+    "ancho": 1570,
+    "alto": 2000,
+    "mime": "image/jpeg",
+    "autor": "Thomas Lawrence",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Klemens von Metternich by Lawrence.jpg",
+    "Thomas Lawrence - Portrait of Klemens Wenzel von Metternich - WGA12522.jpg",
+    "Metternich by Lawrence (cropped).jpeg"
+   ]
+  },
+  "congreso_viena": {
+   "buscar": "Congress of Vienna Jean-Baptiste Isabey",
+   "elegida": {
+    "archivo": "Congresso de Viena, 1819.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Congresso_de_Viena%2C_1819.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Congresso_de_Viena,_1819.jpg",
+    "ancho": 1396,
+    "alto": 1017,
+    "mime": "image/jpeg",
+    "autor": "Anonymous engraver, after Jean-Baptiste Isabey.",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Congres de vienne.png",
+    "Congress of Vienna.PNG",
+    "Wiener Kongress.jpg"
+   ]
+  },
+  "bismarck": {
+   "buscar": "Otto von Bismarck 1890 photograph",
+   "wiki": "Otto von Bismarck",
+   "elegida": {
+    "archivo": "Otto von Bismarck 1885 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg",
+    "ancho": 676,
+    "alto": 912,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "lincoln": {
+   "buscar": "Abraham Lincoln November 1863 Alexander Gardner",
+   "wiki": "Abraham Lincoln",
+   "elegida": {
+    "archivo": "Abraham Lincoln O-77 matte collodion print.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1920px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "ancho": 2200,
+    "alto": 2835,
+    "mime": "image/jpeg",
+    "autor": "Alexander Gardner",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "churchill": {
+   "buscar": "Winston Churchill 1941 photograph Yousuf Karsh",
+   "elegida": {
+    "archivo": "Sir Winston Churchill - 19086236948.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sir_Winston_Churchill_-_19086236948.jpg/1920px-Sir_Winston_Churchill_-_19086236948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948.jpg",
+    "ancho": 3052,
+    "alto": 3884,
+    "mime": "image/jpeg",
+    "autor": "desconocido",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Winston Churchill addressing merchant ships' crews and dockers at Liverpool, April 1941. H9155.jpg",
+    "Sir Winston Churchill (cropped).jpg",
+    "Sir Winston Churchill.jpg"
+   ]
+  },
+  "de_gaulle": {
+   "buscar": "Charles de Gaulle 1942 photograph",
+   "wiki": "Charles de Gaulle",
+   "elegida": {
+    "archivo": "De Gaulle-OWI (cropped) (c)(2).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg/1920px-De_Gaulle-OWI_%28cropped%29_%28c%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg",
+    "ancho": 1984,
+    "alto": 2989,
+    "mime": "image/jpeg",
+    "autor": "Office of War Information, Overseas Picture Division. [1]  \n\nThe image prefix (LC-USW3) at the Library of Congress image",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "adenauer": {
+   "buscar": "Konrad Adenauer 1952 photograph",
+   "alternativas": [],
+   "wiki": "Konrad Adenauer",
+   "elegida": {
+    "archivo": "Adenauer Bouserath3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Adenauer_Bouserath3.jpg/1920px-Adenauer_Bouserath3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg",
+    "ancho": 1967,
+    "alto": 2719,
+    "mime": "image/jpeg",
+    "autor": "Peter Bouserath",
+    "licencia": "CC BY-SA 3.0 de"
+   }
+  },
+  "bolivar": {
+   "buscar": "Simón Bolívar retrato José Gil de Castro",
+   "elegida": {
+    "archivo": "Simon-Bolivar - Gil de Castro.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Simon-Bolivar_-_Gil_de_Castro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Simon-Bolivar_-_Gil_de_Castro.jpg",
+    "ancho": 1920,
+    "alto": 2708,
+    "mime": "image/jpeg",
+    "autor": "José Gil de Castro",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Simón Bolívar. Grabado realizado y publicado por Charles Turner, basado en una obra de José Gil de Castro.jpg",
+    "Simón Bolívar, 1825.jpg",
+    "Simón Bolívar, 1825 (cropped).jpg"
+   ]
+  },
+  "ataturk": {
+   "buscar": "Mustafa Kemal Atatürk 1930 portrait",
+   "alternativas": [],
+   "wiki": "Mustafa Kemal Atatürk",
+   "elegida": {
+    "archivo": "Ataturk1930s.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg",
+    "ancho": 732,
+    "alto": 987,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   }
+  },
+  "mandela": {
+   "buscar": "Nelson Mandela 1994 photograph",
+   "elegida": {
+    "archivo": "Nelson Mandela 1994.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson_Mandela_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+    "ancho": 1500,
+    "alto": 1940,
+    "mime": "image/jpeg",
+    "autor": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel",
+    "licencia": "CC BY-SA 2.0"
+   },
+   "alternativas": [
+    "Nelson Mandela 1994 (2).jpg",
+    "Nelson Mandela and the Congressional Black Caucus.jpg",
+    "Mandela voting in 1994.jpg"
+   ]
+  },
+  "gorbachov": {
+   "buscar": "Mikhail Gorbachev 1987 photograph",
+   "wiki": "Mikhail Gorbachev",
+   "elegida": {
+    "archivo": "Reagan and Gorbachev signing.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Reagan_and_Gorbachev_signing.jpg/1920px-Reagan_and_Gorbachev_signing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Reagan_and_Gorbachev_signing.jpg",
+    "ancho": 5100,
+    "alto": 3144,
+    "mime": "image/jpeg",
+    "autor": "White House Photographic Office",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Mikhail Gorbachev in 1987 (cropped).jpg",
+    "Mikhail Gorbachev 1987 Cropped.jpg",
+    "Mikhail Gorbachev 1987.jpg"
+   ]
+  },
+  "monnet": {
+   "buscar": "Jean Monnet photograph",
+   "alternativas": [],
+   "debe": [
+    "Monnet"
+   ],
+   "wiki": "Jean Monnet",
+   "elegida": {
+    "archivo": "Jean Monnet 1967.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Jean_Monnet_1967.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jean_Monnet_1967.jpg",
+    "ancho": 1311,
+    "alto": 1748,
+    "mime": "image/jpeg",
+    "autor": "Christian Lambiotte / European Commission",
+    "licencia": "CC BY 4.0"
+   }
+  },
+  "schuman": {
+   "buscar": "Robert Schuman photograph",
+   "alternativas": [],
+   "debe": [
+    "Schuman"
+   ],
+   "wiki": "Robert Schuman",
+   "elegida": {
+    "archivo": "Robert Schuman 1958.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Robert_Schuman_1958.jpg/1920px-Robert_Schuman_1958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Schuman_1958.jpg",
+    "ancho": 2151,
+    "alto": 2870,
+    "mime": "image/jpeg",
+    "autor": "European Commission",
+    "licencia": "CC BY 4.0"
+   }
+  },
+  "gerrymander": {
+   "buscar": "The Gerry-Mander 1812 Boston Gazette cartoon",
+   "commons": [
+    "The Gerry-Mander Edit.png"
+   ],
+   "elegida": {
+    "archivo": "The Gerry-Mander Edit.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Gerry-Mander_Edit.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png",
+    "ancho": 1764,
+    "alto": 1847,
+    "mime": "image/png",
+    "autor": "Elkanah Tisdale (1771-1835) (often falsely attributed to Gilbert Stuart)[1]",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "declaracion_independencia": {
+   "buscar": "United States Declaration of Independence engrossed copy",
+   "elegida": {
+    "archivo": "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 1).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg/1920px-William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:William_J._Stone_Copperplate_Engraving_of_the_Declaration_of_Independence_-_DPLA_-_6958ef3a22a0bd93e3c5127051221cc7_(page_1).jpg",
+    "ancho": 6522,
+    "alto": 7825,
+    "mime": "image/jpeg",
+    "autor": "Department of State. Office of the Secretary. (9/1789)",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "William J. Stone Copperplate Engraving of the Declaration of Independence - DPLA - 6958ef3a22a0bd93e3c5127051221cc7 (page 3).jpg",
+    "US-original-Declaration-1776.jpg"
+   ]
+  },
+  "gettysburg": {
+   "buscar": "Gettysburg Address Bliss copy",
+   "elegida": {
+    "archivo": "Gettysburg Address Bliss copy.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Gettysburg_Address_Bliss_copy.jpg/1920px-Gettysburg_Address_Bliss_copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gettysburg_Address_Bliss_copy.jpg",
+    "ancho": 3827,
+    "alto": 1588,
+    "mime": "image/jpeg",
+    "autor": "Abraham Lincoln",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Blisscopy-3.jpg",
+    "Blisscopy-1.jpg",
+    "Blisscopy-2.jpg"
+   ]
+  },
+  "carta_magna": {
+   "buscar": "Magna Carta British Library Cotton",
+   "elegida": {
+    "archivo": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1920px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+    "ancho": 7200,
+    "alto": 4800,
+    "mime": "image/jpeg",
+    "autor": "Original authors were the barons and King John of England. Uploaded by Earthsound.",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Magna Carta (1215) - BL Cotton MS Augustus II 106.jpg",
+    "1215-magna-carta-detail-an-embroidery-cornelia-parker-british-library.jpg"
+   ]
+  },
+  "versalles": {
+   "buscar": "Signing of the Treaty of Versailles William Orpen",
+   "elegida": {
+    "archivo": "William Orpen's famous picture of the signing of The Treaty of Versailles.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/William_Orpen%27s_famous_picture_of_the_signing_of_The_Treaty_of_Versailles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:William_Orpen%27s_famous_picture_of_the_signing_of_The_Treaty_of_Versailles.jpg",
+    "ancho": 1710,
+    "alto": 2048,
+    "mime": "image/jpeg",
+    "autor": "William Orpen (deceased 1931)",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Orpen, William (Sir) (RA) - The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 - Google Art Project.jpg",
+    "William Orpen – The Signing of Peace in the Hall of Mirrors, Versailles 1919, Ausschnitt.jpg"
+   ]
+  },
+  "yalta": {
+   "buscar": "Yalta Conference 1945 Churchill Roosevelt Stalin",
+   "elegida": {
+    "archivo": "Yalta summit 1945 with Churchill, Roosevelt, Stalin.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Yalta_summit_1945_with_Churchill%2C_Roosevelt%2C_Stalin.jpg/1920px-Yalta_summit_1945_with_Churchill%2C_Roosevelt%2C_Stalin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg",
+    "ancho": 5010,
+    "alto": 4044,
+    "mime": "image/jpeg",
+    "autor": "Photograph from the Army Signal Corps Collection in the U.S. National Archives.",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg",
+    "Yalta Conference 1945 Churchill, Stalin, Roosevelt.jpg",
+    "Yalta Conference 1945 Churchill, Stalin, Roosevelt (cropped 4-3).jpg"
+   ]
+  },
+  "onu_asamblea": {
+   "buscar": "United Nations General Assembly hall",
+   "wiki": "United Nations General Assembly",
+   "elegida": {
+    "archivo": "United Nations General Assembly in 2026.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/United_Nations_General_Assembly_in_2026.jpg/1920px-United_Nations_General_Assembly_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg",
+    "ancho": 8064,
+    "alto": 6048,
+    "mime": "image/jpeg",
+    "autor": "Nils Huenerfuerst",
+    "licencia": "CC BY 4.0"
+   },
+   "alternativas": []
+  },
+  "muro_berlin": {
+   "buscar": "Berlin Wall 1989 Brandenburg Gate",
+   "alternativas": [],
+   "wiki": "Berlin Wall",
+   "elegida": {
+    "archivo": "Berlinermauer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+    "ancho": 1200,
+    "alto": 913,
+    "mime": "image/jpeg",
+    "autor": "Noir",
+    "licencia": "CC BY-SA 3.0"
+   }
+  },
+  "parlamento_europeo": {
+   "buscar": "European Parliament Strasbourg hemicycle",
+   "elegida": {
+    "archivo": "European Parliament Strasbourg Hemicycle - Diliff.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1920px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+    "ancho": 6000,
+    "alto": 3389,
+    "mime": "image/jpeg",
+    "autor": "Diliff",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": [
+    "Hemicycle of the European Parliament, Strasbourg 004.jpg",
+    "Hemicycle of Louise Weiss building of the European Parliament, Strasbourg.jpg",
+    "Hemicycle of European Parliament, Strasbourg, with chamber orchestra performing.jpg"
+   ]
+  },
+  "hegel": {
+   "wiki": "Georg Wilhelm Friedrich Hegel",
+   "elegida": {
+    "archivo": "Jakob Schlesinger - Hegel 1831.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jakob_Schlesinger_-_Hegel_1831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg",
+    "ancho": 1654,
+    "alto": 2085,
+    "mime": "image/jpeg",
+    "autor": "Jakob Schlesinger",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "kant": {
+   "wiki": "Immanuel Kant",
+   "elegida": {
+    "archivo": "Immanuel Kant - Gemaelde 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Immanuel_Kant_-_Gemaelde_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+    "ancho": 1009,
+    "alto": 1317,
+    "mime": "image/jpeg",
+    "autor": "Johann Gottlieb Becker (1720-1782)",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "mill": {
+   "wiki": "John Stuart Mill",
+   "elegida": {
+    "archivo": "John Stuart Mill by London Stereoscopic Company, c1870.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_Stuart_Mill_by_London_Stereoscopic_Company%2C_c1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg",
+    "ancho": 1274,
+    "alto": 1600,
+    "mime": "image/jpeg",
+    "autor": "London Stereoscopic Company",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "burke": {
+   "wiki": "Edmund Burke",
+   "elegida": {
+    "archivo": "Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland (cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_%28cropped%29.jpg/1920px-Sir_Joshua_Reynolds_-_Edmund_Burke%2C_1729_-_1797._Statesman%2C_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg",
+    "ancho": 4281,
+    "alto": 4962,
+    "mime": "image/jpeg",
+    "autor": "desconocido",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "bodin": {
+   "wiki": "fr:Jean Bodin",
+   "buscar": "Jean Bodin portrait",
+   "elegida": {
+    "archivo": "Image david dangers pierre-jean portrait de jean-francois bodin 1766-1829 administrateur et historien s320 458204.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Image_david_dangers_pierre-jean_portrait_de_jean-francois_bodin_1766-1829_administrateur_et_historien_s320_458204.jpg/1920px-Image_david_dangers_pierre-jean_portrait_de_jean-francois_bodin_1766-1829_administrateur_et_historien_s320_458204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Image_david_dangers_pierre-jean_portrait_de_jean-francois_bodin_1766-1829_administrateur_et_historien_s320_458204.jpg",
+    "ancho": 3000,
+    "alto": 2964,
+    "mime": "image/jpeg",
+    "autor": "Musée Carnavalet, Histoire de Paris",
+    "licencia": "CC0"
+   },
+   "alternativas": [
+    "Jean François Bodin (1776–1829), French civil-servant and historian MET 31535.jpg",
+    "Mademoiselle Bodin, actrice au Théâtre du Vaudeville - portraits - dessins de Chrétien - btv1b53164514t (4 of 4).jpg",
+    "Mademoiselle Bodin, actrice au Théâtre du Vaudeville - portraits - dessins de Chrétien - btv1b53164514t (2 of 4).jpg"
+   ]
+  },
+  "grocio": {
+   "wiki": "Hugo Grotius",
+   "elegida": {
+    "archivo": "Michiel Jansz van Mierevelt - Hugo de Groot.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg/1920px-Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_de_Groot.jpg",
+    "ancho": 4862,
+    "alto": 5680,
+    "mime": "image/jpeg",
+    "autor": "Workshop of Michiel Jansz. van Mierevelt",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "vitoria": {
+   "wiki": "Francisco de Vitoria",
+   "elegida": {
+    "archivo": "Franciscodevictoria.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Franciscodevictoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Franciscodevictoria.jpg",
+    "ancho": 600,
+    "alto": 800,
+    "mime": "image/jpeg",
+    "autor": "Raúl Hernández González Seguir\nFrancisco de Vitoria 3 \nDetalles de la fachada de la iglesia del convento de San Esteban,",
+    "licencia": "CC BY 2.0"
+   },
+   "alternativas": []
+  },
+  "suarez_francisco": {
+   "wiki": "Francisco Suárez",
+   "elegida": {
+    "archivo": "Suarez LOC hec.13754 (cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Suarez_LOC_hec.13754_%28cropped%29.jpg/1920px-Suarez_LOC_hec.13754_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Suarez_LOC_hec.13754_(cropped).jpg",
+    "ancho": 4563,
+    "alto": 7239,
+    "mime": "image/jpeg",
+    "autor": "Harris &amp; Ewing Collection",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "mariana": {
+   "wiki": "Juan de Mariana",
+   "elegida": {
+    "archivo": "El padre Juan de Mariana (Museo del Prado).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/El_padre_Juan_de_Mariana_%28Museo_del_Prado%29.jpg/1920px-El_padre_Juan_de_Mariana_%28Museo_del_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:El_padre_Juan_de_Mariana_(Museo_del_Prado).jpg",
+    "ancho": 2254,
+    "alto": 2952,
+    "mime": "image/jpeg",
+    "autor": "Matías Moreno",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "ortega": {
+   "wiki": "es:José Ortega y Gasset",
+   "buscar": "Ortega y Gasset",
+   "elegida": {
+    "archivo": "José Ortega y Gasset (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Jos%C3%A9_Ortega_y_Gasset_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ortega_y_Gasset_(cropped).jpg",
+    "ancho": 809,
+    "alto": 1195,
+    "mime": "image/jpeg",
+    "autor": "SAS Scandinavian Airlines",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Don Jose Ortega y Gasset for PIFAL.jpg",
+    "José Ortega y Gasset, Nuevo Mundo, 06-08-1920.jpg",
+    "José Ortega y Gasset, Nuevo Mundo, 06-08-1920 (cropped).jpg"
+   ]
+  },
+  "arendt": {
+   "wiki": "Hannah Arendt",
+   "elegida": {
+    "archivo": "Hannah Arendt auf dem 1. Kulturkritikerkongress, Barbara Niggl Radloff, FM-2019-1-5-9-16 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Hannah_Arendt_auf_dem_1._Kulturkritikerkongress%2C_Barbara_Niggl_Radloff%2C_FM-2019-1-5-9-16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg",
+    "ancho": 1323,
+    "alto": 1740,
+    "mime": "image/jpeg",
+    "autor": "Barbara Niggl Radloff",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "schmitt": {
+   "wiki": "Carl Schmitt",
+   "elegida": {
+    "archivo": "1929 report on Carl Schmitt.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/1929_report_on_Carl_Schmitt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:1929_report_on_Carl_Schmitt.jpg",
+    "ancho": 887,
+    "alto": 1501,
+    "mime": "image/jpeg",
+    "autor": "ABC",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "sun_tzu": {
+   "wiki": "es:Sun Tzu",
+   "buscar": "Sun Tzu statue",
+   "elegida": {
+    "archivo": "Enchoen27n3200.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Enchoen27n3200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Enchoen27n3200.jpg",
+    "ancho": 681,
+    "alto": 1024,
+    "mime": "image/jpeg",
+    "autor": "663highland",
+    "licencia": "CC BY 2.5"
+   },
+   "alternativas": []
+  },
+  "confucio": {
+   "wiki": "es:Confucio",
+   "buscar": "Confucius portrait",
+   "elegida": {
+    "archivo": "Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cropped_version_of_Confucius_Portrait%2C_Kongzi_%28Confucius%29_Family_Mansion%2C_Qufu_%2813044335945%29.jpg/1920px-Cropped_version_of_Confucius_Portrait%2C_Kongzi_%28Confucius%29_Family_Mansion%2C_Qufu_%2813044335945%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg",
+    "ancho": 2532,
+    "alto": 2622,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg",
+    "Portrait of Confucius by Michinobu Kano.jpg",
+    "Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044361055).jpg"
+   ]
+  },
+  "ciceron": {
+   "wiki": "Cicero",
+   "elegida": {
+    "archivo": "Bust of Cicero (1st-cent. BC) - Palazzo Nuovo - Musei Capitolini - Rome 2016.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1920px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
+    "ancho": 3456,
+    "alto": 5184,
+    "mime": "image/jpeg",
+    "autor": "José Luiz",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "agustin": {
+   "wiki": "Augustine of Hippo",
+   "elegida": {
+    "archivo": "Saint Augustine by Philippe de Champaigne.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Saint_Augustine_by_Philippe_de_Champaigne.jpg/1920px-Saint_Augustine_by_Philippe_de_Champaigne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+    "ancho": 3135,
+    "alto": 4000,
+    "mime": "image/jpeg",
+    "autor": "Philippe de Champaigne",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tomas_aquino": {
+   "wiki": "Thomas Aquinas",
+   "elegida": {
+    "archivo": "St-thomas-aquinasFXD.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/St-thomas-aquinasFXD.jpg/1920px-St-thomas-aquinasFXD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg",
+    "ancho": 4004,
+    "alto": 6000,
+    "mime": "image/jpeg",
+    "autor": "Carlo Crivelli",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "erasmo": {
+   "wiki": "Erasmus",
+   "elegida": {
+    "archivo": "Holbein-erasmus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Holbein-erasmus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg",
+    "ancho": 1618,
+    "alto": 2290,
+    "mime": "image/jpeg",
+    "autor": "Hans Holbein the Younger",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "moro": {
+   "wiki": "Thomas More",
+   "elegida": {
+    "archivo": "Hans Holbein, the Younger - Sir Thomas More - Google Art Project.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg/1920px-Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
+    "ancho": 4667,
+    "alto": 5807,
+    "mime": "image/jpeg",
+    "autor": "Hans Holbein the Younger",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "clausewitz": {
+   "wiki": "Carl von Clausewitz",
+   "elegida": {
+    "archivo": "Clausewitz.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Clausewitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Clausewitz.jpg",
+    "ancho": 649,
+    "alto": 807,
+    "mime": "image/jpeg",
+    "autor": "Wilhelm Wach",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "mackinder": {
+   "wiki": "es:Halford John Mackinder",
+   "fallo": "sin imagen libre de 800 px o más",
+   "buscar": "Mackinder Heartland map"
+  },
+  "mahan": {
+   "wiki": "Alfred Thayer Mahan",
+   "elegida": {
+    "archivo": "Alfred Thayer Mahan.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Alfred_Thayer_Mahan.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_Thayer_Mahan.jpeg",
+    "ancho": 800,
+    "alto": 1159,
+    "mime": "image/jpeg",
+    "autor": "desconocido",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "keynes": {
+   "wiki": "John Maynard Keynes",
+   "elegida": {
+    "archivo": "John Maynard Keynes (1929).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/John_Maynard_Keynes_%281929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg",
+    "ancho": 749,
+    "alto": 999,
+    "mime": "image/jpeg",
+    "autor": "Unknown, dedicated to Bettmann Archive",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "smith": {
+   "wiki": "Adam Smith",
+   "elegida": {
+    "archivo": "Adam Smith The Muir portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Adam_Smith_The_Muir_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg",
+    "ancho": 1893,
+    "alto": 2307,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "hayek": {
+   "alternativas": [
+    "Friedrich August Hayek 01 Upscaled Colorized.png",
+    "Friedrich-von-Hayek-Straße Freiburg.jpg",
+    "Neustifter Friedhof - Friedrich August Hayek (cropped).jpg"
+   ],
+   "pendiente": "la imagen de Wikipedia está coloreada con IA; elegir otra a mano",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "wollstonecraft": {
+   "wiki": "Mary Wollstonecraft",
+   "elegida": {
+    "archivo": "Mary Wollstonecraft Portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mary_Wollstonecraft_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg",
+    "ancho": 1634,
+    "alto": 1970,
+    "mime": "image/jpeg",
+    "autor": "John Opie",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "pericles": {
+   "wiki": "Pericles",
+   "elegida": {
+    "archivo": "Pericles Pio-Clementino Inv269 n2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Pericles_Pio-Clementino_Inv269_n2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269_n2.jpg",
+    "ancho": 1300,
+    "alto": 1970,
+    "mime": "image/jpeg",
+    "autor": "Copy of Kresilas",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "julio_cesar": {
+   "wiki": "Julius Caesar",
+   "elegida": {
+    "archivo": "Retrato de Julio César (26724093101) (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Retrato_de_Julio_C%C3%A9sar_%2826724093101%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg",
+    "ancho": 1752,
+    "alto": 2379,
+    "mime": "image/jpeg",
+    "autor": "Ángel M. Felicísimo from Mérida, España",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "augusto": {
+   "wiki": "Augustus",
+   "elegida": {
+    "archivo": "Augustus of Prima Porta.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Augustus_of_Prima_Porta.jpg/1920px-Augustus_of_Prima_Porta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg",
+    "ancho": 5437,
+    "alto": 8156,
+    "mime": "image/jpeg",
+    "autor": "Justin Benttinen",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "napoleon": {
+   "wiki": "Napoleon",
+   "elegida": {
+    "archivo": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1920px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+    "ancho": 3079,
+    "alto": 5135,
+    "mime": "image/jpeg",
+    "autor": "Jacques-Louis David",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "cisneros": {
+   "wiki": "Francisco Jiménez de Cisneros",
+   "elegida": {
+    "archivo": "Jimenez de Cisneiros Toledo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Jimenez_de_Cisneiros_Toledo.jpg/1920px-Jimenez_de_Cisneiros_Toledo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jimenez_de_Cisneiros_Toledo.jpg",
+    "ancho": 2343,
+    "alto": 2850,
+    "mime": "image/jpeg",
+    "autor": "Juan de Borgoña",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "felipe_v": {
+   "wiki": "Philip V of Spain",
+   "elegida": {
+    "archivo": "Philip V of Spain.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Philip_V_of_Spain.jpg/1920px-Philip_V_of_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Philip_V_of_Spain.jpg",
+    "ancho": 2214,
+    "alto": 2880,
+    "mime": "image/jpeg",
+    "autor": "Jean Ranc",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "carlos_iii": {
+   "wiki": "Charles III of Spain",
+   "elegida": {
+    "archivo": "Portrait of King Charles III of Spain (by Anton Raphael Mengs).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Portrait_of_King_Charles_III_of_Spain_%28by_Anton_Raphael_Mengs%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_King_Charles_III_of_Spain_(by_Anton_Raphael_Mengs).jpg",
+    "ancho": 1140,
+    "alto": 1524,
+    "mime": "image/jpeg",
+    "autor": "Anton Raphael Mengs",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "fernando_vii": {
+   "wiki": "Ferdinand VII of Spain",
+   "elegida": {
+    "archivo": "Fernando VII - Vicente López.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Fernando_VII_-_Vicente_L%C3%B3pez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fernando_VII_-_Vicente_L%C3%B3pez.jpg",
+    "ancho": 1415,
+    "alto": 1920,
+    "mime": "image/jpeg",
+    "autor": "Vicente López Portaña",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "isabel_ii": {
+   "wiki": "Isabella II of Spain",
+   "elegida": {
+    "archivo": "Isabel de Borbón y Borbón-Dos Sicilias.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Isabel_de_Borb%C3%B3n_y_Borb%C3%B3n-Dos_Sicilias.jpg",
+    "ancho": 768,
+    "alto": 1024,
+    "mime": "image/jpeg",
+    "autor": "Jean Laurent",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "prim": {
+   "wiki": "Juan Prim",
+   "elegida": {
+    "archivo": "Antonio María Esquivel - El General Prim.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Antonio_Mar%C3%ADa_Esquivel_-_El_General_Prim.jpg/1920px-Antonio_Mar%C3%ADa_Esquivel_-_El_General_Prim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Mar%C3%ADa_Esquivel_-_El_General_Prim.jpg",
+    "ancho": 2233,
+    "alto": 3000,
+    "mime": "image/jpeg",
+    "autor": "Antonio María Esquivel",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "castelar": {
+   "wiki": "Emilio Castelar",
+   "elegida": {
+    "archivo": "Emilio Castelar Ripoll 1901 Joaquín Sorolla y Bastida.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Emilio_Castelar_Ripoll_1901_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Emilio_Castelar_Ripoll_1901_Joaqu%C3%ADn_Sorolla_y_Bastida.jpg",
+    "ancho": 1910,
+    "alto": 2598,
+    "mime": "image/jpeg",
+    "autor": "Joaquín Sorolla",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "pi_margall": {
+   "wiki": "Francesc Pi i Margall",
+   "elegida": {
+    "archivo": "Retrato de Francisco Pi y Margall (1869).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Retrato_de_Francisco_Pi_y_Margall_%281869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato_de_Francisco_Pi_y_Margall_(1869).jpg",
+    "ancho": 613,
+    "alto": 920,
+    "mime": "image/jpeg",
+    "autor": "Biblioteca Nacional de España",
+    "licencia": "CC BY 4.0"
+   },
+   "alternativas": []
+  },
+  "maura": {
+   "wiki": "Antonio Maura",
+   "elegida": {
+    "archivo": "Antonio Maura, de Kaulak.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Antonio_Maura%2C_de_Kaulak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Maura,_de_Kaulak.jpg",
+    "ancho": 682,
+    "alto": 1168,
+    "mime": "image/jpeg",
+    "autor": "Kaulak",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "canalejas": {
+   "wiki": "es:José Canalejas",
+   "buscar": "José Canalejas retrato",
+   "elegida": {
+    "archivo": "José Canalejas (cropped).png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Jos%C3%A9_Canalejas_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Canalejas_(cropped).png",
+    "ancho": 1104,
+    "alto": 1656,
+    "mime": "image/png",
+    "autor": "Bain News Service, publisher",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "primo_rivera": {
+   "wiki": "Miguel Primo de Rivera",
+   "elegida": {
+    "archivo": "Miguel Primo de Rivera, Kaulak (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Miguel_Primo_de_Rivera%2C_Kaulak_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Miguel_Primo_de_Rivera,_Kaulak_(cropped).jpg",
+    "ancho": 659,
+    "alto": 871,
+    "mime": "image/jpeg",
+    "autor": "Kaulak",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "alcala_zamora": {
+   "wiki": "Niceto Alcalá-Zamora",
+   "elegida": {
+    "archivo": "Retrato oficial de Niceto Alcalá-Zamora.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Retrato_oficial_de_Niceto_Alcal%C3%A1-Zamora.png/1920px-Retrato_oficial_de_Niceto_Alcal%C3%A1-Zamora.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_de_Niceto_Alcal%C3%A1-Zamora.png",
+    "ancho": 2251,
+    "alto": 3268,
+    "mime": "image/png",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "victoria_kent": {
+   "wiki": "es:Victoria Kent",
+   "buscar": "Victoria Kent",
+   "elegida": {
+    "archivo": "Málaga Hace Historia, Victoria Kent 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/M%C3%A1laga_Hace_Historia%2C_Victoria_Kent_02.jpg/1920px-M%C3%A1laga_Hace_Historia%2C_Victoria_Kent_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Hace_Historia,_Victoria_Kent_02.jpg",
+    "ancho": 4000,
+    "alto": 3000,
+    "mime": "image/jpeg",
+    "autor": "Daniel Capilla",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [
+    "VictoriaKent1931DGP.jpg",
+    "Málaga Hace Historia, Victoria Kent 01.jpg",
+    "Aquí trabajó Victoria Kent (cropped).JPG"
+   ]
+  },
+  "jovellanos": {
+   "wiki": "Gaspar Melchor de Jovellanos",
+   "elegida": {
+    "archivo": "Francisco de Goya y Lucientes - Gaspar Melchor de Jovellanos.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg/1920px-Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_y_Lucientes_-_Gaspar_Melchor_de_Jovellanos.jpg",
+    "ancho": 1939,
+    "alto": 3051,
+    "mime": "image/jpeg",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "floridablanca": {
+   "wiki": "José Moñino, 1st Count of Floridablanca",
+   "elegida": {
+    "archivo": "Pompeo Girolamo Batoni - Don José Moñino y Redondo, Conde de Floridablanca - 1974.386 - Art Institute of Chicago.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pompeo_Girolamo_Batoni_-_Don_Jos%C3%A9_Mo%C3%B1ino_y_Redondo%2C_Conde_de_Floridablanca_-_1974.386_-_Art_Institute_of_Chicago.jpg/1920px-Pompeo_Girolamo_Batoni_-_Don_Jos%C3%A9_Mo%C3%B1ino_y_Redondo%2C_Conde_de_Floridablanca_-_1974.386_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pompeo_Girolamo_Batoni_-_Don_Jos%C3%A9_Mo%C3%B1ino_y_Redondo,_Conde_de_Floridablanca_-_1974.386_-_Art_Institute_of_Chicago.jpg",
+    "ancho": 2171,
+    "alto": 3000,
+    "mime": "image/jpeg",
+    "autor": "Pompeo Batoni",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "ensenada": {
+   "wiki": "Zenón de Somodevilla, 1st Marquess of Ensenada",
+   "elegida": {
+    "archivo": "Zenon de Somodevilla y Bengoechea, Marquis de Ensenada (ca. 1750) - Jacopo Amigoni (Museo El Prado).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Zenon_de_Somodevilla_y_Bengoechea%2C_Marquis_de_Ensenada_%28ca._1750%29_-_Jacopo_Amigoni_%28Museo_El_Prado%29.jpg/1920px-Zenon_de_Somodevilla_y_Bengoechea%2C_Marquis_de_Ensenada_%28ca._1750%29_-_Jacopo_Amigoni_%28Museo_El_Prado%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Zenon_de_Somodevilla_y_Bengoechea,_Marquis_de_Ensenada_(ca._1750)_-_Jacopo_Amigoni_(Museo_El_Prado).jpg",
+    "ancho": 2281,
+    "alto": 2717,
+    "mime": "image/jpeg",
+    "autor": "Jacopo Amigoni",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "elcano": {
+   "wiki": "Juan Sebastián Elcano",
+   "elegida": {
+    "archivo": "Juan Sebastián Elcano, anonymous 19th century painting.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Juan_Sebasti%C3%A1n_Elcano%2C_anonymous_19th_century_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Juan_Sebasti%C3%A1n_Elcano,_anonymous_19th_century_painting.jpg",
+    "ancho": 1086,
+    "alto": 1336,
+    "mime": "image/jpeg",
+    "autor": "AnonymousUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "colon": {
+   "wiki": "Christopher Columbus",
+   "elegida": {
+    "archivo": "Portrait of a Man, Said to be Christopher Columbus.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/1920px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg",
+    "ancho": 4266,
+    "alto": 5161,
+    "mime": "image/jpeg",
+    "autor": "Sebastiano del Piombo",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "cortes_hernan": {
+   "wiki": "Hernán Cortés",
+   "elegida": {
+    "archivo": "Retrato de Hernán Cortés.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Retrato_de_Hern%C3%A1n_Cort%C3%A9s.jpg",
+    "ancho": 788,
+    "alto": 928,
+    "mime": "image/jpeg",
+    "autor": "Unknown artistUnknown artist",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "las_casas": {
+   "wiki": "Bartolomé de las Casas",
+   "elegida": {
+    "archivo": "Fray Bartolomé de las Casas.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg",
+    "ancho": 1280,
+    "alto": 1733,
+    "mime": "image/jpeg",
+    "autor": "anonymous / Unidentified painter",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "nebrija": {
+   "wiki": "Antonio de Nebrija",
+   "elegida": {
+    "archivo": "Antonio de Nebrija (1892).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Antonio_de_Nebrija_%281892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_de_Nebrija_(1892).jpg",
+    "ancho": 757,
+    "alto": 1056,
+    "mime": "image/jpeg",
+    "autor": "Reproducción del grabado de Brieva publicado por la Calcografía nacional.",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tordesillas": {
+   "wiki": "es:Tratado de Tordesillas",
+   "buscar": "Tratado de Tordesillas",
+   "elegida": {
+    "archivo": "Spaintordesillacasasdeltratado01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Spaintordesillacasasdeltratado01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Spaintordesillacasasdeltratado01.jpg",
+    "ancho": 968,
+    "alto": 726,
+    "mime": "image/jpeg",
+    "autor": "Daniel Di Palma",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "armada": {
+   "wiki": "Spanish Armada",
+   "elegida": {
+    "archivo": "Armadaroute.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Armadaroute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Armadaroute.jpg",
+    "ancho": 1330,
+    "alto": 918,
+    "mime": "image/jpeg",
+    "autor": "Robert Adams, Augustine Ryther",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "lepanto": {
+   "wiki": "Battle of Lepanto",
+   "elegida": {
+    "archivo": "Laureys a Castro - The Battle of Lepanto.jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Laureys_a_Castro_-_The_Battle_of_Lepanto.jpeg/1920px-Laureys_a_Castro_-_The_Battle_of_Lepanto.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Laureys_a_Castro_-_The_Battle_of_Lepanto.jpeg",
+    "ancho": 2481,
+    "alto": 1529,
+    "mime": "image/jpeg",
+    "autor": "Laureys a Castro",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "trafalgar": {
+   "wiki": "Battle of Trafalgar",
+   "elegida": {
+    "archivo": "The Battle of Trafalgar by William Clarkson Stanfield.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg/1920px-The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
+    "ancho": 5317,
+    "alto": 3048,
+    "mime": "image/jpeg",
+    "autor": "Clarkson Frederick Stanfield",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "dos_de_mayo": {
+   "wiki": "The Second of May 1808",
+   "elegida": {
+    "archivo": "El dos de mayo de 1808 en Madrid.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/El_dos_de_mayo_de_1808_en_Madrid.jpg/1920px-El_dos_de_mayo_de_1808_en_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:El_dos_de_mayo_de_1808_en_Madrid.jpg",
+    "ancho": 3051,
+    "alto": 2359,
+    "mime": "image/jpeg",
+    "autor": "Francisco Goya",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "escorial": {
+   "wiki": "El Escorial",
+   "elegida": {
+    "archivo": "Monasterio de El Escorial en Madrid.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monasterio_de_El_Escorial_en_Madrid.jpg/1920px-Monasterio_de_El_Escorial_en_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg",
+    "ancho": 5815,
+    "alto": 3877,
+    "mime": "image/jpeg",
+    "autor": "Zvonimir Stamenov",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "alhambra": {
+   "wiki": "Alhambra",
+   "elegida": {
+    "archivo": "Granada - View from Mirador de San Nicolás - 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1920px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+    "ancho": 6709,
+    "alto": 3770,
+    "mime": "image/jpeg",
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "covadonga": {
+   "wiki": "Covadonga",
+   "elegida": {
+    "archivo": "Covandoga01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Covandoga01.jpg/1920px-Covandoga01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Covandoga01.jpg",
+    "ancho": 2048,
+    "alto": 1536,
+    "mime": "image/jpeg",
+    "autor": "Markus Braun",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "pragmatica_1713": {
+   "wiki": "es:Pragmática Sanción de 1713",
+   "fallo": "sin imagen libre de 800 px o más",
+   "buscar": "Pragmatic Sanction 1713"
+  },
+  "gernika_arbol": {
+   "wiki": "Tree of Gernika",
+   "elegida": {
+    "archivo": "Arbre de Gernika.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Arbre_de_Gernika.jpg/1920px-Arbre_de_Gernika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Arbre_de_Gernika.jpg",
+    "ancho": 5184,
+    "alto": 3298,
+    "mime": "image/jpeg",
+    "autor": "Justin Ollier",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "luis_xiv": {
+   "wiki": "Louis XIV",
+   "elegida": {
+    "archivo": "Louis XIV of France.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Louis_XIV_of_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "ancho": 1390,
+    "alto": 1975,
+    "mime": "image/jpeg",
+    "autor": "Hyacinthe Rigaud",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "isabel_i": {
+   "wiki": "Elizabeth I",
+   "elegida": {
+    "archivo": "Darnley stage 3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Darnley_stage_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg",
+    "ancho": 1581,
+    "alto": 2313,
+    "mime": "image/jpeg",
+    "autor": "Unidentified painter",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "pedro_grande": {
+   "wiki": "Peter the Great",
+   "elegida": {
+    "archivo": "Inconnu d'après J.-M. Nattier, Portrait de Pierre Ier (musée de l’Ermitage).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg/1920px-Inconnu_d%27apr%C3%A8s_J.-M._Nattier%2C_Portrait_de_Pierre_Ier_%28mus%C3%A9e_de_l%E2%80%99Ermitage%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg",
+    "ancho": 2831,
+    "alto": 3738,
+    "mime": "image/jpeg",
+    "autor": "Attributed to Jean-Marc Nattier",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "catalina_grande": {
+   "wiki": "Catherine the Great",
+   "elegida": {
+    "archivo": "Catherine II after Roslin, Rokotov (1780s, Kunsthistorisches Museum).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Catherine_II_after_Roslin%2C_Rokotov_%281780s%2C_Kunsthistorisches_Museum%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
+    "ancho": 1132,
+    "alto": 1350,
+    "mime": "image/jpeg",
+    "autor": "After Alexander Roslin",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "washington": {
+   "wiki": "George Washington",
+   "elegida": {
+    "archivo": "Gilbert Stuart Williamstown Portrait of George Washington.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/1920px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+    "ancho": 4628,
+    "alto": 5619,
+    "mime": "image/jpeg",
+    "autor": "Gilbert Stuart",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "jefferson": {
+   "wiki": "Thomas Jefferson",
+   "elegida": {
+    "archivo": "Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg/1920px-Official_Presidential_portrait_of_Thomas_Jefferson_%28by_Rembrandt_Peale%2C_1800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
+    "ancho": 2512,
+    "alto": 2996,
+    "mime": "image/jpeg",
+    "autor": "Rembrandt Peale",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "talleyrand": {
+   "wiki": "Charles Maurice de Talleyrand-Périgord",
+   "elegida": {
+    "archivo": "Charles Maurice de Talleyrand Périgord (1754–1838), Prince de Talleyrand MET DP148275.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Charles_Maurice_de_Talleyrand_P%C3%A9rigord_%281754%E2%80%931838%29%2C_Prince_de_Talleyrand_MET_DP148275.jpg/1920px-Charles_Maurice_de_Talleyrand_P%C3%A9rigord_%281754%E2%80%931838%29%2C_Prince_de_Talleyrand_MET_DP148275.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Maurice_de_Talleyrand_P%C3%A9rigord_(1754%E2%80%931838),_Prince_de_Talleyrand_MET_DP148275.jpg",
+    "ancho": 2447,
+    "alto": 3722,
+    "mime": "image/jpeg",
+    "autor": "Pierre-Paul Prud'hon",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "garibaldi": {
+   "wiki": "Giuseppe Garibaldi",
+   "elegida": {
+    "archivo": "Garibaldi (1866).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Garibaldi_%281866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Garibaldi_(1866).jpg",
+    "ancho": 1576,
+    "alto": 1930,
+    "mime": "image/jpeg",
+    "autor": "Fratelli Alinari",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "cavour": {
+   "wiki": "Camillo Benso, Count of Cavour",
+   "elegida": {
+    "archivo": "Camillo Benso Cavour di Ciseri.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Camillo_Benso_Cavour_di_Ciseri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Camillo_Benso_Cavour_di_Ciseri.jpg",
+    "ancho": 1165,
+    "alto": 1600,
+    "mime": "image/jpeg",
+    "autor": "Antonio Ciseri",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "wilson": {
+   "wiki": "Woodrow Wilson",
+   "elegida": {
+    "archivo": "President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg/1920px-President_Woodrow_Wilson_Harris_%26_Ewing_%283x4_cropped_b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg",
+    "ancho": 6320,
+    "alto": 8424,
+    "mime": "image/jpeg",
+    "autor": "Harris &amp; Ewing, photographer",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "roosevelt_fd": {
+   "wiki": "Franklin D. Roosevelt",
+   "elegida": {
+    "archivo": "FDR-1944-Campaign-Portrait (3x4 retouched, cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/1920px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+    "ancho": 2747,
+    "alto": 3660,
+    "mime": "image/jpeg",
+    "autor": "Leon Perskie",
+    "licencia": "CC BY 2.0"
+   },
+   "alternativas": []
+  },
+  "gandhi": {
+   "wiki": "Mahatma Gandhi",
+   "elegida": {
+    "archivo": "Mahatma-Gandhi, studio, 1931.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/1920px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+    "ancho": 2620,
+    "alto": 3270,
+    "mime": "image/jpeg",
+    "autor": "Elliott &amp; Fry",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "kennedy": {
+   "wiki": "John F. Kennedy",
+   "elegida": {
+    "archivo": "John F. Kennedy, White House color photo portrait.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+    "ancho": 1419,
+    "alto": 1840,
+    "mime": "image/jpeg",
+    "autor": "Cecil W. Stoughton",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "juramento_juego_pelota": {
+   "wiki": "Tennis Court Oath",
+   "elegida": {
+    "archivo": "Le Serment du Jeu de paume.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Le_Serment_du_Jeu_de_paume.jpg/1920px-Le_Serment_du_Jeu_de_paume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Le_Serment_du_Jeu_de_paume.jpg",
+    "ancho": 2000,
+    "alto": 1307,
+    "mime": "image/jpeg",
+    "autor": "Jacques-Louis David",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "declaracion_derechos": {
+   "wiki": "Declaration of the Rights of Man and of the Citizen",
+   "elegida": {
+    "archivo": "Declaration of the Rights of Man and of the Citizen in 1789.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg/1920px-Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+    "ancho": 3657,
+    "alto": 4636,
+    "mime": "image/jpeg",
+    "autor": "desconocido",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "toma_bastilla": {
+   "wiki": "Storming of the Bastille",
+   "elegida": {
+    "archivo": "Anonymous - Prise de la Bastille.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/1920px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+    "ancho": 8332,
+    "alto": 6571,
+    "mime": "image/jpeg",
+    "autor": "Unidentified painter",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "constitucion_eeuu": {
+   "wiki": "Constitution of the United States",
+   "elegida": {
+    "archivo": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/1920px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg",
+    "ancho": 7258,
+    "alto": 8785,
+    "mime": "image/jpeg",
+    "autor": "Constitutional Convention",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "senado_romano": {
+   "wiki": "Roman Senate",
+   "elegida": {
+    "archivo": "Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png/1920px-Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+    "ancho": 2072,
+    "alto": 1349,
+    "mime": "image/png",
+    "autor": "Cesare Maccari",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "foro_romano": {
+   "wiki": "Roman Forum",
+   "elegida": {
+    "archivo": "Foro Romano Musei Capitolini Roma.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/1920px-Foro_Romano_Musei_Capitolini_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "ancho": 17000,
+    "alto": 6980,
+    "mime": "image/jpeg",
+    "autor": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": []
+  },
+  "acropolis": {
+   "wiki": "Acropolis of Athens",
+   "elegida": {
+    "archivo": "1029 Acropolis of Athens in Greece at night Photo by Giles Laurent.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1920px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "ancho": 8640,
+    "alto": 5760,
+    "mime": "image/jpeg",
+    "autor": "Giles Laurent",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "muralla_china": {
+   "wiki": "Great Wall of China",
+   "elegida": {
+    "archivo": "The Great Wall of China at Jinshanling-edit.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1920px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+    "ancho": 4288,
+    "alto": 2848,
+    "mime": "image/jpeg",
+    "autor": "Severin.stalder",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": []
+  },
+  "canal_suez": {
+   "wiki": "Suez Canal",
+   "elegida": {
+    "archivo": "Iss016e019375.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Iss016e019375.jpg/1920px-Iss016e019375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Iss016e019375.jpg",
+    "ancho": 2000,
+    "alto": 3032,
+    "mime": "image/jpeg",
+    "autor": "NASA",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "canal_panama": {
+   "wiki": "es:Canal de Panamá",
+   "buscar": "Panama Canal locks",
+   "elegida": {
+    "archivo": "Vessels locking into the Panama Canal.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vessels_locking_into_the_Panama_Canal.jpg/1920px-Vessels_locking_into_the_Panama_Canal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vessels_locking_into_the_Panama_Canal.jpg",
+    "ancho": 3000,
+    "alto": 2000,
+    "mime": "image/jpeg",
+    "autor": "Paul Harrison",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "estrecho_ormuz": {
+   "wiki": "Strait of Hormuz",
+   "elegida": {
+    "archivo": "Strait of Hormuz and Musandam Peninsula (MODIS 2018-12-10).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1920px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+    "ancho": 2320,
+    "alto": 1860,
+    "mime": "image/jpeg",
+    "autor": "MODIS Land Rapid Response Team, NASA GSFC",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "estrecho_gibraltar": {
+   "wiki": "Strait of Gibraltar",
+   "elegida": {
+    "archivo": "STS059-238-074 Strait of Gibraltar.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/STS059-238-074_Strait_of_Gibraltar.jpg/1920px-STS059-238-074_Strait_of_Gibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:STS059-238-074_Strait_of_Gibraltar.jpg",
+    "ancho": 5275,
+    "alto": 5222,
+    "mime": "image/jpeg",
+    "autor": "NASA",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "bosforo": {
+   "wiki": "es:Bósforo",
+   "buscar": "Bosphorus aerial",
+   "elegida": {
+    "archivo": "Istanbul and Bosporus big.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Istanbul_and_Bosporus_big.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Istanbul_and_Bosporus_big.jpg",
+    "ancho": 1000,
+    "alto": 1163,
+    "mime": "image/jpeg",
+    "autor": "Astronaut photograph ISS008-E-21752",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tratado_roma": {
+   "wiki": "es:Tratados de Roma",
+   "buscar": "Treaty of Rome 1957 signing",
+   "elegida": {
+    "archivo": "Римський договір.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D0%A0%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D1%96%D1%80.jpg",
+    "ancho": 800,
+    "alto": 519,
+    "mime": "image/jpeg",
+    "autor": "Рома",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "otan_sede": {
+   "wiki": "NATO headquarters",
+   "elegida": {
+    "archivo": "Brussels NATO Headquarters 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Brussels_NATO_Headquarters_02.jpg/1920px-Brussels_NATO_Headquarters_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters_02.jpg",
+    "ancho": 3360,
+    "alto": 3426,
+    "mime": "image/jpeg",
+    "autor": "Ad Meskens\nYou are free to use this picture for any purpose as long as you credit its author, Ad Meskens.\nExample:  © Ad",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "consejo_seguridad": {
+   "wiki": "es:Consejo de Seguridad de las Naciones Unidas",
+   "buscar": "UN Security Council chamber",
+   "elegida": {
+    "archivo": "UN Security Council Nov 16 2023.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1920px-UN_Security_Council_Nov_16_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg",
+    "ancho": 4000,
+    "alto": 2556,
+    "mime": "image/jpeg",
+    "autor": "Wikiweeki",
+    "licencia": "CC BY 4.0"
+   },
+   "alternativas": [
+    "UN Security Council 2007-04-03.JPG",
+    "Radosław Sikorski at the UN Security Council emergency meeting during 2025 UNGA.jpg",
+    "Radosław Sikorski at the UN Security Council, during the opening of 79th UNGA (3).jpg"
+   ]
+  },
+  "reichstag": {
+   "wiki": "de:Reichstagsgebäude",
+   "buscar": "Reichstag building Berlin",
+   "elegida": {
+    "archivo": "Reichstagsgebäude von Westen.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1920px-Reichstagsgeb%C3%A4ude_von_Westen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+    "ancho": 8483,
+    "alto": 5000,
+    "mime": "image/jpeg",
+    "autor": "Jörg Braukmann",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "westminster": {
+   "wiki": "Palace of Westminster",
+   "elegida": {
+    "archivo": "Palace of Westminster as seen from Westminster Bridge.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1920px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "ancho": 4032,
+    "alto": 3024,
+    "mime": "image/jpeg",
+    "autor": "ThatsTheBoss",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "capitolio": {
+   "wiki": "United States Capitol",
+   "elegida": {
+    "archivo": "US Capitol east side.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1920px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+    "ancho": 4515,
+    "alto": 2397,
+    "mime": "image/jpeg",
+    "autor": "Martin Falbisoner",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": []
+  },
+  "kremlin": {
+   "wiki": "Moscow Kremlin",
+   "elegida": {
+    "archivo": "Moscow Kremlin (8281675670).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Moscow_Kremlin_%288281675670%29.jpg/1920px-Moscow_Kremlin_%288281675670%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg",
+    "ancho": 2961,
+    "alto": 1986,
+    "mime": "image/jpeg",
+    "autor": "Pavel Kazachkov from Moscow, Russia",
+    "licencia": "CC BY 2.0"
+   },
+   "alternativas": []
+  },
+  "ciudad_prohibida": {
+   "wiki": "Forbidden City",
+   "elegida": {
+    "archivo": "The Forbidden City - View from Coal Hill.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/1920px-The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "ancho": 4092,
+    "alto": 2046,
+    "mime": "image/jpeg",
+    "autor": "Pixelflake",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": []
+  },
+  "tierra_noche": {
+   "buscar": "Black Marble Earth at night NASA",
+   "debe": [
+    "night",
+    "noche",
+    "Marble"
+   ],
+   "elegida": {
+    "archivo": "Blue Marble Western Hemisphere.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Blue_Marble_Western_Hemisphere.jpg/1920px-Blue_Marble_Western_Hemisphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg",
+    "ancho": 3718,
+    "alto": 3718,
+    "mime": "image/jpeg",
+    "autor": "NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS",
+    "licencia": "Public domain"
+   },
+   "alternativas": [
+    "Black Marble Americas.jpg",
+    "Black Marble - City Lights 2012 (hd animation) (8246896057).jpg",
+    "Black Marble - Asia and Australia (8246893143).jpg"
+   ]
+  },
+  "canica_azul": {
+   "wiki": "The Blue Marble",
+   "elegida": {
+    "archivo": "The Blue Marble, AS17-148-22727.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1920px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+    "ancho": 6750,
+    "alto": 6750,
+    "mime": "image/jpeg",
+    "autor": "Harrison Schmitt / Apollo 17",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "corona_castilla": {
+   "wiki": "es:Cortes de Castilla",
+   "buscar": "Corona de Castilla mapa",
+   "elegida": {
+    "archivo": "María de Molina presenta a su hijo a las Cortes de Valladolid 1863 Antonio Gisbert Pérez.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mar%C3%ADa_de_Molina_presenta_a_su_hijo_a_las_Cortes_de_Valladolid_1863_Antonio_Gisbert_P%C3%A9rez.JPG/1920px-Mar%C3%ADa_de_Molina_presenta_a_su_hijo_a_las_Cortes_de_Valladolid_1863_Antonio_Gisbert_P%C3%A9rez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_de_Molina_presenta_a_su_hijo_a_las_Cortes_de_Valladolid_1863_Antonio_Gisbert_P%C3%A9rez.JPG",
+    "ancho": 3508,
+    "alto": 2912,
+    "mime": "image/jpeg",
+    "autor": "Antonio Gisbert",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "union_iberica": {
+   "wiki": "Iberian Union",
+   "elegida": {
+    "archivo": "IberianUnionandCouncils.png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IberianUnionandCouncils.png/1920px-IberianUnionandCouncils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:IberianUnionandCouncils.png",
+    "ancho": 7030,
+    "alto": 3542,
+    "mime": "image/png",
+    "autor": "Gabriel Ziegler",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": [],
+   "nota": "mapa con rótulos en inglés: revisar antes de usar"
+  },
+  "hendaya": {
+   "buscar": "Bundesarchiv Hendaye 1940 Hitler Franco",
+   "debe": [
+    "Hendaye",
+    "Hendaya",
+    "Franco"
+   ],
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "penon_velez": {
+   "wiki": "Peñón de Vélez de la Gomera",
+   "elegida": {
+    "archivo": "Velez de la Gomera.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Velez_de_la_Gomera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Velez_de_la_Gomera.jpg",
+    "ancho": 1136,
+    "alto": 848,
+    "mime": "image/jpeg",
+    "autor": "Ignacio Gavira",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "tratado_pirineos": {
+   "wiki": "Treaty of the Pyrenees",
+   "elegida": {
+    "archivo": "Traite-Pyrenees.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Traite-Pyrenees.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Traite-Pyrenees.jpg",
+    "ancho": 1900,
+    "alto": 1293,
+    "mime": "image/jpeg",
+    "autor": "Jacques Laumosnier",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "imperio_espanol": {
+   "wiki": "Spanish Empire",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "corona_aragon": {
+   "wiki": "Crown of Aragon",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "al_andalus": {
+   "wiki": "Al-Andalus",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "reconquista": {
+   "wiki": "Reconquista",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "bailen": {
+   "wiki": "Battle of Bailén",
+   "elegida": {
+    "archivo": "La Rendición de Bailén (Casado del Alisal).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/La_Rendici%C3%B3n_de_Bail%C3%A9n_%28Casado_del_Alisal%29.jpg/1920px-La_Rendici%C3%B3n_de_Bail%C3%A9n_%28Casado_del_Alisal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg",
+    "ancho": 3051,
+    "alto": 2063,
+    "mime": "image/jpeg",
+    "autor": "José Casado del Alisal",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "guerra_civil": {
+   "wiki": "Spanish Civil War",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "monarquia_constitucional": {
+   "wiki": "Constitutional monarchy",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "republica_presidencial": {
+   "wiki": "Presidential system",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "parlamentarismo": {
+   "wiki": "Parliamentary system",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "federacion": {
+   "wiki": "Federation",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "olivenza": {
+   "wiki": "Olivenza",
+   "elegida": {
+    "archivo": "Olivenza 05.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Olivenza_05.jpg/1920px-Olivenza_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Olivenza_05.jpg",
+    "ancho": 6000,
+    "alto": 4000,
+    "mime": "image/jpeg",
+    "autor": "Jesusccastillo",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "alboran": {
+   "wiki": "Alboran Island",
+   "elegida": {
+    "archivo": "Foto aérea Isla de Alborán.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Foto_a%C3%A9rea_Isla_de_Albor%C3%A1n.jpg/1920px-Foto_a%C3%A9rea_Isla_de_Albor%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Foto_a%C3%A9rea_Isla_de_Albor%C3%A1n.jpg",
+    "ancho": 2800,
+    "alto": 2100,
+    "mime": "image/jpeg",
+    "autor": "AlbertoDV",
+    "licencia": "CC0"
+   },
+   "alternativas": []
+  },
+  "perejil": {
+   "wiki": "Perejil Island",
+   "elegida": {
+    "archivo": "Persil Islet and the strait of jibraltar.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Persil_Islet_and_the_strait_of_jibraltar.jpg/1920px-Persil_Islet_and_the_strait_of_jibraltar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Persil_Islet_and_the_strait_of_jibraltar.jpg",
+    "ancho": 3648,
+    "alto": 2611,
+    "mime": "image/jpeg",
+    "autor": "Mustapha Bassouh",
+    "licencia": "CC BY-SA 4.0"
+   },
+   "alternativas": []
+  },
+  "chafarinas": {
+   "wiki": "Chafarinas Islands",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "enclave_baarle": {
+   "wiki": "Baarle-Nassau",
+   "elegida": {
+    "archivo": "P1070673Gemeentehuis.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/P1070673Gemeentehuis.JPG/1920px-P1070673Gemeentehuis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:P1070673Gemeentehuis.JPG",
+    "ancho": 3264,
+    "alto": 2448,
+    "mime": "image/jpeg",
+    "autor": "G.Lanting",
+    "licencia": "CC BY-SA 3.0"
+   },
+   "alternativas": []
+  },
+  "tratado_lisboa_1668": {
+   "wiki": "Treaty of Lisbon (1668)",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "restauracion_portugal": {
+   "wiki": "Portuguese Restoration War",
+   "elegida": {
+    "archivo": "Johannes der vierte König zu Portugal und Algarbe etc, ca 1650.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Johannes_der_vierte_K%C3%B6nig_zu_Portugal_und_Algarbe_etc%2C_ca_1650.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Johannes_der_vierte_K%C3%B6nig_zu_Portugal_und_Algarbe_etc,_ca_1650.png",
+    "ancho": 1894,
+    "alto": 1452,
+    "mime": "image/png",
+    "autor": "Unknown authorUnknown author",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "felipe_iv": {
+   "wiki": "Philip IV of Spain",
+   "elegida": {
+    "archivo": "Philip IV of Spain - Velázquez 1644.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Philip_IV_of_Spain_-_Vel%C3%A1zquez_1644.jpg/1920px-Philip_IV_of_Spain_-_Vel%C3%A1zquez_1644.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Philip_IV_of_Spain_-_Vel%C3%A1zquez_1644.jpg",
+    "ancho": 4860,
+    "alto": 6352,
+    "mime": "image/jpeg",
+    "autor": "Diego Velázquez",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "juan_iv_portugal": {
+   "wiki": "John IV of Portugal",
+   "elegida": {
+    "archivo": "Portrait of John, Duke of Braganza c. 1630 (The Royal Castle in Warsaw).png",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Portrait_of_John%2C_Duke_of_Braganza_c._1630_%28The_Royal_Castle_in_Warsaw%29.png/1920px-Portrait_of_John%2C_Duke_of_Braganza_c._1630_%28The_Royal_Castle_in_Warsaw%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Portrait_of_John,_Duke_of_Braganza_c._1630_(The_Royal_Castle_in_Warsaw).png",
+    "ancho": 1947,
+    "alto": 3000,
+    "mime": "image/png",
+    "autor": "Workshop of Peter Paul Rubens",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "cortes_toledo": {
+   "wiki": "es:Cortes de Toledo",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "circunscripciones": {
+   "wiki": "es:Circunscripción electoral",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "tucidides_historia": {
+   "wiki": "History of the Peloponnesian War",
+   "elegida": {
+    "archivo": "Thucydides Manuscript.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Thucydides_Manuscript.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Thucydides_Manuscript.jpg",
+    "ancho": 1728,
+    "alto": 1835,
+    "mime": "image/jpeg",
+    "autor": "Edward Maunde Thompson",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "atenas_esparta": {
+   "pendiente": "el mapa de Wikipedia está en inglés; mejor dibujarlo con el motor o buscar uno sin texto",
+   "fallo": "sin imagen libre de 800 px o más"
+  },
+  "mapa_mundi_1570": {
+   "wiki": "Theatrum Orbis Terrarum",
+   "elegida": {
+    "archivo": "Theatrum Orbis Terrarum, by Abraham Ortelius, World, 1572.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg/1920px-Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+    "ancho": 12136,
+    "alto": 8263,
+    "mime": "image/jpeg",
+    "autor": "Abraham Ortelius",
+    "licencia": "Public domain"
+   },
+   "alternativas": []
+  },
+  "pacto_1978_firma": {
+   "wiki": "es:Pactos de la Moncloa",
+   "elegida": {
+    "archivo": "Palacio de la Moncloa, Madrid, España edited.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palacio_de_la_Moncloa%2C_Madrid%2C_Espa%C3%B1a_edited.jpg/1920px-Palacio_de_la_Moncloa%2C_Madrid%2C_Espa%C3%B1a_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Moncloa,_Madrid,_Espa%C3%B1a_edited.jpg",
+    "ancho": 3504,
+    "alto": 2272,
+    "mime": "image/jpeg",
+    "autor": "Yeray Díaz Zbida from Melilla, España",
+    "licencia": "CC BY 2.0"
+   },
+   "alternativas": []
+  }
+ }
+}
