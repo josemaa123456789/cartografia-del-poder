@@ -23,7 +23,8 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 18/12/2026 | 2026-12-bce-tipos | Short | Tercera subida del BCE: tipos al 2,75 % | brasa | programado 14:00: https://youtu.be/zxjAbtAiukI |
 | 18/12/2026 | 2026-12-euro-digital | Largo | ¿Qué es el euro digital y cuándo llega? | glaciar | público (19/12): https://youtu.be/PyJ72kVM5UI (versiones previas 4Akcu_5MXOo, yDzy4xXe5kk, SbEV2I4R9Sc y abZDFky0Ykg, privadas: «trece» se oía «tres» y frases trabadas) |
 | 19/12/2026 | 2026-12-hipotecas-octubre | Short | Hipotecas: un 19,6 % menos en octubre | noche | programado 14:00: https://youtu.be/2E5bfJ9GIaA |
-| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | programado 14:00: https://youtu.be/N_pVCpabaTY |
+| 20/12/2026 | 2026-12-abalos-koldo | Short | Ábalos: 24 años de cárcel por las mascarillas | papel | público: https://youtu.be/N_pVCpabaTY (1.ª versión fwKRftOXgUg, privada: «García» mal locutado) |
+| 21/12/2026 | 2026-12-indulto-fiscal | Short | Indulto al exfiscal general: de 2 años a 1 mes | radar | programado 14:00: https://youtu.be/x37M-o19Has (1.ª versión MEhylq2vOWk, privada: «indultado» mal locutado y subtítulo final pegado) |
 | 22/12/2026 | 2026-12-hendaya-hitler-franco | Short | ¿Por qué Hitler no entró en España? Hendaya (Personajes del poder) | radar | programado 14:00: https://youtu.be/_XbssbAXahY |
 | 23/12/2026 | 2026-12-fronteras-raras-espana | Short | España tiene 3 fronteras que no tienen sentido (Mapas que explican) | glaciar | programado 14:00: https://youtu.be/h_mooWUe2iE |
 | 24/12/2026 | 2026-12-maquiavelo-fernando | Short | El héroe de Maquiavelo era un rey español (Clases de poder) | papel | programado 14:00: https://youtu.be/rMVHda13MWs |
