@@ -3,7 +3,7 @@
   "serie": "Actualidad",
   "tema": "brasa",
   "musica": "Silent_Partner_-_Ether.mp3",
-  "cierre": "Fuentes: BOE (Real Decreto 1013/2026; Reales Decretos-ley 45/2026 y 46/2026); elDerecho; Demócrata; Capital; Qué! · Imagen: Wikimedia Commons · Producido con IA",
+  "cierre": "Fuentes: BOE (Real Decreto 1013/2026; Reales Decretos-ley 45/2026 y 46/2026; convalidación BOE-A-2026-27038); elDerecho; Demócrata; Capital; Qué! · Imagen: Wikimedia Commons · Producido con IA",
   "gancho": [
     {
       "txt": "1 DE ENERO",
@@ -67,7 +67,7 @@
       }
     },
     {
-      "texto": "Pero esa subida va por decreto, y el Congreso aún tiene que convalidarla.",
+      "texto": "Y ya es firme: el Congreso convalidó el decreto el 22 de diciembre.",
       "imagen": {
         "catalogo": "congreso_diputados",
         "foco": [
@@ -81,9 +81,9 @@
       "tarjeta": {
         "tipo": "texto",
         "antetitulo": "Pensiones",
-        "titulo": "Falta la convalidación",
-        "texto": "El Congreso tiene 30 días para votar el decreto.",
-        "fuente": "Capital; Qué!"
+        "titulo": "Decreto convalidado",
+        "texto": "La Diputación Permanente del Congreso lo aprobó el 22/12/2026.",
+        "fuente": "BOE-A-2026-27038; Estrella Digital"
       }
     },
     {
