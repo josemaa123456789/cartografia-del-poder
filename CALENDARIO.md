@@ -31,7 +31,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 25/12/2026 | 2026-12-portugal-mito | Short | «España nunca conquistó Portugal»: es un mito (Mito o dato) | papel | programado 14:00: https://youtu.be/zdlofHH_csk (1.ª versión vuUFts2_qLA, privada: titular ilegible sobre el retrato) |
 | 26/12/2026 | 2026-12-formas-de-gobierno | Largo | Cada forma de gobierno explicada en 7 minutos (Clase completa) | papel | programado 12:00: https://youtu.be/uh4rVGIvz5E (7 min 6 s) |
 | 26/12/2026 | 2026-12-juego-costa | Short | Si tu comunidad tiene costa, desaparece (Mapas que explican) | noche | programado 14:00: https://youtu.be/UWXRVJAyu4Y (1.ª versión pp4gq-0Dzjc, privada: coropleta poco clara) |
-| 27/12/2026 | 2026-12-bolsillo-enero-2027 | Short | 1 de enero: lo que cambia en tu bolsillo (Actualidad) | brasa | programado 14:00: https://youtu.be/r-PUZUq3zjg (1.ª versión PZBWXdnjOAk, privada). Revisar el 26/12 si el Congreso ya votó el decreto de pensiones |
+| 27/12/2026 | 2026-12-bolsillo-enero-2027 | Short | 1 de enero: lo que cambia en tu bolsillo (Actualidad) | brasa | programado 14:00: https://youtu.be/HxHu8HMxh3s (versiones PZBWXdnjOAk y r-PUZUq3zjg, privadas: la 2.ª decía que faltaba convalidar las pensiones, convalidadas el 22/12) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
