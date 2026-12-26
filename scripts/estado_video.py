@@ -16,8 +16,11 @@ vid, estado = sys.argv[1], sys.argv[2]
 hora = sys.argv[3].strip() if len(sys.argv) > 3 else ""
 yt = build("youtube", "v3", credentials=credenciales(), cache_discovery=False)
 actual = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
-actual.pop("publishAt", None)
+antes = actual.pop("publishAt", None)
+print(f"Antes: {actual.get('privacyStatus')}{' · programado ' + antes if antes else ''}")
 actual["privacyStatus"] = estado
+if estado != "public" and antes:
+    actual["publishAt"] = None  # quita la publicación programada
 
 if estado == "public" and hora:
     madrid = ZoneInfo("Europe/Madrid")
