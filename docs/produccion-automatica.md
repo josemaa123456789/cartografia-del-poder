@@ -1,3 +1,7 @@
+> **PRODUCCIÓN PARADA desde el 28/12/2026.** El propietario ha pedido cambiar el canal de nicho y rehacerlo entero.
+> Si eres una sesión programada (Short diario, largo de los viernes o investigación de los lunes): **no produzcas, no subas y no publiques nada** hasta nuevo aviso. Termina con un resumen de una línea: «Producción parada por el cambio de nicho».
+> Lo que sigue describe el formato antiguo y queda solo como referencia.
+
 # Producción automática (lo que hace cada sesión programada)
 
 Ritmo semanal (plan YPP, desde el 15/12/2026): **un Short cada día**, también el domingo, y **un vídeo largo los viernes** (el viernes hay Short y largo). El lunes, además, investigación (09:17). Plan completo y objetivos: Claude Doc «Plan YPP: Cartografía del Poder» y la sección «Crecimiento» al final de este documento.
