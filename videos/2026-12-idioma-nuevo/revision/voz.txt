@@ -1,0 +1,118 @@
+     0    0.5 N        1.00  199ppm | Suena el despertador, le das un manotazo y le gritas que se calle.
+!!   1    4.6 leo      0.73   71ppm | ¡Urusai!  || OÍDO: ¡Ursae!
+     2    5.6 N        1.00  125ppm | Eso es japonés.
+     3    7.2 N        1.00  152ppm | Tú no hablas japonés.
+     4    9.2 N        1.00  171ppm | A partir de hoy, cada mañana te vas a despertar hablando un idioma nuevo. Perfecto. Con acento y todo.
+     5   16.0 N        1.00  175ppm | Pero cada idioma que entra saca algo de tu cabeza.
+     6   19.6 N        1.00  171ppm | Y no son las tablas de multiplicar. Es una persona.
+     7   23.5 N        0.96  158ppm | Pero eso todavía no lo sabes. Hoy es el día uno, y estás encantado.
+     8   29.0 N        1.00  135ppm | Pones una serie japonesa sin subtítulos y descubres que llevan años traduciéndotela fatal.
+     9   34.9 leo      1.00  152ppm | ¡Que no eran amigos! ¡Que eran primos!
+    10   38.1 N        0.96  201ppm | En la oficina llevas diez minutos hablando con el cliente de Osaka, y os estáis riendo de tu jefe.
+    11   43.9 N        1.00  177ppm | Tu jefe también se ríe. No sabe de qué.
+!!  12   47.3 N        0.80  103ppm | Día dos. Árabe.  || OÍDO: Día 2, Árabe
+    13   49.2 N        0.99  234ppm | Bajas a por un kebab, y el dueño te saluda como si te conociera de toda la vida.
+    14   54.2 samir    1.00  125ppm | ¡Leo, amigo! ¿Lo de siempre?
+    15   56.8 N        1.00  249ppm | Tú no has visto a este señor en tu vida.
+    16   59.3 N        1.00  193ppm | Le contestas en árabe, por educación, y al hombre casi se le cae el cuchillo.
+    17   64.2 samir    0.94  157ppm | Tres años viniendo aquí. ¡Tres años! ¿Y ahora me dices que hablas árabe?
+    18   69.3 N        1.00  133ppm | Tres años, dice. Pobre hombre. Te confunde con otro.
+    19   73.8 N        0.90  132ppm | Día tres, finés. Día cuatro, portugués. Día cinco, gallego, que te hace muchísima ilusión y no sabes explicar por qué.
+    20   83.2 N        1.00  169ppm | El problema llega con el café.
+    21   85.5 marta    1.00  152ppm | Oye, Leo, ¿has visto mi grapadora?
+    22   88.0 N        1.00  161ppm | Es simpática. Es pelirroja. Y no tienes ni la menor idea de quién es.
+    23   93.4 leo      1.00  110ppm | Perdona, ¿eres nueva?
+    24   95.2 N        0.91  157ppm | Se ríe. Luego ve tu cara, y deja de reírse.
+    25   99.2 marta    1.00  161ppm | Leo… me siento a tu lado desde hace cuatro años.
+    26  103.3 N        1.00  164ppm | Abres la galería del móvil. Sales con ella en la playa, en su boda, disfrazados de langostinos.
+    27  109.7 N        1.00  129ppm | Tú lo recuerdas todo. La playa. La boda. El langostino.
+    28  114.5 N        1.00  204ppm | Pero en tu cabeza, a tu lado no hay nadie.
+    29  117.8 N        1.00  201ppm | Esa noche compras un cuaderno y apuntas a todo el que te importa, por si acaso.
+    30  122.7 N        0.93  161ppm | Mamá. Papá. La abuela Carmen. Y Dani, tu mejor amigo, al que le debes veinte euros.
+    31  128.9 N        0.93  171ppm | Dani encuentra el cuaderno y añade un cero.
+    32  132.0 dani     0.97  162ppm | A ver si lo entiendo. ¿Hablas suajili, pero no sabes quién es tu dentista?
+!!  33  137.4 leo      0.73  106ppm | Hablo doce idiomas, Dani. ¡Doce!  || OÍDO: Hablo 12 idiomas, Dani. 12.
+    34  140.4 dani     1.00  169ppm | ¿Y cómo se dice «tienes un problema» en los doce?
+    35  144.1 N        0.91  202ppm | Se lo dices en los doce. Suena bien en todos.
+    36  147.4 N        1.00  148ppm | Y entonces se entera el mundo.
+    37  150.0 N        0.95  163ppm | Día veinte. Dos países llevan una semana al borde de una guerra comercial por culpa de un queso.
+    38  156.8 delegado 1.00  186ppm | Ha dicho que nuestro queso es una amenaza.
+    39  159.5 N        1.00  156ppm | Tú levantas la mano.
+    40  161.4 leo      1.00  166ppm | No ha dicho amenaza. Ha dicho que está de muerte. Es un piropo.
+    41  166.3 N        1.00  134ppm | Silencio. Alguien prueba el queso. Se dan un abrazo.
+    42  170.5 N        1.00  170ppm | Te ofrecen un millón de euros al año. Sales en todos los telediarios. Eres la persona más importante de la sala.
+    43  178.0 N        1.00  200ppm | Y no reconoces a nadie de los que te felicitan.
+!!  44  181.4 N        0.79  155ppm | Día veintitrés. Hay un hombre en tu salón.  || OÍDO: Día 23. Hay un hombre en tu salón.
+    45  184.7 N        0.98  171ppm | Calvo, con bigote, con llaves de tu casa. Abre los brazos y viene hacia ti.
+    46  190.1 leo      1.00  175ppm | ¡Eh! ¡Quieto! ¿Quién es usted? ¡Voy a llamar a la policía!
+    47  194.0 N        1.00  167ppm | El hombre se para. Mira el cuaderno en tu mano. Y baja los brazos muy despacio.
+    48  199.9 padre    1.00  108ppm | Soy papá, hijo.
+    49  203.0 N        1.00  146ppm | Lees la página. «Papá. Ronca. Me enseñó a ir en bici.»
+    50  207.6 N        1.00  194ppm | Y te acuerdas de aquella tarde. Del parque, de la bici roja, de una mano en la espalda que no te soltaba.
+    51  214.6 N        1.00  209ppm | Giras la cabeza para ver quién es.
+    52  216.8 N        1.00  180ppm | No hay nadie.
+    53  219.2 N        0.92  107ppm | Solución uno: no dormir nunca más.
+!!  54  222.8 N        0.87  151ppm | Aguantas sesenta y una horas. Te despiertas en el suelo, hablando húngaro.  || OÍDO: Aguanta 61 horas. Te despiertas en el suelo hablando húngaro.
+    55  227.9 N        0.92  104ppm | Solución dos: entender el truco.
+    56  231.0 N        0.99  177ppm | Repasas la lista con papá. El japonés llegó cuando olvidaste a Kenji, tu profesor de kárate.
+    57  236.5 N        0.99  180ppm | El finés, con Marta, que estudió un año en Helsinki. El gallego, con Paco, el pescadero, que es de Vigo.
+    58  243.4 leo      1.00  159ppm | No son idiomas al azar. ¡Son los suyos!
+    59  246.8 N        1.00  198ppm | Y siempre es la última persona en la que piensas antes de dormirte.
+    60  250.9 dani     0.98  148ppm | Entonces es facilísimo. Piensa en alguien que te dé igual.
+    61  255.1 N        1.00  198ppm | Es la mejor idea que ha tenido Dani en su vida, y la segunda no existe.
+    62  260.3 N        1.00  186ppm | Así que vas al supermercado y te presentas a todo el mundo.
+    63  264.4 leo      1.00  141ppm | Hola, soy Leo. ¿De dónde es usted? Perfecto. Esta noche le voy a olvidar.
+    64  270.7 N        1.00  149ppm | Y funciona. Olvidas al cobrador del gas: rumano. A un turista que te preguntó una calle: coreano. A tu ex: ni te enteras.
+    65  280.1 N        0.89  180ppm | Tres semanas perfectas. Cuarenta y cinco idiomas, y no se te ha vuelto a borrar nadie que te importe.
+    66  286.8 N        1.00  184ppm | Hasta que llama tu madre.
+    67  288.6 madre    1.00  186ppm | Leo, ve a ver a la abuela Carmen. Ha empezado a hablar raro, y nadie la entiende.
+    68  294.5 N        0.94  163ppm | La abuela nació en una aldea perdida entre montañas, con un idioma que allí hablaban cuarenta personas.
+!!  69  300.9 N        0.69  217ppm | Las otras treinta y nueve ya no están.  || OÍDO: Las otras 39 ya no están.
+    70  303.3 N        0.90  158ppm | Ahora, con noventa y dos años, se le ha ido borrando todo lo demás. El español. Los nombres. Tú.
+!!  71  310.6 abuela   0.83  119ppm | Esh talu mirén, ne… ne lumi aské.  || OÍDO: Esta lumiren de Lumias que...
+    72  314.3 N        1.00  171ppm | Repite la misma frase todo el día. Los médicos dicen que no significa nada.
+!!  73  319.6 N        0.63  158ppm | Tú hablas cuarenta y cinco idiomas. Le pruebas los cuarenta y cinco.  || OÍDO: Tú hablas 45 idiomas. ¿Le pruebas los 45?
+    74  324.3 N        1.00   64ppm | Nada.
+    75  325.4 N        1.00  185ppm | Solo hay una forma de aprender el suyo.
+    76  328.4 N        1.00  205ppm | Esa noche te sientas en la cama y abres el cuaderno por una página en blanco.
+    77  333.2 N        0.96  126ppm | Escribes. «Mañana, ve a la residencia. Habitación doce. Habrá una señora. No la vas a conocer. Escúchala.»
+    78  341.5 N        0.94  169ppm | Luego apagas la luz.
+    79  343.1 N        1.00  188ppm | Y por primera vez en semanas, piensas en alguien que te importa.
+!!  80  347.3 N        0.55  130ppm | Día cuarenta y seis. Habitación doce.  || OÍDO: Día 46, habitación 12.
+    81  350.2 N        1.00  192ppm | Hay una señora en un sillón. No la conoces de nada, pero el cuaderno dice que escuches, así que te sientas.
+!!  82  356.9 abuela   0.86  144ppm | Esh talu mirén, ne lumi aské.  || OÍDO: ¡Está lo miren, ne lumiasque!
+    83  359.6 N        1.00  141ppm | Y lo entiendes.
+    84  362.2 N        1.00  186ppm | Está diciendo: «Que alguien le deje encendida la luz del pasillo a mi nieto. Le da miedo la oscuridad.»
+    85  369.9 N        1.00  119ppm | Lleva meses pidiendo lo mismo. Meses. Y nadie la entendía.
+    86  375.1 N        1.00  168ppm | A ti te daba miedo la oscuridad. Alguien te dejaba la luz encendida cada noche. Eso sí lo recuerdas.
+    87  382.0 N        1.00  162ppm | Nunca habías podido ver quién.
+    88  384.2 N        1.00  210ppm | Le coges la mano, y le contestas en su idioma.
+    89  387.3 leo      1.00  145ppm | La luz está encendida, abuela.
+    90  390.4 N        0.99  169ppm | Y ella te mira, y sonríe, y se pone a hablar. Habla tres horas seguidas. Hacía meses que tenía cosas que contar.
+    91  398.6 N        1.00  195ppm | A la mañana siguiente suena el despertador, y le gritas que se calle.
+    92  402.7 leo      1.00   81ppm | ¡Cállate!
+    93  403.6 N        1.00  163ppm | En español. Se acabó. Quizá porque ya tenías el único que hacía falta.
+    94  408.6 N        1.00  129ppm | Los recuerdos no vuelven. Ni Marta, ni papá, ni ella.
+    95  413.6 N        1.00  195ppm | Así que abres el cuaderno por el principio y lo empiezas de nuevo.
+    96  417.8 N        0.95  102ppm | «Papá. Lo conocí hace tres semanas. Ronca.» «Marta. Tiene una grapadora. Es graciosísima.»
+    97  425.6 N        1.00  142ppm | «Carmen. La conocí ayer. Es mi abuela.»
+!!  98  429.6 dani     0.76  217ppm | Y a mí me debes dos mil euros.  || OÍDO: Y a mí me debes 2.000 euros.
+    99  432.2 N        1.00  127ppm | ¿Y tú? Si pudieras despertarte mañana hablando cualquier idioma, ¿cuál elegirías?
+   100  437.5 N        1.00  157ppm | Y sobre todo: ¿en quién no pensarías antes de dormirte?
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.4 LUFS
+    Threshold: -24.4 LUFS
+
+  Loudness range:
+    LRA:         2.9 LU
+    Threshold: -34.4 LUFS
+    LRA low:   -15.9 LUFS
+    LRA high:  -13.0 LUFS
+
+  True peak:
+    Peak:       -0.6 dBFS
+[out#0/null @ 0x564c43e20240] video:0KiB audio:83680KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:07:26.35 bitrate=N/A speed= 335x elapsed=0:00:01.33    
