@@ -1,0 +1,26 @@
+name: Archivar canal (vídeos antiguos en privado)
+on:
+  push:
+    paths: [scripts/archivar_canal.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archivar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/archivar_canal.py 2026-12-29
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add investigacion/archivo-canal.json
+          git diff --cached --quiet || git commit -m "Archivo: vídeos antiguos puestos en privado"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
