@@ -120,6 +120,6 @@ for p in P:
                 usados.add(k); x += [0] * (3 - len(x)) + [dict(zip(("tono", "lee", "idioma"), v))]
 assert usados == set(TONO), set(TONO) - usados
 d = Path(__file__).parent
-(d / "historia.json").write_text(json.dumps({"titulo": "¿Y si cada día hablaras un idioma nuevo… pero olvidaras a alguien?", "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
+(d / "historia.json").write_text(json.dumps({"titulo": "¿Y si cada día hablaras un idioma nuevo… pero olvidaras a alguien?", "version": 2, "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
 txt = [x[1] for p in P for x in p["n"]]
 print(len(P), "planos", len(txt), "frases", sum(map(len, txt)), "caracteres", sum(len(t.split()) for t in txt), "palabras")

@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       carpeta: {description: "videos/AAAA-MM-tema", required: true}
+permissions: {contents: write}
 concurrency: {group: historia, cancel-in-progress: true}
 jobs:
   sonido:
@@ -37,8 +38,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: sonido
+          retention-days: 3
           path: |
             remotion/out/historia.m4a
+            remotion/out/voz.wav
             remotion/src/historia/datos
   dibujo:
     needs: sonido
@@ -77,7 +80,7 @@ jobs:
           ffmpeg -v error -f concat -safe 0 -i l.txt -i "$(find a -name historia.m4a)" -map 0:v -map 1:a -c copy -shortest -movflags +faststart video.mp4
           ffprobe -v error -show_entries stream=codec_type,duration video.mp4
       - uses: actions/upload-artifact@v4
-        with: {name: video, path: video.mp4}
+        with: {name: video, path: video.mp4, retention-days: 3}
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -87,3 +90,10 @@ jobs:
           python3 -c "import json,sys;sys.exit(0 if json.load(open('$C/publicacion.json')).get('subir') else 1)" || { echo "Sin subir a YouTube"; exit 0; }
           pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
           python scripts/subir_youtube.py "$C" video.mp4 "$C/miniatura.png"
+      - name: Revisión (fotogramas y voz)
+        env: {C: "${{ needs.sonido.outputs.carpeta }}"}
+        run: |
+          pip install -q faster-whisper soundfile numpy
+          python3 scripts/revision_historia.py video.mp4 "$(find a -name voz.wav)" "$(find a -name tiempos.json)" "$C/revision"
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$C/revision" && git commit -qm "Revisión del piloto" && for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

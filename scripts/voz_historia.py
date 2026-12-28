@@ -5,13 +5,14 @@
 
 Lee historia.json y deja en remotion/src/historia/datos los datos del vídeo (historia.json y tiempos.json) y la
 mezcla en remotion/out/historia.m4a. Cada petición se guarda en ~/.cache/historia por su contenido: al repetir solo
-se paga lo que ha cambiado. Si falla un efecto se omite; si falla la música se usa la de musica/.
+se paga lo que ha cambiado. Si falla un efecto se usa uno sintético (efectos_historia.py); si falla la música se usa la de musica/.
 """
 import base64, hashlib, json, os, re, subprocess, sys, tempfile, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
+from efectos_historia import crear
 from voz import _api, alinear, leer_como, palabras_de_alineacion
 
 R = Path(__file__).resolve().parent.parent
@@ -147,7 +148,8 @@ def main(carpeta):
         try:
             x = onda(guardado(["sfx", c], lambda: pedir_audio("/v1/sound-generation", c), "mp3")); return n, x / (np.abs(x).max() + 1e-6) * 0.6
         except Exception as e:
-            print(f"AVISO efecto {n}: {str(e)[:200]}", flush=True); return n, None
+            x = crear(n); print(f"AVISO efecto {n} ({'sintético' if x is not None else 'se omite'}): {str(e)[:110]}", flush=True)
+            return n, None if x is None else np.stack([x, x], 1) / (np.abs(x).max() + 1e-6) * 0.6
     with ThreadPoolExecutor(3) as ex:
         sonidos = dict(ex.map(efecto, sorted({x[0] for x in pistas})))
     for n, s, v, d in pistas:
@@ -186,6 +188,8 @@ def main(carpeta):
     out = R / "remotion/out"; out.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-af", "loudnorm=I=-14:TP=-1:LRA=11",
                     "-ar", "48000", "-c:a", "aac", "-b:a", "192k", str(out / "historia.m4a")], input=mezcla.astype("<f4").tobytes(), check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "1", "-ar", str(SR), "-i", "-", "-ar", "16000", str(out / "voz.wav")],
+                   input=voz.astype("<f4").tobytes(), check=True)   # solo para revisar
     D = R / "remotion/src/historia/datos"; D.mkdir(parents=True, exist_ok=True)
     (D / "historia.json").write_text(json.dumps(h, ensure_ascii=False)); (D / "tiempos.json").write_text(json.dumps(dict(frases=F), ensure_ascii=False))
     pal = sum(len(f["txt"].split()) for f in F); hab = sum(len(x) for x, _ in voces) / SR
