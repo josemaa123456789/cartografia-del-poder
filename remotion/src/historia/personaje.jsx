@@ -14,6 +14,14 @@ export const REPARTO = {
   kenji:  {piel: '#f3cfa2', pelo: '#2a2a30', peinado: 'corto', ropa: '#ffffff', ropa2: '#1d1d24', pantalon: '#ffffff', zapato: '#f3cfa2'},
   delegada: {piel: '#8d5a3a', pelo: '#1c1620', peinado: 'mono', ropa: '#24346b', ropa2: '#ffc93c', pantalon: '#24346b', zapato: '#111'},
   delegado: {piel: '#ffd9c0', pelo: '#d8b25a', peinado: 'corto', ropa: '#3b3f46', ropa2: '#e8453c', pantalon: '#3b3f46', zapato: '#111', ancho: 1.1},
+  jefe:   {piel: '#ffd9c0', pelo: '#8a8a94', peinado: 'corto', ropa: '#e9eef5', ropa2: '#3a86c8', pantalon: '#3b3f46', zapato: '#222', gafas: true, ancho: 1.2},
+  vecino1: {piel: '#f3cfa2', pelo: '#3a2a22', peinado: 'melena', ropa: '#ff9f6e', ropa2: '#fff', pantalon: '#4a4458', zapato: '#222'},
+  vecino2: {piel: '#a86b43', pelo: '#1c1620', peinado: 'corto', ropa: '#ffc93c', ropa2: '#2f4a7a', pantalon: '#2f4a7a', zapato: '#fff'},
+  vecino3: {piel: '#ffd9c0', pelo: '#d8b25a', peinado: 'melena', ropa: '#4fb3a5', ropa2: '#fff', pantalon: '#26304d', zapato: '#e8453c', gafas: true},
+  vecino4: {piel: '#ffc9a3', pelo: '#b9b4c4', peinado: 'calvo', ropa: '#8a6fc0', ropa2: '#fff', pantalon: '#5a4b3c', zapato: '#222', ancho: 1.2},
+  vecino5: {piel: '#7a4b30', pelo: '#1c1620', peinado: 'rizos', ropa: '#f58ca0', ropa2: '#fff', pantalon: '#3b3b4d', zapato: '#fff'},
+  vecino6: {piel: '#f7cfae', pelo: '#e9e6f2', peinado: 'mono', ropa: '#6f9f58', ropa2: '#fff', pantalon: '#4d3344', zapato: '#4d3344', falda: true, alto: 0.88},
+  vecino7: {piel: '#ffd2b8', pelo: '#a0522d', peinado: 'corto', ropa: '#3a86c8', ropa2: '#ffc93c', pantalon: '#26304d', zapato: '#222', bigote: true},
 };
 
 // manos (respecto al hombro) y pies (respecto a la cadera); los codos se calculan solos

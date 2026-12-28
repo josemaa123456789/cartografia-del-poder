@@ -21,13 +21,13 @@ plano("vacio", [("N","A partir de hoy, cada mañana te vas a despertar hablando 
 plano("dormitorio", [("N","Pero eso todavía no lo sabes. Hoy es el día uno, y estás encantado."),("N","Pones una serie japonesa sin subtítulos y descubres que llevan años traduciéndotela fatal."),("leo","¡Que no eran amigos! ¡Que eran primos!")],
   [A("leo",820,y=930,p=[[0,"arriba"],[1,"movil"],[2,"senalar"]],c=[[0,"risa"],[1,"sorpresa"],[2,"enfado"]],obj="movil",salta=0.3)],[C("DÍA 1",x=420,y=170,hasta=1),M(1,"?")|dict(l=1)],cam=[1.02,960,540,1.15,860,520])
 plano("oficina", [("N","En la oficina llevas diez minutos hablando con el cliente de Osaka, y os estáis riendo de tu jefe."),("N","Tu jefe también se ríe. No sabe de qué.")],
-  [A("leo",640,y=940,p=[[0,"hablar"],[1,"jarras"]],c=[[0,"risa"],[1,"listo"]],m=[[0,[1,0]]]),A("padre",1330,y=940,gira=True,p=[[0,"quieto"],[1,"jarras"]],c=[[0,"duda"],[1,"risa"]])],[M(1,"?")])
+  [A("leo",640,y=940,p=[[0,"hablar"],[1,"jarras"]],c=[[0,"risa"],[1,"listo"]],m=[[0,[1,0]]]),A("jefe",1330,y=940,gira=True,p=[[0,"quieto"],[1,"jarras"]],c=[[0,"duda"],[1,"risa"]])],[M(1,"?")])
 # --- Día 2
 plano("calle", [("N","Día dos. Árabe."),("N","Bajas a por un kebab, y el dueño te saluda como si te conociera de toda la vida.")],
   [A("leo",900,y=915,camina=1,c=[[0,"feliz"]],m=[[0,[1,0]]])],[C("DÍA 2",x=420,y=190,hasta=1),M(2,"?")|dict(l=1)],mueve=1)
 plano("kebab", [("samir","¡Leo, amigo! ¿Lo de siempre?"),("N","Tú no has visto a este señor en tu vida."),("N","Le contestas en árabe, por educación, y al hombre casi se le cae el cuchillo."),("samir","Tres años viniendo aquí. ¡Tres años! ¿Y ahora me dices que hablas árabe?"),("N","Tres años, dice. Pobre hombre. Te confunde con otro.")],
   [A("samir",1330,y=900,gira=True,p=[[0,"arriba"],[1,"jarras"],[2,"susto"],[3,"hablar"],[4,"quieto"]],c=[[0,"feliz"],[1,"feliz"],[2,"sorpresa"],[3,"sorpresa"],[4,"duda"]],salta=2.6),A("leo",620,y=960,p=[[0,"quieto"],[2,"hablar"],[3,"quieto"],[4,"jarras"]],c=[[0,"sorpresa"],[1,"duda"],[2,"feliz"],[4,"listo"]],m=[[0,[1,0]]])],
-  [G("شكراً يا صديقي",660,240,raro=True,l=2,hasta=2.7),M(2,"?")],frente="mostrador",cam=[1.02,960,540,1.14,1000,560])
+  [G("شكراً يا صديقي",660,315,tam=66,raro=True,l=2,hasta=2.7),M(2,"?")],frente="mostrador",cam=[1.02,960,540,1.14,1000,560])
 # --- Racha
 plano("vacio", [("N","Día tres, finés. Día cuatro, portugués. Día cinco, gallego, que te hace muchísima ilusión y no sabes explicar por qué.")],
   [A("leo",960,y=970,e=1.05,p=[[0,"jarras"],[0.33,"arriba"],[0.6,"hablar"]],c=[[0,"feliz"],[0.33,"risa"],[0.6,"llorafeliz"]],salta=0.6)],
@@ -77,7 +77,7 @@ plano("dormitorio", [("N","Esa noche te sientas en la cama y abres el cuaderno p
 # --- Clímax
 plano("residencia", [("N","Día cuarenta y seis. Habitación doce."),("N","Hay una señora en un sillón. No la conoces de nada, pero el cuaderno dice que escuches, así que te sientas."),("abuela","Esh talu mirén, ne lumi aské."),("N","Y lo entiendes.",0.9)],
   [A("abuela",1180,y=900,gira=True,p=[[0,"sentado"],[2,"sentadoHabla"]],c=[[0,"triste"],[2,"duda"]],m=[[0,[1,0]]]),A("leo",620,y=900,p=[[0,"sentado"]],c=[[0,"normal"],[2,"duda"],[3,"sorpresa"]],m=[[0,[1,0]]])],
-  [C("DÍA 46",x=960,y=150,tam=130,hasta=1),G("Esh talu mirén,\nne lumi aské",960,220,l=2,hasta=3,px=120,cola=60,color="#ffe3ef")],detras="dossillones",cam=[1.05,960,540,1.5,760,560])
+  [C("DÍA 46",x=960,y=150,tam=130,hasta=1),G("Esh talu mirén,\nne lumi aské",960,330,l=2,hasta=3,px=120,cola=60,color="#ffe3ef")],detras="dossillones",cam=[1.05,960,540,1.5,760,560])
 plano("pasillo", [("N","Está diciendo: «Que alguien le deje encendida la luz del pasillo a mi nieto. Le da miedo la oscuridad.»",1.2)],
   [A("leo",960,y=1010,e=0.62,p=[[0,"quieto"]],c=[[0,"triste"],[0.5,"feliz"]])],[],cam=[1.0,960,540,1.25,960,640])
 plano("residencia", [("N","Lleva meses pidiendo lo mismo. Meses. Y nadie la entendía."),("N","A ti te daba miedo la oscuridad. Alguien te dejaba la luz encendida cada noche. Eso sí lo recuerdas."),("N","Nunca habías podido ver quién.")],
@@ -120,6 +120,6 @@ for p in P:
                 usados.add(k); x += [0] * (3 - len(x)) + [dict(zip(("tono", "lee", "idioma"), v))]
 assert usados == set(TONO), set(TONO) - usados
 d = Path(__file__).parent
-(d / "historia.json").write_text(json.dumps({"titulo": "¿Y si cada día hablaras un idioma nuevo… pero olvidaras a alguien?", "version": 2, "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
+(d / "historia.json").write_text(json.dumps({"titulo": "¿Y si cada día hablaras un idioma nuevo… pero olvidaras a alguien?", "version": 3, "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
 txt = [x[1] for p in P for x in p["n"]]
 print(len(P), "planos", len(txt), "frases", sum(map(len, txt)), "caracteres", sum(len(t.split()) for t in txt), "palabras")

@@ -1,6 +1,6 @@
 {
 "titulo": "¿Y si cada día hablaras un idioma nuevo… pero olvidaras a alguien?",
-"version": 2,
+"version": 3,
 "planos": [
 {
 "f": "dormitorio",
@@ -387,7 +387,7 @@
 ]
 },
 {
-"q": "padre",
+"q": "jefe",
 "x": 1330,
 "y": 940,
 "gira": true,
@@ -637,7 +637,8 @@
 "t": "globo",
 "txt": "شكراً يا صديقي",
 "x": 660,
-"y": 240,
+"y": 315,
+"tam": 66,
 "raro": true,
 "l": 2,
 "hasta": 2.7
@@ -2783,7 +2784,7 @@
 "t": "globo",
 "txt": "Esh talu mirén,\nne lumi aské",
 "x": 960,
-"y": 220,
+"y": 330,
 "l": 2,
 "hasta": 3,
 "px": 120,
