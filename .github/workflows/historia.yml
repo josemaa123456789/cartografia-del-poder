@@ -1,0 +1,89 @@
+name: Producir historia animada
+# Voces, efectos y música (ElevenLabs), dibujo en 4 partes a la vez y unión. Solo sube a YouTube, en privado,
+# si publicacion.json lleva "subir": true. El vídeo queda como artefacto «video» de la ejecución.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["videos/**/historia.json"]
+  workflow_dispatch:
+    inputs:
+      carpeta: {description: "videos/AAAA-MM-tema", required: true}
+concurrency: {group: historia, cancel-in-progress: true}
+jobs:
+  sonido:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs: {carpeta: "${{ steps.c.outputs.carpeta }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: c
+        env: {IN: "${{ inputs.carpeta }}"}
+        run: |
+          C="${IN:-$(git diff --name-only HEAD~1 HEAD -- 'videos/**/historia.json' | head -1 | xargs -r dirname)}"
+          echo "$C" | grep -Eq '^videos/[A-Za-z0-9._-]+$' && echo "carpeta=$C" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/cache/restore@v4
+        with: {path: ~/.cache/historia, key: "historia-${{ github.run_id }}", restore-keys: historia-}
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          C: ${{ steps.c.outputs.carpeta }}
+        run: python3 scripts/voz_historia.py "$C"
+      - uses: actions/cache/save@v4
+        if: always()
+        with: {path: ~/.cache/historia, key: "historia-${{ github.run_id }}-${{ github.run_attempt }}"}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sonido
+          path: |
+            remotion/out/historia.m4a
+            remotion/src/historia/datos
+  dibujo:
+    needs: sonido
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {matrix: {parte: [0, 1, 2, 3]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-core > /dev/null
+      - uses: actions/download-artifact@v4
+        with: {name: sonido, path: remotion}
+      - working-directory: remotion
+        env: {P: "${{ matrix.parte }}"}
+        run: |
+          npm ci --no-audit --no-fund && npx remotion browser ensure
+          R=$(python3 -c "
+          import json,math,os
+          f=json.load(open('src/historia/datos/tiempos.json'))['frases'];n=math.ceil((f[-1]['e']+5)*30);p=int(os.environ['P']);print(f'{n*p//4}-{n*(p+1)//4-1}')")
+          npx remotion render src/historia-root.jsx Historia out/p$P.mp4 --frames=$R --muted --concurrency=4 --crf=18 --log=error
+      - uses: actions/upload-artifact@v4
+        with: {name: "parte-${{ matrix.parte }}", path: "remotion/out/p*.mp4", retention-days: 3}
+  union:
+    needs: [sonido, dibujo]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/download-artifact@v4
+        with: {path: a, merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          find a -type f; for i in 0 1 2 3; do echo "file '$PWD/a/p$i.mp4'"; done > l.txt
+          ffmpeg -v error -f concat -safe 0 -i l.txt -i "$(find a -name historia.m4a)" -map 0:v -map 1:a -c copy -shortest -movflags +faststart video.mp4
+          ffprobe -v error -show_entries stream=codec_type,duration video.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: video, path: video.mp4}
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          C: ${{ needs.sonido.outputs.carpeta }}
+        run: |
+          python3 -c "import json,sys;sys.exit(0 if json.load(open('$C/publicacion.json')).get('subir') else 1)" || { echo "Sin subir a YouTube"; exit 0; }
+          pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+          python scripts/subir_youtube.py "$C" video.mp4 "$C/miniatura.png"

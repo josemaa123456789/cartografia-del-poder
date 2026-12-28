@@ -1,0 +1,11 @@
+import React from 'react';
+import {registerRoot, Composition} from 'remotion';
+import '@fontsource/montserrat/800.css';
+import '@fontsource/lilita-one/400.css';
+import '@fontsource/patrick-hand/400.css';
+import {Historia, total} from './historia/motor.jsx';
+import historia from './historia/datos/historia.json';
+import tiempos from './historia/datos/tiempos.json';
+const Fuentes = () => <style>{`@font-face{font-family:Titular;src:local('Lilita One')}text[font-family=Titular]{font-family:'Lilita One'}text[font-family=Mano]{font-family:'Patrick Hand'}text[font-family=Texto]{font-family:Montserrat}`}</style>;
+const Todo = (p) => <><Fuentes /><Historia historia={historia} tiempos={tiempos} {...p} /></>;
+registerRoot(() => <Composition id="Historia" component={Todo} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(total(tiempos) * 30)} defaultProps={{audio: tiempos.audio || null}} />);

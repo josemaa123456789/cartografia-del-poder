@@ -1,0 +1,97 @@
+// Motor de historias animadas. Entrada: historia.json (planos) y tiempos.json (cuándo empieza y acaba cada frase).
+// Los cambios de pose, cara y objetos van por número de frase dentro del plano: 1.5 = a mitad de la segunda frase.
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
+import {Personaje, mezclaPose, TINTA} from './personaje.jsx';
+import {FONDOS, FRENTES, DETRAS} from './fondos.jsx';
+export const COLA = 5;
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const sale = Easing.out(Easing.back(1.6)), suave = Easing.inOut(Easing.cubic);
+const T = {stroke: TINTA, strokeWidth: 6, strokeLinejoin: 'round', strokeLinecap: 'round'};
+const TIT = {fontFamily: 'Titular', stroke: TINTA, paintOrder: 'stroke', strokeLinejoin: 'round', textAnchor: 'middle'};
+export const total = (tm) => tm.frases[tm.frases.length - 1].e + COLA;
+
+const cuando = (l, frases, i0, n) => { const k = Math.min(Math.floor(l), n - 1), f = frases[i0 + k]; return f.s + (l - k) * (f.e - f.s); };
+const estado = (lista, t, frases, i0, n, tr = 0.28) => {
+  let a = lista[0][1], b = a, k = 1;
+  for (const [l, v] of lista) { const s = l === 0 ? -1e9 : cuando(l, frases, i0, n); if (t >= s) { a = b; b = v; k = clamp((t - s) / tr); } }
+  return [a, b, k];
+};
+const boca = (f, t) => { if (!f || t < f.s || t > f.e) return 0; const w = (f.p || []).some((p) => t >= p[0] - 0.03 && t <= p[1] + 0.02); return f.p && f.p.length && !w ? 0 : 0.35 + 0.65 * Math.abs(Math.sin(t * 17) * Math.cos(t * 7.3)); };
+
+const Lineas = ({txt, x, y, tam, alto = 1.12, ...p}) => txt.split('\n').map((l, i, a) => <text key={i} x={x} y={y + (i - (a.length - 1) / 2) * tam * alto + tam * 0.35} fontSize={tam} {...p}>{l}</text>);
+const Globo = ({o, k}) => { const ls = o.txt.split('\n'), tam = o.tam || 54, w = o.w || Math.max(...ls.map((l) => l.length)) * tam * (o.raro ? 0.86 : 0.56) + 90, h = ls.length * tam * 1.15 + 62, px = o.px === undefined ? 0 : o.px;
+  return <g transform={`translate(${o.x} ${o.y}) scale(${k})`}><path d={`M${px - 26} ${h / 2 - 6} L${px + (o.cola || -30)} ${h / 2 + 58} L${px + 34} ${h / 2 - 6}`} fill={o.color || '#fff'} {...T} /><rect x={-w / 2} y={-h / 2} width={w} height={h} rx={38} fill={o.color || '#fff'} {...T} /><path d={`M${px - 22} ${h / 2 - 9} h52 v8 h-52Z`} fill={o.color || '#fff'} />
+    <Lineas txt={o.txt} x={0} y={-2} tam={tam} textAnchor="middle" fontFamily={o.raro ? 'Noto Sans CJK JP, Noto Sans JP, Noto Naskh Arabic, Noto Sans Arabic, DejaVu Sans, sans-serif' : 'Texto'} fontWeight={800} fill={TINTA} /></g>; };
+const Cartel = ({o, k, t}) => <g transform={`translate(${o.x || 960} ${o.y || 210}) scale(${k}) rotate(${o.rot === undefined ? -3 : o.rot})`}><Lineas txt={o.txt} x={0} y={0} tam={o.tam || 170} {...TIT} strokeWidth={(o.tam || 170) * 0.17} fill={o.color || '#ffc93c'} /></g>;
+const Cuaderno = ({o, t, t0, frases, i0, n}) => { const k = sale(clamp((t - t0) / 0.4)); return <g transform={`translate(0 ${(1 - k) * 700})`}><rect x={-300} y={-300} width={2520} height={1700} fill="#160f2c" opacity={0.55 * clamp((t - t0) / 0.3)} />
+  <g transform={`translate(960 505) scale(.94) rotate(${o.rot || -2})`}><rect x={-560} y={-470} width={1120} height={960} rx={18} fill="#e8453c" {...T} /><rect x={-520} y={-450} width={1056} height={920} rx={8} fill="#fffaf0" {...T} />{[...Array(12)].map((_, i) => <path key={i} d={`M-500 ${-320 + i * 68}H520`} stroke="#b9d3ea" strokeWidth={3} />)}<path d="M-400 -450V470" stroke="#f3a0a0" strokeWidth={4} />{[...Array(9)].map((_, i) => <circle key={i} cx={-540} cy={-400 + i * 100} r={14} fill={TINTA} />)}
+    <text x={60} y={-352} textAnchor="middle" fontFamily="Mano" fontSize={78} fill={TINTA}>{o.titulo}</text>
+    {o.lineas.map((l, i) => { const ap = l.l === undefined ? t0 : cuando(l.l, frases, i0, n), kk = clamp((t - ap) / 0.45); const w = l.txt.length * 26; const tk = l.tacha === undefined ? 0 : clamp((t - cuando(l.tacha, frases, i0, n)) / 0.4); return <g key={i} opacity={kk > 0 ? 1 : 0}><clipPath id={`cl${i}`}><rect x={-390} y={-330 + i * 100} width={920 * kk} height={110} /></clipPath><text clipPath={`url(#cl${i})`} x={-370} y={-258 + i * 100} fontFamily="Mano" fontSize={62} fill={l.color || '#26304d'}>{l.txt}</text>{tk > 0 && <path d={`M-380 ${-278 + i * 100} L${-380 + w * tk} ${-284 + i * 100}`} stroke="#e8453c" strokeWidth={10} strokeLinecap="round" />}</g>; })}</g></g>; };
+const Caras = ['#f58ca0', '#8fd3c8', '#ffd36e', '#9fb6f0', '#ff9f6e', '#bfe3a0'];
+const Movil = ({o, t, t0}) => { const k = sale(clamp((t - t0) / 0.4)); return <g transform={`translate(0 ${(1 - k) * 900})`}><rect x={-300} y={-300} width={2520} height={1700} fill="#160f2c" opacity={0.5} /><g transform="translate(960 500) scale(.9) rotate(3)"><rect x={-300} y={-500} width={600} height={1040} rx={64} fill="#2a2d3a" {...T} /><rect x={-272} y={-460} width={544} height={960} rx={36} fill="#fff" /><text x={0} y={-390} textAnchor="middle" fontFamily="Texto" fontWeight={800} fontSize={44} fill={TINTA}>{o.titulo}</text>
+  {[...Array(6)].map((_, i) => { const x = -256 + (i % 2) * 262, y = -350 + Math.floor(i / 2) * 270, b = (o.borradas || []).includes(i); return <g key={i} transform={`translate(${x} ${y})`}><rect width={250} height={256} rx={14} fill={Caras[i]} /><g transform="translate(76 250) scale(.3)"><Personaje quien="leo" cara="feliz" pose={mezclaPose('jarras', 'jarras', 1)} t={0} semilla={i} sombra={false} /></g><clipPath id={`mv${i}`}><rect width={250} height={256} rx={14} /></clipPath><g transform="translate(176 250) scale(.3)">{b ? <g><path d="M-62 0 V-250 Q-62 -300 0 -300 Q62 -300 62 -250 V0Z" fill="#cfd2dc" /><circle cy={-420} r={108} fill="#cfd2dc" /><text y={-370} textAnchor="middle" fontFamily="Titular" fontSize={170} fill="#8a8ea0">?</text></g> : <Personaje quien={o.con || 'marta'} cara="risa" pose={mezclaPose('jarras', 'jarras', 1)} t={0} semilla={i} sombra={false} />}</g></g>; })}</g></g>; };
+const Marcador = ({o, t, t0}) => { const s = clamp((t - t0) / 0.35); const c = (x, txt, v, f) => <g transform={`translate(${x} 74) scale(${sale(s)})`}><rect x={-205} y={-44} width={410} height={88} rx={44} fill={f} {...T} /><text x={-20} y={16} textAnchor="middle" fontFamily="Texto" fontWeight={800} fontSize={36} fill="#fff">{txt}</text><text x={150} y={22} textAnchor="middle" fontFamily="Titular" fontSize={62} fill="#ffc93c" stroke={TINTA} strokeWidth={10} paintOrder="stroke">{v}</text></g>; return <g>{c(240, 'IDIOMAS', o.idiomas, '#3a86c8')}{c(1680, 'OLVIDADOS', o.olvidados, '#e8453c')}</g>; };
+const OBJ = {
+  movil: <g><rect x={-20} y={-72} width={46} height={84} rx={9} fill="#2a2d3a" {...T} strokeWidth={5} /><rect x={-13} y={-62} width={32} height={62} fill="#8fd8ff" /></g>,
+  boli: <path d="M0 0 L34 -62" stroke="#3a86c8" strokeWidth={12} strokeLinecap="round" />,
+  cuaderno: <g transform="rotate(-10)"><rect x={-10} y={-84} width={96} height={118} rx={6} fill="#e8453c" {...T} strokeWidth={5} /><rect x={4} y={-70} width={70} height={92} fill="#fffaf0" /></g>,
+  kebab: <g transform="rotate(16)"><path d="M-30 6 Q-40 -92 10 -100 Q56 -92 40 6 Q6 26 -30 6Z" fill="#f2d3a0" {...T} strokeWidth={5} /><path d="M-24 -70 q14 -26 26 -6 q14 -24 32 2" fill="none" stroke="#2fae7a" strokeWidth={13} strokeLinecap="round" /></g>,
+  cafe: <g><path d="M-22 -66 H34 L26 14 H-14Z" fill="#fff" {...T} strokeWidth={5} /><path d="M-20 -46 H32 L29 -18 H-17Z" fill="#a86b3f" /></g>,
+  queso: <g><path d="M-30 0 L70 -46 L70 6 L-30 20Z" fill="#ffc93c" {...T} strokeWidth={5} /><circle cx={34} cy={-8} r={8} fill="#e0a020" /></g>,
+};
+const Extra = ({o, t, t0, ctx}) => { const k = sale(clamp((t - t0) / 0.32));
+  switch (o.t) {
+    case 'globo': return <Globo o={o} k={k} />;
+    case 'cartel': return <Cartel o={o} k={k} t={t} />;
+    case 'cuaderno': return <Cuaderno o={o} t={t} t0={t0} {...ctx} />;
+    case 'movil': return <Movil o={o} t={t} t0={t0} />;
+    case 'marcador': return <Marcador o={o} t={t} t0={t0} />;
+    case 'zzz': return <g>{[0, 1, 2].map((i) => { const q = ((t * 0.5 + i / 3) % 1); return <text key={i} x={o.x + q * 90} y={o.y - q * 170} fontSize={50 + q * 50} {...TIT} strokeWidth={14} fill="#fff" opacity={1 - q}>Z</text>; })}</g>;
+    case 'bici': return <g transform={`translate(${o.x} ${o.y})`}><g fill="none" {...T} strokeWidth={10}><circle cx={-120} cy={0} r={70} /><circle cx={130} cy={0} r={70} />{[-120, 130].map((c) => <g key={c} transform={`translate(${c} 0) rotate(${t * 220})`} strokeWidth={4}><path d="M-66 0H66M0 -66V66M-46 -46L46 46M46 -46L-46 46" /></g>)}</g><path d="M-120 0 L-30 -110 L90 -110 L0 10 L-120 0 M-30 -110 L0 10 M90 -110 L130 0 M90 -110 L80 -158 h44" fill="none" stroke="#e8453c" strokeWidth={16} strokeLinejoin="round" strokeLinecap="round" /><path d="M-64 -124 h62" stroke={TINTA} strokeWidth={20} strokeLinecap="round" /></g>;
+    case 'reloj': return <g transform={`translate(${o.x || 960} ${o.y || 240}) scale(${k})`}><rect x={-230} y={-90} width={460} height={180} rx={28} fill="#2a2d3a" {...T} /><text y={46} textAnchor="middle" fontFamily="Titular" fontSize={130} fill="#ff6b5e">{o.txt}</text></g>;
+    case 'gente': return <g>{[...Array(o.n || 9)].map((_, i) => <g key={i} opacity={clamp((t - t0 - i * 0.12) / 0.2)}><Personaje quien={['marta', 'dani', 'kenji', 'delegada', 'samir', 'delegado', 'padre'][i % 7]} cara={['normal', 'duda', 'feliz', 'sorpresa'][i % 4]} pose={mezclaPose('quieto', 'jarras', i % 2)} t={t} semilla={i * 2.3} x={860 + (i % 5) * 220 + Math.floor(i / 5) * 90} y={820 + Math.floor(i / 5) * 90} escala={0.72} gira /></g>)}</g>;
+    case 'negro': return <rect x={-300} y={-300} width={2520} height={1700} fill="#0d0a1c" opacity={(o.op || 1) * clamp((t - t0) / (o.dur || 0.8))} />;
+    default: return null; } };
+
+const Plano = ({p, i0, t, ini, fin, frases}) => {
+  const n = p.n.length, F = FONDOS[p.f] || FONDOS.vacio, ctx = {frases, i0, n};
+  const k = suave(clamp((t - ini) / Math.max(1, fin - ini))), c = p.cam || [1.02, 960, 540, 1.1, 960, 520];
+  const z = c[0] + (c[3] - c[0]) * k, cx = c[1] + (c[4] - c[1]) * k, cy = c[2] + (c[5] - c[2]) * k;
+  const g = p.golpe !== undefined ? clamp(1 - (t - cuando(p.golpe, frases, i0, n)) / 0.45) * (t >= cuando(p.golpe, frases, i0, n) ? 1 : 0) : 0;
+  const tx = Math.min(0, Math.max(1920 - 1920 * z, 960 - cx * z)) + Math.sin(t * 90) * 16 * g, ty = Math.min(0, Math.max(1080 - 1080 * z, 540 - cy * z)) + Math.cos(t * 77) * 16 * g;
+  const Dt = p.detras && DETRAS[p.detras], Fr = p.frente && FRENTES[p.frente];
+  const vis = (o) => { const s = o.l ? cuando(o.l, frases, i0, n) : ini, e = o.hasta === undefined ? 1e9 : cuando(o.hasta, frases, i0, n); return t >= s && t < e ? s : null; };
+  const fijas = (p.o || []).filter((o) => ['cuaderno', 'movil', 'marcador', 'cartel', 'negro'].includes(o.t)), dentro = (p.o || []).filter((o) => !fijas.includes(o));
+  return <svg viewBox="0 0 1920 1080" width="1920" height="1080" style={{position: 'absolute', filter: p.filtro}}>
+    <g transform={`translate(${tx} ${ty}) scale(${z})`}>
+      <F t={t} hora={p.h || 'dia'} mueve={p.mueve || 0} luz={p.luz === undefined ? 1 : p.luz} c={p.colores} />{Dt && <Dt t={t} />}
+      {dentro.filter((o) => o.atras).map((o, i) => { const s = vis(o); return s === null ? null : <Extra key={i} o={o} t={t} t0={s} ctx={ctx} />; })}
+      {(p.a || []).map((a, i) => { const [pa, pb, pk] = estado(a.p || [[0, 'quieto']], t, frases, i0, n), [, cb] = estado(a.c || [[0, 'normal']], t, frases, i0, n), [ma, mb, mk] = estado(a.m || [[0, [0, 0]]], t, frases, i0, n);
+        const hab = frases.slice(i0, i0 + n).find((f) => f.q === (a.voz || a.q) && t >= f.s && t <= f.e);
+        const dw = a.de !== undefined ? clamp((t - ini) / (a.dur || 1.6)) : 1, x = a.de !== undefined ? a.de + (a.x - a.de) * dw : a.x;
+        if ((a.l !== undefined && t < cuando(a.l, frases, i0, n)) || (a.hasta !== undefined && t >= cuando(a.hasta, frases, i0, n))) return null;
+        const salto = a.salta !== undefined ? (() => { const s = cuando(a.salta, frases, i0, n), q = clamp((t - s) / 0.4); return t >= s ? -Math.sin(q * Math.PI) * 70 : 0; })() : 0;
+        return <g key={i} transform={a.rota ? `rotate(${a.rota} ${x} ${a.y || 900})` : undefined}><Personaje quien={a.q} pose={mezclaPose(pa, pb, suave(pk))} cara={cb} mira={[ma[0] + (mb[0] - ma[0]) * mk, ma[1] + (mb[1] - ma[1]) * mk]} abre={hab ? boca(hab, t) : 0} t={t} semilla={i * 1.7 + (a.q || '').length} x={x} y={(a.y || 900) + salto} escala={a.e || 1} gira={a.gira} camina={a.camina || (a.de !== undefined && dw < 1) ? 1 : 0} gris={a.gris || 0} opacidad={a.op === undefined ? 1 : a.op} objeto={OBJ[a.obj] || null} sombra={!a.rota} /></g>; })}
+      {Fr && <Fr t={t} />}
+      {dentro.filter((o) => !o.atras).map((o, i) => { const s = vis(o); return s === null ? null : <Extra key={i} o={o} t={t} t0={s} ctx={ctx} />; })}
+    </g>
+    {fijas.map((o, i) => { const s = vis(o); return s === null ? null : <Extra key={i} o={o} t={t} t0={s} ctx={ctx} />; })}
+  </svg>;
+};
+const Subtitulos = ({frases, t}) => { const f = frases.find((q) => t >= q.s - 0.05 && t < q.e + 0.12); if (!f || !f.p || !f.p.length || f.mudo) return null;
+  const pal = f.txt.split(/\s+/), g = []; let cur = []; pal.forEach((w, i) => { cur.push(i); const l = cur.map((j) => pal[j]).join(' ').length; if (l > 30 || (/[.,;:!?…»]$/.test(w) && l > 12)) { g.push(cur); cur = []; } }); if (cur.length) g.push(cur);
+  const ini = (i) => (f.p[Math.min(i, f.p.length - 1)] || [f.s])[0]; let act = g[0]; for (const q of g) if (t >= ini(q[0]) - 0.05) act = q;
+  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontSize: 54, lineHeight: 1.1}}>{act.map((i) => <span key={i} style={{color: t >= ini(i) - 0.03 ? '#ffe27a' : '#fff', WebkitTextStroke: '12px ' + TINTA, paintOrder: 'stroke fill', margin: '0 8px'}}>{pal[i]}</span>)}</div>; };
+
+export const Historia = ({historia, tiempos, audio}) => {
+  const fr = useCurrentFrame(), {fps} = useVideoConfig(), t = fr / fps, F = tiempos.frases;
+  let i0 = 0; const pl = historia.planos.map((p, i) => { const o = {p, i0, i, ini: i === 0 ? 0 : F[i0].s - 0.12}; i0 += p.n.length; return o; });
+  pl.forEach((o, i) => { o.fin = i + 1 < pl.length ? pl[i + 1].ini : F[F.length - 1].e + COLA; });
+  const a = pl.filter((o) => t >= o.ini).pop();
+  return <AbsoluteFill style={{background: '#0d0a1c'}}>
+    <Plano {...a} t={t} frases={F} key={a.i} />
+    <Subtitulos frases={F} t={t} />
+    {audio && <Audio src={staticFile(audio)} />}
+  </AbsoluteFill>;
+};
