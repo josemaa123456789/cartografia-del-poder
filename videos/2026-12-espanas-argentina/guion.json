@@ -1,0 +1,189 @@
+{
+ "formato": "short",
+ "serie": "Mapas que explican",
+ "tema": "radar",
+ "musica": "Godmode_-_Traversing.mp3",
+ "cierre": "Fuentes: CIA World Factbook; Universalis; IGN; INE; INDEC (vía La Nación y MercoPress) · Imágenes: Wikimedia Commons · Mapas: Natural Earth · Producido con IA",
+ "gancho": [
+  {
+   "txt": "5,5 ESPAÑAS",
+   "estilo": "grande",
+   "a": 0.1
+  },
+  {
+   "txt": "CABEN EN ARGENTINA",
+   "estilo": "oro",
+   "a": 0.6
+  },
+  {
+   "txt": "Y AUN ASÍ…",
+   "estilo": "alerta",
+   "a": 1.3
+  }
+ ],
+ "escenas": [
+  {
+   "texto": "En Argentina caben cinco Españas y media.",
+   "fondo": "globo",
+   "globo": {
+    "de": [
+     -3.7,
+     40.4
+    ],
+    "a": [
+     -64.0,
+     -34.0
+    ],
+    "resalte": [
+     "ARG",
+     "ESP"
+    ],
+    "puntos": [
+     [
+      -3.7,
+      40.4
+     ],
+     [
+      -58.38,
+      -34.6
+     ]
+    ]
+   }
+  },
+  {
+   "texto": "Argentina mide unos 2,78 millones de kilómetros cuadrados. España, unos 506.000. Es el octavo país más grande del mundo.",
+   "cam": [
+    -64.0,
+    -38.5,
+    42
+   ],
+   "resalte": {
+    "ARG": "oro"
+   },
+   "atenuar": 0.3,
+   "tarjeta": {
+    "tipo": "barras",
+    "titulo": "Superficie (miles de km²)",
+    "datos": [
+     {
+      "etiqueta": "Argentina",
+      "valor": 2780,
+      "destacar": true
+     },
+     {
+      "etiqueta": "España",
+      "valor": 506
+     }
+    ],
+    "sufijo": " mil",
+    "fuente": "CIA World Factbook; IGN"
+   }
+  },
+  {
+   "texto": "Pero aquí viene lo raro: tiene menos gente que España.",
+   "fondo": "liso",
+   "transicion": "corte",
+   "tarjeta": {
+    "tipo": "titular",
+    "antetitulo": "Argentina",
+    "texto": "MENOS GENTE QUE ESPAÑA",
+    "destacar": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "texto": "Argentina contó 46 millones de habitantes en su último censo. España ya roza los 50 millones, un récord.",
+   "fondo": "liso",
+   "transicion": "barrido",
+   "tarjeta": {
+    "tipo": "versus",
+    "titulo": "Habitantes",
+    "izq": {
+     "nombre": "España",
+     "items": [
+      "49,9 millones",
+      "INE, octubre de 2026"
+     ],
+     "color": "oro"
+    },
+    "der": {
+     "nombre": "Argentina",
+     "items": [
+      "46 millones",
+      "Censo de 2022"
+     ],
+     "color": "rojo"
+    },
+    "fuente": "INE; INDEC"
+   }
+  },
+  {
+   "texto": "Por cada kilómetro cuadrado, España tiene casi seis veces más gente: 99 personas frente a 17, según nuestras cuentas.",
+   "imagen": {
+    "catalogo": "buenos-aires-q1486",
+    "foco": [
+     50,
+     50
+    ],
+    "mov": "alejar",
+    "credito": "Wikimedia Commons · CC BY-SA 4.0"
+   },
+   "transicion": "fundido",
+   "tarjeta": {
+    "tipo": "cifra",
+    "antetitulo": "Habitantes por km²",
+    "cifra": 99,
+    "texto": "en España, frente a 17 en Argentina (cálculo del canal)",
+    "fuente": "INE; INDEC; CIA World Factbook"
+   }
+  },
+  {
+   "texto": "¿Y en tu país? ¿Cuántas Españas caben? Te leo en comentarios.",
+   "fondo": "liso",
+   "transicion": "cortinilla",
+   "tarjeta": {
+    "tipo": "pregunta",
+    "antetitulo": "Mapas que explican",
+    "pregunta": "¿Cuántas Españas caben en tu país?",
+    "opciones": [
+     "Menos de 1",
+     "Entre 1 y 5",
+     "Más de 5"
+    ],
+    "revelar": 99
+   }
+  },
+  {
+   "texto": "Porque en Argentina, recuerda, caben cinco Españas y media.",
+   "cam": [
+    -30.0,
+    5.0,
+    120
+   ],
+   "resalte": {
+    "ARG": "oro",
+    "ESP": "oro"
+   },
+   "marcadores": [
+    {
+     "p": [
+      -3.7,
+      40.4
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    },
+    {
+     "p": [
+      -58.38,
+      -34.6
+     ],
+     "tipo": "pulso",
+     "color": "rojo"
+    }
+   ]
+  }
+ ]
+}
