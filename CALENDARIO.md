@@ -32,6 +32,7 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 | 26/12/2026 | 2026-12-formas-de-gobierno | Largo | Cada forma de gobierno explicada en 7 minutos (Clase completa) | papel | programado 12:00: https://youtu.be/uh4rVGIvz5E (7 min 6 s) |
 | 26/12/2026 | 2026-12-juego-costa | Short | Si tu comunidad tiene costa, desaparece (Mapas que explican) | noche | programado 14:00: https://youtu.be/UWXRVJAyu4Y (1.ª versión pp4gq-0Dzjc, privada: coropleta poco clara) |
 | 27/12/2026 | 2026-12-bolsillo-enero-2027 | Short | 1 de enero: lo que cambia en tu bolsillo (Actualidad) | brasa | programado 14:00: https://youtu.be/HxHu8HMxh3s (versiones PZBWXdnjOAk y r-PUZUq3zjg, privadas: la 2.ª decía que faltaba convalidar las pensiones, convalidadas el 22/12) |
+| 28/12/2026 | 2026-12-espanas-argentina | Short | ¿Cuántas Españas caben en ARGENTINA? (Mapas que explican) | radar | programado 14:00: https://youtu.be/e7buFwJXQRs (cambiado con el «¿Y si…?» del 29-N, que pasa al martes: faltan los resultados por provincia) |
 | — | 2026-12-malaca | Short | Malaca | papel | en reserva (guion listo) |
 | — | 2026-12-siete-estrechos | Largo | Los 7 estrechos del petróleo | brasa | en reserva (guion listo) |
 
@@ -58,8 +59,8 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 
 ## Semana 53 · propuestas del 28/12 (`investigacion/2026-S53.md`)
 
-- Lun 28 · Short · ¿Y si…? · ¿Y si el 29-N se hubiera votado como en Reino Unido?
-- Mar 29 · Short · Mapas que explican · ¿Cuántas Españas caben en Argentina? (fórmula «¿Cabe Japón en España?», 639 K)
+- Lun 28 · Short · Mapas que explican · ¿Cuántas Españas caben en Argentina? (fórmula «¿Cabe Japón en España?», 639 K) · hecho
+- Mar 29 · Short · ¿Y si…? · ¿Y si el 29-N se hubiera votado como en Reino Unido? (necesita el ganador de cada provincia, Interior)
 - Mié 30 · Short · Actualidad · 186 votos: PP y Vox se quedan con el Congreso
 - Jue 31 · Short · Mito o dato · ¿Es la presidenta del Congreso la tercera autoridad del Estado? (RD 2099/1983: es la sexta)
 - **Vie 1 (o sáb 2) · Largo · Clase completa · Cada pueblo que gobernó España, explicado en 10 minutos**
