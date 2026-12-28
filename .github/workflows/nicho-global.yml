@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+      - run: pip install -q google-api-python-client==2.151.0 google-auth==2.36.0 pillow
       - env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

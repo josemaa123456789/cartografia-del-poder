@@ -65,6 +65,8 @@ for c in cfg["consultas"]:
         p = dict(part="id", q=c["q"], type="video", order="viewCount", publishedAfter=desde, videoDuration=c["dur"], maxResults=50)
         if c.get("idioma"): p["relevanceLanguage"] = c["idioma"]
         if c.get("region"): p["regionCode"] = c["region"]
+        if c.get("orden"): p["order"] = c["orden"]  # «date» da una muestra sin sesgo de éxito: sirve para la tasa de fracaso
+        if c.get("hace"): p["publishedAfter"], p["publishedBefore"] = ((HOY - dt.timedelta(days=x)).strftime("%Y-%m-%dT00:00:00Z") for x in c["hace"])
         r = yt.search().list(**p).execute()
         res[f"{c['nicho']} | {c['q']} | {c['dur']}"] = [i["id"]["videoId"] for i in r.get("items", [])]
         print(f"· {c['q']}: {len(r.get('items', []))}", flush=True)
@@ -110,5 +112,30 @@ for i in elegidos[:cfg.get("max_canales", 400)]:
              dur_largos=int(stt.median([v["seg"] for v in largos])) if largos else None,
              sinteticos=sum(bool(v["sintetico"]) for v in vs), top=[[v["vistas"], v["seg"], v["titulo"]] for v in sorted(vs, key=lambda v: -v["vistas"])[:6]])
 d = RAIZ / "investigacion/global"; d.mkdir(parents=True, exist_ok=True)
+
+# 4. Canales modelo: todas las subidas (hasta 200) y una hoja con sus miniaturas más vistas
+if cfg.get("modelos"):
+    import io, urllib.request
+    from PIL import Image
+    fichas = {}
+    for h in cfg["modelos"]:
+        r = yt.channels().list(part="snippet,statistics,contentDetails", forHandle=h).execute().get("items", [])
+        if not r: print(f"AVISO modelo {h}: no existe"); continue
+        ch, ids, tok = r[0], [], None
+        while len(ids) < 200:
+            q = yt.playlistItems().list(part="contentDetails", playlistId=ch["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50, pageToken=tok).execute()
+            ids += [x["contentDetails"]["videoId"] for x in q["items"]]; tok = q.get("nextPageToken")
+            if not tok: break
+        vs = videos(ids)
+        fichas[h] = {"nombre": ch["snippet"]["title"], "subs": int(ch["statistics"].get("subscriberCount", 0)), "vistas": int(ch["statistics"]["viewCount"]),
+                     "creado": ch["snippet"]["publishedAt"][:10], "videos": sorted([{k: v[k] for k in ("id", "fecha", "seg", "vistas", "likes", "coment", "titulo", "desc")} for v in vs], key=lambda v: v["fecha"])}
+        hoja, n = Image.new("RGB", (4 * 480, 2 * 270)), 0
+        for v in sorted([v for v in vs if v["seg"] > 180] or vs, key=lambda v: -v["vistas"])[:8]:
+            try:
+                im = Image.open(io.BytesIO(urllib.request.urlopen(f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg", timeout=20).read())).convert("RGB")
+                hoja.paste(im.crop((0, 45, 480, 315)), (n % 4 * 480, n // 4 * 270)); n += 1
+            except Exception as e: print(f"AVISO miniatura {v['id']}: {e}")
+        hoja.save(d / f"{cfg['nombre']}-{h}.jpg", quality=80)
+    (d / f"{cfg['nombre']}-modelos.json").write_text(json.dumps(fichas, ensure_ascii=False, indent=0), encoding="utf-8")
 (d / f"{cfg['nombre']}.json").write_text(json.dumps({"fecha": str(HOY.date()), "desde": desde, "busquedas": res, "videos": todos, "canales": canales}, ensure_ascii=False, indent=0), encoding="utf-8")
 print(f"Listo: {len(todos)} vídeos, {len(canales)} canales")

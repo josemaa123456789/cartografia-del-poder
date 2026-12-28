@@ -1,225 +1,126 @@
 {
- "nombre": "2026-12-ronda1",
+ "nombre": "2026-12-ronda2",
  "desde_dias": 120,
  "canal_nuevo_dias": 540,
- "max_canales": 450,
+ "max_canales": 250,
  "consultas": [
   {
-   "nicho": "dormir-historia",
+   "nicho": "base-que-pasaria",
+   "q": "qué pasaría si pudieras",
+   "dur": "medium",
+   "idioma": "es",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "base-que-pasaria",
+   "q": "y si despertaras",
+   "dur": "medium",
+   "idioma": "es",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "base-que-pasaria",
+   "q": "what if you had animated",
+   "dur": "medium",
+   "idioma": "en",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "base-cuerpo",
+   "q": "qué pasa si cuerpo humano 3d",
+   "dur": "short",
+   "idioma": "es",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "base-dormir",
    "q": "historia para dormir",
    "dur": "long",
+   "idioma": "es",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "base-explicado",
+   "q": "explicado en minutos",
+   "dur": "medium",
+   "idioma": "es",
+   "orden": "date",
+   "hace": [
+    40,
+    20
+   ]
+  },
+  {
+   "nicho": "que-pasaria-si",
+   "q": "y si pudieras",
+   "dur": "medium",
    "idioma": "es"
   },
   {
-   "nicho": "dormir-historia",
-   "q": "boring history for sleep",
-   "dur": "long",
-   "idioma": "en"
+   "nicho": "que-pasaria-si",
+   "q": "volvieras a la primaria con la mente",
+   "dur": "medium",
+   "idioma": "es"
   },
   {
    "nicho": "que-pasaria-si",
    "q": "qué pasaría si",
-   "dur": "medium",
+   "dur": "long",
    "idioma": "es"
   },
   {
    "nicho": "que-pasaria-si",
-   "q": "what if you",
-   "dur": "medium",
-   "idioma": "en"
-  },
-  {
-   "nicho": "cuerpo-3d",
-   "q": "qué le pasa a tu cuerpo si",
-   "dur": "short",
-   "idioma": "es"
-  },
-  {
-   "nicho": "cuerpo-3d",
-   "q": "what happens to your body 3d animation",
-   "dur": "short",
-   "idioma": "en"
-  },
-  {
-   "nicho": "historia-vida",
-   "q": "así era vivir en la antigua",
+   "q": "te despiertas con superpoderes animado",
    "dur": "medium",
    "idioma": "es"
   },
   {
-   "nicho": "historia-vida",
-   "q": "why you wouldn't survive medieval",
-   "dur": "medium",
-   "idioma": "en"
-  },
-  {
-   "nicho": "historia-3d",
-   "q": "historia real animación 3d",
-   "dur": "short",
-   "idioma": "es"
-  },
-  {
-   "nicho": "ia-general",
-   "q": "hecho con inteligencia artificial",
-   "dur": "short",
-   "idioma": "es"
-  },
-  {
-   "nicho": "ia-general",
-   "q": "ai generated story",
-   "dur": "short",
-   "idioma": "en"
-  },
-  {
-   "nicho": "terror",
-   "q": "historias de terror animadas",
+   "nicho": "supervivencia-anim",
+   "q": "sobrevivir animación apocalipsis",
    "dur": "medium",
    "idioma": "es"
   },
   {
-   "nicho": "misterio",
-   "q": "misterios sin resolver documental",
-   "dur": "long",
-   "idioma": "es"
-  },
-  {
-   "nicho": "crimen",
-   "q": "caso real crimen documental",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "mitologia",
-   "q": "mitología griega explicada",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "biblia",
-   "q": "historia de la biblia ia",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "supervivencia",
-   "q": "historia real de supervivencia",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "supervivencia",
-   "q": "survival story animated",
-   "dur": "medium",
-   "idioma": "en"
-  },
-  {
-   "nicho": "prehistoria",
-   "q": "animales prehistóricos documental",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "espacio",
-   "q": "universo documental para dormir",
-   "dur": "long",
-   "idioma": "es"
-  },
-  {
-   "nicho": "explicado-dibujo",
-   "q": "cada explicado en minutos",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "explicado-dibujo",
-   "q": "every explained in minutes",
-   "dur": "medium",
-   "idioma": "en"
-  },
-  {
-   "nicho": "psicologia",
-   "q": "psicología oscura",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "ingenieria",
-   "q": "cómo se construyó ingeniería documental",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "guerra",
-   "q": "segunda guerra mundial historia real",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "drama-ia",
-   "q": "ai cat story",
-   "dur": "short",
-   "idioma": "en"
-  },
-  {
-   "nicho": "drama-ia",
-   "q": "frutas novela ia",
-   "dur": "short",
-   "idioma": "es"
-  },
-  {
-   "nicho": "pov-historia",
-   "q": "pov despiertas en",
-   "dur": "short",
-   "idioma": "es"
-  },
-  {
-   "nicho": "dinero",
-   "q": "historia de una empresa documental",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "reddit",
-   "q": "historias de reddit",
-   "dur": "long",
-   "idioma": "es"
-  },
-  {
-   "nicho": "restauracion",
-   "q": "ancient civilization documentary ai",
-   "dur": "long",
-   "idioma": "en"
-  },
-  {
-   "nicho": "naturaleza",
-   "q": "animal documentary ai wild",
-   "dur": "medium",
-   "idioma": "en"
-  },
-  {
-   "nicho": "historia-emotiva",
-   "q": "historia emotiva millonario",
-   "dur": "long",
-   "idioma": "es"
-  },
-  {
-   "nicho": "musica",
-   "q": "música para dormir ia",
+   "nicho": "iceberg",
+   "q": "iceberg explicado",
    "dur": "long",
    "idioma": "es"
   }
  ],
- "canales": [
-  "zackdfilms",
-  "Helix2",
-  "SleeplessHistorian",
-  "ThePaintExplainer",
-  "GoDocs",
-  "Ifverse",
-  "fern-tv",
-  "NYKentertain",
-  "IMPOSIVERSO",
-  "WhatIfVerse",
-  "TierraBallz"
+ "modelos": [
+  "toi-histoire",
+  "imposiversoo",
+  "mikoif",
+  "ysi-verso",
+  "giro-imposible",
+  "vgrostory",
+  "ysienespanolocifial",
+  "efectoinfinito-e5x",
+  "borninlore",
+  "jeremybearimytheory",
+  "doomperk",
+  "pordentrodetodo",
+  "dorcky-1",
+  "sabiosalanochecer"
  ]
 }
