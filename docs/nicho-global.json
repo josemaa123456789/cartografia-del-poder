@@ -1,0 +1,225 @@
+{
+ "nombre": "2026-12-ronda1",
+ "desde_dias": 120,
+ "canal_nuevo_dias": 540,
+ "max_canales": 450,
+ "consultas": [
+  {
+   "nicho": "dormir-historia",
+   "q": "historia para dormir",
+   "dur": "long",
+   "idioma": "es"
+  },
+  {
+   "nicho": "dormir-historia",
+   "q": "boring history for sleep",
+   "dur": "long",
+   "idioma": "en"
+  },
+  {
+   "nicho": "que-pasaria-si",
+   "q": "qué pasaría si",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "que-pasaria-si",
+   "q": "what if you",
+   "dur": "medium",
+   "idioma": "en"
+  },
+  {
+   "nicho": "cuerpo-3d",
+   "q": "qué le pasa a tu cuerpo si",
+   "dur": "short",
+   "idioma": "es"
+  },
+  {
+   "nicho": "cuerpo-3d",
+   "q": "what happens to your body 3d animation",
+   "dur": "short",
+   "idioma": "en"
+  },
+  {
+   "nicho": "historia-vida",
+   "q": "así era vivir en la antigua",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "historia-vida",
+   "q": "why you wouldn't survive medieval",
+   "dur": "medium",
+   "idioma": "en"
+  },
+  {
+   "nicho": "historia-3d",
+   "q": "historia real animación 3d",
+   "dur": "short",
+   "idioma": "es"
+  },
+  {
+   "nicho": "ia-general",
+   "q": "hecho con inteligencia artificial",
+   "dur": "short",
+   "idioma": "es"
+  },
+  {
+   "nicho": "ia-general",
+   "q": "ai generated story",
+   "dur": "short",
+   "idioma": "en"
+  },
+  {
+   "nicho": "terror",
+   "q": "historias de terror animadas",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "misterio",
+   "q": "misterios sin resolver documental",
+   "dur": "long",
+   "idioma": "es"
+  },
+  {
+   "nicho": "crimen",
+   "q": "caso real crimen documental",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "mitologia",
+   "q": "mitología griega explicada",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "biblia",
+   "q": "historia de la biblia ia",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "supervivencia",
+   "q": "historia real de supervivencia",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "supervivencia",
+   "q": "survival story animated",
+   "dur": "medium",
+   "idioma": "en"
+  },
+  {
+   "nicho": "prehistoria",
+   "q": "animales prehistóricos documental",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "espacio",
+   "q": "universo documental para dormir",
+   "dur": "long",
+   "idioma": "es"
+  },
+  {
+   "nicho": "explicado-dibujo",
+   "q": "cada explicado en minutos",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "explicado-dibujo",
+   "q": "every explained in minutes",
+   "dur": "medium",
+   "idioma": "en"
+  },
+  {
+   "nicho": "psicologia",
+   "q": "psicología oscura",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "ingenieria",
+   "q": "cómo se construyó ingeniería documental",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "guerra",
+   "q": "segunda guerra mundial historia real",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "drama-ia",
+   "q": "ai cat story",
+   "dur": "short",
+   "idioma": "en"
+  },
+  {
+   "nicho": "drama-ia",
+   "q": "frutas novela ia",
+   "dur": "short",
+   "idioma": "es"
+  },
+  {
+   "nicho": "pov-historia",
+   "q": "pov despiertas en",
+   "dur": "short",
+   "idioma": "es"
+  },
+  {
+   "nicho": "dinero",
+   "q": "historia de una empresa documental",
+   "dur": "medium",
+   "idioma": "es"
+  },
+  {
+   "nicho": "reddit",
+   "q": "historias de reddit",
+   "dur": "long",
+   "idioma": "es"
+  },
+  {
+   "nicho": "restauracion",
+   "q": "ancient civilization documentary ai",
+   "dur": "long",
+   "idioma": "en"
+  },
+  {
+   "nicho": "naturaleza",
+   "q": "animal documentary ai wild",
+   "dur": "medium",
+   "idioma": "en"
+  },
+  {
+   "nicho": "historia-emotiva",
+   "q": "historia emotiva millonario",
+   "dur": "long",
+   "idioma": "es"
+  },
+  {
+   "nicho": "musica",
+   "q": "música para dormir ia",
+   "dur": "long",
+   "idioma": "es"
+  }
+ ],
+ "canales": [
+  "zackdfilms",
+  "Helix2",
+  "SleeplessHistorian",
+  "ThePaintExplainer",
+  "GoDocs",
+  "Ifverse",
+  "fern-tv",
+  "NYKentertain",
+  "IMPOSIVERSO",
+  "WhatIfVerse",
+  "TierraBallz"
+ ]
+}
