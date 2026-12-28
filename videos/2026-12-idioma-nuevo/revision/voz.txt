@@ -10,7 +10,7 @@
      9   34.9 leo      1.00  152ppm | ¡Que no eran amigos! ¡Que eran primos!
     10   38.1 N        0.96  201ppm | En la oficina llevas diez minutos hablando con el cliente de Osaka, y os estáis riendo de tu jefe.
     11   43.9 N        1.00  177ppm | Tu jefe también se ríe. No sabe de qué.
-!!  12   47.3 N        0.80  103ppm | Día dos. Árabe.  || OÍDO: Día 2, Árabe
+!!  12   47.3 N        0.80  103ppm | Día dos. Árabe.  || OÍDO: Día 2. Árabe
     13   49.2 N        0.99  234ppm | Bajas a por un kebab, y el dueño te saluda como si te conociera de toda la vida.
     14   54.2 samir    1.00  125ppm | ¡Leo, amigo! ¿Lo de siempre?
     15   56.8 N        1.00  249ppm | Tú no has visto a este señor en tu vida.
@@ -52,7 +52,7 @@
     51  214.6 N        1.00  209ppm | Giras la cabeza para ver quién es.
     52  216.8 N        1.00  180ppm | No hay nadie.
     53  219.2 N        0.92  107ppm | Solución uno: no dormir nunca más.
-!!  54  222.8 N        0.87  151ppm | Aguantas sesenta y una horas. Te despiertas en el suelo, hablando húngaro.  || OÍDO: Aguanta 61 horas. Te despiertas en el suelo hablando húngaro.
+!!  54  222.8 N        0.87  151ppm | Aguantas sesenta y una horas. Te despiertas en el suelo, hablando húngaro.  || OÍDO: Aguanta 61 horas. Te despiertas en el suelo, hablando húngaro.
     55  227.9 N        0.92  104ppm | Solución dos: entender el truco.
     56  231.0 N        0.99  177ppm | Repasas la lista con papá. El japonés llegó cuando olvidaste a Kenji, tu profesor de kárate.
     57  236.5 N        0.99  180ppm | El finés, con Marta, que estudió un año en Helsinki. El gallego, con Paco, el pescadero, que es de Vigo.
@@ -69,7 +69,7 @@
     68  294.5 N        0.94  163ppm | La abuela nació en una aldea perdida entre montañas, con un idioma que allí hablaban cuarenta personas.
 !!  69  300.9 N        0.69  217ppm | Las otras treinta y nueve ya no están.  || OÍDO: Las otras 39 ya no están.
     70  303.3 N        0.90  158ppm | Ahora, con noventa y dos años, se le ha ido borrando todo lo demás. El español. Los nombres. Tú.
-!!  71  310.6 abuela   0.83  119ppm | Esh talu mirén, ne… ne lumi aské.  || OÍDO: Esta lumiren de Lumias que...
+!!  71  310.6 abuela   0.83  119ppm | Esh talu mirén, ne… ne lumi aské.  || OÍDO: Esta Lumiren de Lumiasque.
     72  314.3 N        1.00  171ppm | Repite la misma frase todo el día. Los médicos dicen que no significa nada.
 !!  73  319.6 N        0.63  158ppm | Tú hablas cuarenta y cinco idiomas. Le pruebas los cuarenta y cinco.  || OÍDO: Tú hablas 45 idiomas. ¿Le pruebas los 45?
     74  324.3 N        1.00   64ppm | Nada.
@@ -78,9 +78,9 @@
     77  333.2 N        0.96  126ppm | Escribes. «Mañana, ve a la residencia. Habitación doce. Habrá una señora. No la vas a conocer. Escúchala.»
     78  341.5 N        0.94  169ppm | Luego apagas la luz.
     79  343.1 N        1.00  188ppm | Y por primera vez en semanas, piensas en alguien que te importa.
-!!  80  347.3 N        0.55  130ppm | Día cuarenta y seis. Habitación doce.  || OÍDO: Día 46, habitación 12.
+!!  80  347.3 N        0.55  130ppm | Día cuarenta y seis. Habitación doce.  || OÍDO: Día 46. Habitación 12.
     81  350.2 N        1.00  192ppm | Hay una señora en un sillón. No la conoces de nada, pero el cuaderno dice que escuches, así que te sientas.
-!!  82  356.9 abuela   0.86  144ppm | Esh talu mirén, ne lumi aské.  || OÍDO: ¡Está lo miren, ne lumiasque!
+    82  356.9 abuela   0.91  144ppm | Esh talu mirén, ne lumi aské.
     83  359.6 N        1.00  141ppm | Y lo entiendes.
     84  362.2 N        1.00  186ppm | Está diciendo: «Que alguien le deje encendida la luz del pasillo a mi nieto. Le da miedo la oscuridad.»
     85  369.9 N        1.00  119ppm | Lleva meses pidiendo lo mismo. Meses. Y nadie la entendía.
@@ -114,5 +114,5 @@ Summary:
 
   True peak:
     Peak:       -0.6 dBFS
-[out#0/null @ 0x564c43e20240] video:0KiB audio:83680KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:07:26.35 bitrate=N/A speed= 335x elapsed=0:00:01.33    
+[out#0/null @ 0x561c81371240] video:0KiB audio:83680KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:07:26.35 bitrate=N/A speed= 358x elapsed=0:00:01.24    
