@@ -56,6 +56,16 @@ Fases: investigacion · guion · verificacion · render · revision · seo · pr
 - Dom 20 · Short · tema del día (titulares.py) o de la reserva
 - Reserva (14/12): Largo «¿Por qué Ceuta y Melilla son España?» (evergreen, para un viernes) · Short España en el Líbano: veinte años de FINUL (aplazado del 12/12) · Short Ormuz (veto a los buques que toquen Israel) · Short Francia en recesión · Largo amnistía · Largo Ábalos, Koldo y la UCO
 
+## Semana 53 · propuestas del 28/12 (`investigacion/2026-S53.md`)
+
+- Lun 28 · Short · ¿Y si…? · ¿Y si el 29-N se hubiera votado como en Reino Unido?
+- Mar 29 · Short · Mapas que explican · ¿Cuántas Españas caben en Argentina? (fórmula «¿Cabe Japón en España?», 639 K)
+- Mié 30 · Short · Actualidad · 186 votos: PP y Vox se quedan con el Congreso
+- Jue 31 · Short · Mito o dato · ¿Es la presidenta del Congreso la tercera autoridad del Estado? (RD 2099/1983: es la sexta)
+- **Vie 1 (o sáb 2) · Largo · Clase completa · Cada pueblo que gobernó España, explicado en 10 minutos**
+- Vie 1, sáb 2 y dom 3 · Short · Personajes del poder / Clases de poder / bolsillo: tema del día o reserva
+- Criterio nuevo (datos del 28/12): Actualidad solo con bolsillo o aritmética. Tribunales y corrupción no pasan de 90 vistas; historia, mitos y mapas llegan a 1.000-1.400.
+
 ## Semana 52 rehecha (22/12, con el sistema nuevo · Doc «Qué funciona en el nicho y propuesta de la primera semana»)
 
 Jose dejó elegir los temas «a lo que más pueda funcionar» y aprobó publicarlos en público esta semana. Cada vídeo copia una fórmula del nicho con millones de vistas (ver `investigacion/nicho-top.md`):
