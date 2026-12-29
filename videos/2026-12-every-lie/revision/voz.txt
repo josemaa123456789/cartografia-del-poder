@@ -1,0 +1,135 @@
+     0    0.5 N        0.94  173ppm | You're forty minutes late for work. Again. Your boss is waiting next to your desk.
+     1    5.9 jefe     1.00  152ppm | Give me one good reason.
+     2    8.0 leo      1.00  141ppm | There was a giraffe. On the highway.
+     3   11.1 jefe     1.00  169ppm | …Is it okay?
+     4   12.3 N        1.00  159ppm | He believes you. And that's when something very tall walks past the window.
+     5   17.6 N        1.00  112ppm | Starting today, every lie you tell comes true. Instantly. Completely.
+     6   23.4 N        1.00  181ppm | There are only two rules. One: it has to be a lie.
+     7   27.5 N        1.00  137ppm | Two: somebody has to believe you.
+     8   30.3 N        1.00  177ppm | And no, you don't get to choose which lies count. Which is a problem. Because there's one lie you tell every single day.
+     9   38.5 N        0.97  192ppm | That night you explain it to Danny, your best friend. Danny believes everything. He's still waiting for a prince to email him back.
+    10   45.8 leo      1.00  192ppm | I have a million dollars in the bank.
+    11   48.5 N        1.00  155ppm | Your phone buzzes.
+    12   49.8 dani     1.00  126ppm | Okay. Okay! Now say I'm tall!
+    13   53.0 leo      1.00  166ppm | Danny, you're the tallest guy I know.
+    14   55.7 dani     1.00  238ppm | I can see the top of your fridge! Why do you keep a cake up there?
+    15   59.9 leo      1.00  152ppm | …There's no cake up there.
+    16   62.0 N        1.00  192ppm | It takes him a second to believe that one. Then the cake is gone, and he's genuinely upset.
+    17   68.1 N        0.90  185ppm | The next morning, you find out how much you lie. A telemarketer calls at eight.
+    18   73.1 leo      1.00  141ppm | Sorry, I'm not home right now.
+    19   75.8 N        1.00  163ppm | He believes you.
+    20   77.3 N        1.00  187ppm | And now you're not home. You're in the frozen food aisle, in your socks. You tell the security guard you're just looking for the peas. You look for those peas for an hour and a half. You physically cannot stop.
+    21   90.5 N        1.00  247ppm | On the way back, a lady with a clipboard wants a minute of your time.
+    22   94.3 leo      1.00  156ppm | Sorry! I'm in a huge hurry!
+    23   96.8 N        0.95  157ppm | Your legs take off without you. You run eleven blocks. You pass a marathon. You win the marathon.
+    24  104.0 dani     1.00  198ppm | Hey, did you read the terms and conditions before you clicked accept?
+    25  107.9 leo      1.00  101ppm | Sure.
+!!  26  108.6 N        0.86  159ppm | Nine hundred and forty pages. All at once. You know everything now. You know what they do with your photos.  || OÍDO: 940 pages. All at once. You know everything now. You know what they do with your photos.
+    27  116.3 leo      1.00  130ppm | Danny… throw away your phone.
+    28  119.0 madre    1.00  116ppm | Ollie, sweetie, are you eating your vegetables?
+    29  122.8 leo      1.00  137ppm | Every day, Mom.
+    30  124.2 N        0.97  200ppm | There's a broccoli in your hand. There's one in your pocket. There's one in your other pocket. You eat for forty minutes, and they keep coming.
+    31  132.4 N        1.00  208ppm | The big lies are easy. It's the little ones that get you.
+    32  136.0 samir    0.95  123ppm | Ollie, my friend! Honest opinion. How is the kebab?
+    33  140.6 N        1.00  140ppm | It's dry. It's always been dry. You love this man.
+    34  145.0 leo      1.00  156ppm | Samir, it's the best kebab in the world.
+    35  148.5 N        1.00  170ppm | By Thursday there's a line around the block, three food critics, and a helicopter.
+    36  153.6 samir    1.00  138ppm | I have not slept since Tuesday. A man proposed to the garlic sauce.
+    37  159.6 marta    1.00  175ppm | Do you like my haircut? Be honest.
+    38  162.2 leo      1.00  112ppm | It looks amazing.
+    39  164.0 N        1.00  170ppm | And it does. It really does. See, Maya only believes about half of what you say, and thankfully, she went for that half.
+    40  172.5 jefe     1.00  204ppm | You're not just here for the paycheck, are you, Ollie?
+    41  175.6 leo      1.00  153ppm | No, sir. I love this job.
+    42  178.1 N        1.00  114ppm | Oh no.
+    43  179.5 N        0.96  183ppm | Danny finds you at eleven at night, color coding the printer paper. All of it is white. You have never been happier.
+    44  186.9 dani     1.00  154ppm | Repeat after me. I hate my job.
+    45  189.8 leo      1.00  184ppm | But I love my job. That would be a lie.
+    46  193.2 dani     1.00   45ppm | Exactly.
+    47  194.9 N        1.00  208ppm | And that's how you learn the trick. To undo a lie, you tell the opposite one. It isn't true anymore, so it counts.
+    48  201.7 N        1.00  174ppm | Remember that. You're going to need it.
+    49  204.5 N        1.00  208ppm | First, you fix Danny, who has hit his head on every door in the city.
+    50  209.0 leo      1.00  119ppm | Danny, you're actually pretty short.
+    51  211.7 dani     1.00  144ppm | Too much! Too much!
+    52  213.5 leo      0.97   66ppm | Okay! You're… average.
+    53  216.4 dani     1.00  209ppm | That's the meanest thing you've ever said to me.
+    54  219.4 N        1.00  126ppm | Then, Samir, who hasn't slept in nine days.
+    55  223.3 leo      1.00  141ppm | Honestly, Samir? The kebab is a little dry.
+    56  226.9 samir    1.00  118ppm | Oh, thank God.
+    57  228.6 N        1.00  164ppm | By lunchtime the line is gone. He hugs you across the counter. The kebab is terrible again. You order two.
+    58  236.3 N        1.00  195ppm | You get cocky. At a party you tell a stranger you're a diplomat. By Monday, you have a chair, a flag, and a tiny bottle of water.
+    59  244.7 delegado 1.00  162ppm | And what do you propose, Ambassador?
+    60  247.1 leo      1.00   97ppm | Relax. Everyone here already agrees.
+    61  250.4 N        1.00  153ppm | And for eleven minutes, there is world peace.
+    62  253.6 N        1.00  158ppm | Then somebody brings up the cheese.
+    63  256.3 N        1.00  207ppm | And then there's Grandpa Walt. Every Sunday, he sets up a chessboard in the park. He's been trying to teach you since you were six.
+    64  263.7 abuelo   1.00  165ppm | One day you'll beat me, kid. Not today. But one day.
+!!  65  267.8 N        0.74  172ppm | You've lost four hundred and twelve times in a row. He keeps count.  || OÍDO: You've lost 412 times in a row. He keeps count.
+    66  272.5 leo      1.00  231ppm | How do you always know what I'm going to do?
+    67  275.3 abuelo   1.00  111ppm | Easy. When you're bluffing, you smile.
+    68  279.3 N        1.00  171ppm | This Sunday, though, you're tired. It's cold. And he calls to ask if you're coming.
+    69  284.7 leo      1.00  118ppm | I can't, Grandpa. I'm really sick.
+    70  288.0 abuelo   0.94  144ppm | Oh. Then you rest, kid. The board isn't going anywhere.
+!!  71  292.3 N        0.86  190ppm | He believes you, of course. So you spend that Sunday in bed, with a fever of a hundred and three.  || OÍDO: He believes you, of course, so you spend that Sunday in bed with a fever of 103.
+    72  299.0 N        1.00  133ppm | On Wednesday, your dad calls.
+    73  301.9 N        1.00  168ppm | There's no other Sunday.
+    74  304.7 N        1.00  188ppm | You know what you try first. Anyone would.
+    75  307.4 leo      1.00  161ppm | Danny. He's not dead. He's at the park. He's setting up the board.
+    76  312.4 N        1.00  184ppm | Danny has believed every single thing you've ever told him. And he wants to believe this one more than anything.
+    77  319.1 N        1.00  229ppm | But he was standing next to you, in the rain.
+    78  321.9 dani     1.00  138ppm | I'm sorry, man.
+    79  324.2 N        1.00  187ppm | On Friday you go back to work. And Maya asks you the question.
+    80  328.5 marta    1.00  108ppm | Hey. Are you okay?
+    81  330.9 N        1.00  186ppm | And you say it. The one you tell every day. The one everybody tells.
+    82  335.6 leo      1.00  107ppm | I'm fine.
+    83  336.9 N        1.00  169ppm | And she believes you.
+    84  339.5 N        1.00  154ppm | It's like somebody turned off a faucet. You feel fine. You feel completely, perfectly fine.
+    85  345.5 N        1.00  199ppm | You walk past the park. You don't even slow down.
+    86  348.9 N        1.00  155ppm | You watch the saddest movie ever made. The dog dies. You eat your popcorn.
+    87  354.4 N        1.00  188ppm | Mom shows you a photo of Grandpa holding you, the day you were born. You say: nice sweater.
+    88  360.6 N        1.00  183ppm | Your boss gives you a promotion, for having such a great attitude. Everyone claps. The flowers from the funeral are drying up on your desk. You throw them out, and you're whistling.
+    89  371.5 N        0.93  210ppm | On day nineteen, you find a chess piece in your coat pocket. A white pawn. He must have put it there.
+    90  377.6 N        1.00  187ppm | You look at it for a long time. You know you should be feeling something. It's like pressing on a tooth, after the dentist.
+    91  385.5 N        1.00  208ppm | And you'd give the whole million to have it hurt.
+    92  389.2 N        1.00  199ppm | But you know the trick. To undo a lie, tell the opposite one. You just have to say: I'm not okay.
+    93  395.7 N        1.00  169ppm | And somebody has to believe you.
+    94  398.2 leo      1.00  146ppm | I'm not okay.
+    95  399.6 jefe     1.00  136ppm | Ha! Look at that smile. You're doing great, kid.
+    96  403.8 N        0.98  178ppm | Danny says you look better than ever. Samir gives you a free kebab. Maya believes half of what you say. Not this half.
+    97  411.7 N        1.00  186ppm | You did such a good job of being fine, that nobody can see anything else.
+    98  416.9 N        1.00  192ppm | That night, you go to your dad's house. He's sitting alone with the lights off. The chessboard is on the table. Nobody has touched it.
+    99  424.9 leo      1.00  129ppm | Dad. I'm not okay.
+   100  426.9 N        1.00  208ppm | You're grinning when you say it. You can't help it. You look like a toothpaste ad.
+   101  431.7 N        1.00  192ppm | And your dad looks at you. For a long time.
+   102  435.4 padre    1.00  128ppm | I know, son. You're smiling.
+!! 103  439.1 N        0.85  152ppm | And it hits you. All nineteen days of it, at once.  || OÍDO: And it hits you all 19 days of it at once
+!! 104  443.6 N        0.77  165ppm | The park. The four hundred and twelve games. The Sunday you stayed in bed.  || OÍDO: The park. The 412 games. The Sunday you stayed in bed.
+   105  448.8 leo      1.00  136ppm | I told him I was sick. I wasn't sick, Dad. I was just tired.
+   106  455.2 padre    1.00  108ppm | He knew.
+   107  456.4 padre    1.00  180ppm | He called me right after. He said: the kid's a terrible liar. Good for him, he needs the rest.
+   108  464.0 N        1.00  183ppm | Which means he never believed you. So it never came from the lie.
+   109  468.4 N        1.00  193ppm | You really were sick that Sunday. You couldn't have gone. There was no lie to undo.
+   110  474.5 N        1.00  195ppm | You never find out if the power is gone. You just stop using it. Mostly.
+   111  479.3 N        1.00  246ppm | On Sunday, you and your dad go to the park, and set up the board.
+   112  483.1 leo      1.00  207ppm | You're pretty good at this, Dad.
+   113  485.0 N        1.00  106ppm | He's awful. He was awful.
+   114  488.0 padre    1.00   65ppm | Checkmate.
+!! 115  489.1 N        0.00  147ppm | Four hundred and thirteen.  || OÍDO: 413
+   116  491.6 N        1.00  209ppm | What about you? What's the lie you tell the most?
+   117  494.7 N        1.00  195ppm | And if you told the truth tomorrow: who would believe you?
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.2 LUFS
+
+  Loudness range:
+    LRA:         3.0 LU
+    Threshold: -34.2 LUFS
+    LRA low:   -15.8 LUFS
+    LRA high:  -12.7 LUFS
+
+  True peak:
+    Peak:       -0.3 dBFS
+[out#0/null @ 0x563acbe43280] video:0KiB audio:94316KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:23.06 bitrate=N/A speed= 353x elapsed=0:00:01.42    
