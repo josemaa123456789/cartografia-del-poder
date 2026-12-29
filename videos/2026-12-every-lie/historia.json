@@ -1,0 +1,4358 @@
+{
+"titulo": "What If Every Lie You Told Came True?",
+"version": 1,
+"idioma": "en",
+"voces": {
+"N": "VCgLBmBjldJmfphyB8sZ",
+"leo": "yl2ZDV1MzN4HbQJbMihG",
+"dani": "6OzrBCQf8cjERkYgzSg8",
+"padre": "pCL8Ua4MoAGISUaDmw69",
+"marta": "WtA85syCrJwasGeHGH2p",
+"samir": "q0IMILNRPxOgtBTS4taI",
+"delegado": "1riC9LCgsmhq4ZULTvAz",
+"abuela": "5u41aNhyCU6hXOcjPPv0",
+"madre": "A0g6t0RQc9zkMPsGNEIG",
+"jefe": "ZSWSO3mSuEXk4sBLKioG",
+"abuelo": "NOpBlnGInO9m6vDvFkFC"
+},
+"planos": [
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"You're forty minutes late for work. Again. Your boss is waiting next to your desk.",
+0
+],
+[
+"jefe",
+"Give me one good reason.",
+0
+],
+[
+"leo",
+"There was a giraffe. On the highway.",
+0,
+{
+"tono": "[nervous]"
+}
+],
+[
+"jefe",
+"…Is it okay?",
+0,
+{
+"tono": "[concerned]"
+}
+],
+[
+"N",
+"He believes you. And that's when something very tall walks past the window.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 800,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"quieto"
+],
+[
+4.4,
+"susto"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"sorpresa"
+],
+[
+4,
+"duda"
+],
+[
+4.4,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+4.4,
+[
+-1,
+-1
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"enfado"
+],
+[
+3,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "jirafa",
+"x": 180,
+"y": 1130,
+"e": 0.9,
+"ventana": true,
+"atras": true,
+"l": 4.2
+}
+],
+"musica": "comedia",
+"golpe": 4.4,
+"cam": [
+1.02,
+960,
+540,
+1.12,
+820,
+480
+],
+"s": [
+[
+"oficina",
+0,
+0.3,
+40
+],
+[
+"impacto_comico",
+4.4,
+0.6
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"Starting today, every lie you tell comes true. Instantly. Completely.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 430,
+"y": 930,
+"p": [
+[
+0,
+"susto"
+]
+],
+"c": [
+[
+0,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-1
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "jirafa",
+"x": 900,
+"y": 930,
+"e": 0.82,
+"v": 70,
+"atras": true
+}
+],
+"musica": "comedia",
+"s": [
+[
+"calle",
+0,
+0.4,
+20
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"There are only two rules. One: it has to be a lie.",
+0
+],
+[
+"N",
+"Two: somebody has to believe you.",
+0
+],
+[
+"N",
+"And no, you don't get to choose which lies count. Which is a problem. Because there's one lie you tell every single day.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"p": [
+[
+0,
+"pensar"
+],
+[
+1,
+"jarras"
+],
+[
+2,
+"quieto"
+],
+[
+2.6,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"normal"
+],
+[
+2.6,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "1. IT'S A LIE",
+"x": 470,
+"y": 300,
+"tam": 100
+},
+{
+"t": "cartel",
+"txt": "2. THEY BELIEVE IT",
+"x": 1390,
+"y": 300,
+"tam": 88,
+"color": "#ff6b5e",
+"rot": 3,
+"l": 1
+}
+],
+"musica": "comedia",
+"golpe": 2.6,
+"colores": [
+"#16324f",
+"#2f7fae"
+],
+"s": [
+[
+"impacto",
+2.6,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"That night you explain it to Danny, your best friend. Danny believes everything. He's still waiting for a prince to email him back.",
+0
+],
+[
+"leo",
+"I have a million dollars in the bank.",
+0
+],
+[
+"N",
+"Your phone buzzes.",
+0
+],
+[
+"dani",
+"Okay. Okay! Now say I'm tall!",
+0,
+{
+"tono": "[excited]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 620,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"hablar"
+],
+[
+2,
+"movil"
+],
+[
+3,
+"susto"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1300,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"pensar"
+],
+[
+2,
+"susto"
+],
+[
+3,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"risa"
+]
+],
+"salta": 3
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 1,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 2
+},
+{
+"t": "marcador",
+"idiomas": 2,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 2
+},
+{
+"t": "cartel",
+"txt": "+$1,000,000",
+"x": 960,
+"y": 220,
+"tam": 130,
+"l": 2.1,
+"color": "#7be08a"
+}
+],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"telefono",
+2,
+0.4,
+1
+],
+[
+"caja",
+2.2,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"leo",
+"Danny, you're the tallest guy I know.",
+0
+],
+[
+"dani",
+"I can see the top of your fridge! Why do you keep a cake up there?",
+0,
+{
+"tono": "[amazed]"
+}
+],
+[
+"leo",
+"…There's no cake up there.",
+0,
+{
+"tono": "[nervous]"
+}
+],
+[
+"N",
+"It takes him a second to believe that one. Then the cake is gone, and he's genuinely upset.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 560,
+"y": 950,
+"p": [
+[
+0,
+"senalar"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"panico"
+],
+[
+3,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-1
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 940,
+"gira": true,
+"hasta": 0.75,
+"c": [
+[
+0,
+"feliz"
+]
+]
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 1010,
+"e": 1.72,
+"gira": true,
+"l": 0.75,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.8
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 3,
+"rotulos": [
+"LIES TOLD"
+]
+},
+{
+"t": "marcador",
+"idiomas": 4,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 3
+}
+],
+"musica": "comedia",
+"h": "noche",
+"golpe": 0.75,
+"s": [
+[
+"cartel",
+0.75,
+0.8
+],
+[
+"impacto_comico",
+3.8,
+0.4
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The next morning, you find out how much you lie. A telemarketer calls at eight.",
+0
+],
+[
+"leo",
+"Sorry, I'm not home right now.",
+0,
+{
+"tono": "[sleepy]"
+}
+],
+[
+"N",
+"He believes you.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 880,
+"y": 930,
+"obj": "movil",
+"p": [
+[
+0,
+"movil"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"movil"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"cansado"
+],
+[
+2,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "reloj",
+"txt": "8:00",
+"x": 420,
+"y": 300,
+"hasta": 1
+},
+{
+"t": "marcador",
+"idiomas": 4,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 2
+},
+{
+"t": "marcador",
+"idiomas": 5,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 2
+}
+],
+"musica": "comedia",
+"s": [
+[
+"telefono",
+0,
+0.5,
+2
+]
+]
+},
+{
+"f": "super",
+"n": [
+[
+"N",
+"And now you're not home. You're in the frozen food aisle, in your socks. You tell the security guard you're just looking for the peas. You look for those peas for an hour and a half. You physically cannot stop.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 800,
+"y": 950,
+"p": [
+[
+0,
+"susto"
+],
+[
+0.35,
+"hablar"
+],
+[
+0.6,
+"senalar"
+],
+[
+0.8,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+0.35,
+"listo"
+],
+[
+0.6,
+"duda"
+],
+[
+0.8,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+0.6,
+[
+-1,
+0
+]
+],
+[
+0.8,
+[
+0,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 6,
+"rotulos": [
+"LIES TOLD"
+]
+},
+{
+"t": "cartel",
+"txt": "PEAS: 0",
+"x": 1420,
+"y": 250,
+"tam": 110,
+"l": 0.7
+}
+],
+"musica": "comedia",
+"golpe": 0,
+"s": [
+[
+"super",
+0,
+0.4,
+30
+],
+[
+"impacto_comico",
+0.98,
+0.4
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"On the way back, a lady with a clipboard wants a minute of your time.",
+0
+],
+[
+"leo",
+"Sorry! I'm in a huge hurry!",
+0
+],
+[
+"N",
+"Your legs take off without you. You run eleven blocks. You pass a marathon. You win the marathon.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"hasta": 1.9,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "vecino3",
+"x": 1330,
+"y": 915,
+"gira": true,
+"hasta": 2,
+"p": [
+[
+0,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+]
+},
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"l": 1.9,
+"camina": 1,
+"c": [
+[
+0,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 7,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 1.9
+},
+{
+"t": "cartel",
+"txt": "1ST PLACE",
+"x": 960,
+"y": 230,
+"tam": 140,
+"l": 2.75
+}
+],
+"musica": "comedia",
+"s": [
+[
+"calle",
+0,
+0.35,
+30
+],
+[
+"aplausos",
+2.75,
+0.5,
+3
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"dani",
+"Hey, did you read the terms and conditions before you clicked accept?",
+0
+],
+[
+"leo",
+"Sure.",
+0
+],
+[
+"N",
+"Nine hundred and forty pages. All at once. You know everything now. You know what they do with your photos.",
+0
+],
+[
+"leo",
+"Danny… throw away your phone.",
+0,
+{
+"tono": "[whispering]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"movil"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"cabeza"
+],
+[
+3,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+0,
+1
+]
+],
+[
+2,
+[
+0,
+0
+]
+],
+[
+3,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1300,
+"y": 1010,
+"e": 1.72,
+"gira": true,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"quieto"
+],
+[
+3,
+"susto"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+3,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.8
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 7,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 1.9
+},
+{
+"t": "marcador",
+"idiomas": 8,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 1.9
+}
+],
+"musica": "comedia",
+"golpe": 2,
+"s": [
+[
+"impacto",
+2,
+0.6
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"madre",
+"Ollie, sweetie, are you eating your vegetables?",
+0,
+{
+"tono": "[caring]"
+}
+],
+[
+"leo",
+"Every day, Mom.",
+0
+],
+[
+"N",
+"There's a broccoli in your hand. There's one in your pocket. There's one in your other pocket. You eat for forty minutes, and they keep coming.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"obj": "movil",
+"hasta": 1.95,
+"p": [
+[
+0,
+"movil"
+],
+[
+1,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1,
+"listo"
+]
+]
+},
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"obj": "brocoli",
+"l": 1.95,
+"p": [
+[
+0,
+"susto"
+],
+[
+2.5,
+"movil"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+2.5,
+"cansado"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 8,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 1.95
+},
+{
+"t": "marcador",
+"idiomas": 9,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 1.95
+},
+{
+"t": "cartel",
+"txt": "BROCCOLI: 14",
+"x": 960,
+"y": 230,
+"tam": 120,
+"l": 2.55,
+"color": "#7be08a"
+}
+],
+"musica": "comedia",
+"s": [
+[
+"calle",
+0,
+0.3,
+30
+],
+[
+"globo",
+2,
+0.6
+],
+[
+"globo",
+2.25,
+0.6
+],
+[
+"globo",
+2.45,
+0.6
+]
+]
+},
+{
+"f": "kebab",
+"n": [
+[
+"N",
+"The big lies are easy. It's the little ones that get you.",
+0
+],
+[
+"samir",
+"Ollie, my friend! Honest opinion. How is the kebab?",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"N",
+"It's dry. It's always been dry. You love this man.",
+0
+],
+[
+"leo",
+"Samir, it's the best kebab in the world.",
+0
+]
+],
+"a": [
+{
+"q": "samir",
+"x": 1330,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"arriba"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"llorafeliz"
+]
+]
+},
+{
+"q": "leo",
+"x": 620,
+"y": 960,
+"obj": "kebab",
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"pensar"
+],
+[
+3,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"triste"
+],
+[
+3,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 9,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 3.9
+},
+{
+"t": "marcador",
+"idiomas": 10,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 3.9
+}
+],
+"musica": "comedia",
+"frente": "mostrador",
+"s": [
+[
+"plancha",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"By Thursday there's a line around the block, three food critics, and a helicopter.",
+0
+],
+[
+"samir",
+"I have not slept since Tuesday. A man proposed to the garlic sauce.",
+0,
+{
+"tono": "[exhausted]"
+}
+]
+],
+"a": [
+{
+"q": "samir",
+"x": 470,
+"y": 930,
+"p": [
+[
+0,
+"cabeza"
+],
+[
+1,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+1,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "gente",
+"n": 9,
+"caras": [
+"risa",
+"feliz",
+"sorpresa"
+],
+"atras": true
+},
+{
+"t": "cartel",
+"txt": "#1 KEBAB ON EARTH",
+"x": 1080,
+"y": 250,
+"tam": 110,
+"hasta": 1
+}
+],
+"musica": "comedia",
+"s": [
+[
+"helicoptero",
+0,
+0.4,
+20
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"marta",
+"Do you like my haircut? Be honest.",
+0,
+{
+"tono": "[casual]"
+}
+],
+[
+"leo",
+"It looks amazing.",
+0
+],
+[
+"N",
+"And it does. It really does. See, Maya only believes about half of what you say, and thankfully, she went for that half.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"obj": "cafe",
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+1,
+"feliz"
+],
+[
+2,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "marta",
+"x": 1270,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"risa"
+]
+],
+"salta": 2
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 10,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 1.9
+},
+{
+"t": "marcador",
+"idiomas": 11,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 1.9
+}
+],
+"musica": "comedia",
+"s": [
+[
+"oficina",
+0,
+0.3,
+40
+],
+[
+"acierto",
+1.95,
+0.5
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"jefe",
+"You're not just here for the paycheck, are you, Ollie?",
+0
+],
+[
+"leo",
+"No, sir. I love this job.",
+0
+],
+[
+"N",
+"Oh no.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"feliz"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 11,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 1.9
+},
+{
+"t": "marcador",
+"idiomas": 12,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 1.9
+}
+],
+"musica": "comedia",
+"golpe": 2,
+"cam": [
+1.02,
+960,
+540,
+1.3,
+760,
+480
+],
+"s": [
+[
+"oficina",
+0,
+0.3,
+20
+],
+[
+"frenazo",
+2,
+0.6
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"Danny finds you at eleven at night, color coding the printer paper. All of it is white. You have never been happier.",
+0
+],
+[
+"dani",
+"Repeat after me. I hate my job.",
+0,
+{
+"tono": "[firm]"
+}
+],
+[
+"leo",
+"But I love my job. That would be a lie.",
+0
+],
+[
+"dani",
+"Exactly.",
+0,
+{
+"tono": "[smug]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"arriba"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"pensar"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+2,
+"feliz"
+],
+[
+3,
+"sorpresa"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0
+]
+],
+[
+1,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1300,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"cabeza"
+],
+[
+1,
+"senalar"
+],
+[
+3,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+1,
+"enfado"
+],
+[
+3,
+"listo"
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"impacto_comico",
+3.6,
+0.4
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"And that's how you learn the trick. To undo a lie, you tell the opposite one. It isn't true anymore, so it counts.",
+0
+],
+[
+"N",
+"Remember that. You're going to need it.",
+0,
+{
+"tono": "[serious]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"p": [
+[
+0,
+"pensar"
+],
+[
+0.6,
+"arriba"
+],
+[
+1,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+0.6,
+"risa"
+],
+[
+1,
+"normal"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "TO UNDO A LIE,\nTELL THE OPPOSITE",
+"x": 960,
+"y": 230,
+"tam": 92,
+"l": 0.2
+}
+],
+"musica": "comedia",
+"colores": [
+"#16324f",
+"#2f7fae"
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"First, you fix Danny, who has hit his head on every door in the city.",
+0
+],
+[
+"leo",
+"Danny, you're actually pretty short.",
+0
+],
+[
+"dani",
+"Too much! Too much!",
+0,
+{
+"tono": "[panicked]"
+}
+],
+[
+"leo",
+"Okay! You're… average.",
+0
+],
+[
+"dani",
+"That's the meanest thing you've ever said to me.",
+0,
+{
+"tono": "[hurt]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 600,
+"y": 950,
+"p": [
+[
+0,
+"pensar"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"susto"
+],
+[
+3,
+"hablar"
+],
+[
+4,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"panico"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-1
+]
+],
+[
+1.9,
+[
+1,
+0.8
+]
+],
+[
+3.9,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 1010,
+"e": 1.72,
+"gira": true,
+"hasta": 1.9,
+"p": [
+[
+0,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.8
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 930,
+"e": 0.45,
+"gira": true,
+"l": 1.9,
+"hasta": 3.9,
+"p": [
+[
+0,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-1
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 940,
+"gira": true,
+"l": 3.9,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"cartel",
+1.9,
+0.8
+],
+[
+"cartel",
+3.9,
+0.8
+]
+]
+},
+{
+"f": "kebab",
+"n": [
+[
+"N",
+"Then, Samir, who hasn't slept in nine days.",
+0
+],
+[
+"leo",
+"Honestly, Samir? The kebab is a little dry.",
+0
+],
+[
+"samir",
+"Oh, thank God.",
+0,
+{
+"tono": "[relieved]"
+}
+],
+[
+"N",
+"By lunchtime the line is gone. He hugs you across the counter. The kebab is terrible again. You order two.",
+0,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "samir",
+"x": 1330,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"hundido"
+],
+[
+2,
+"arriba"
+],
+[
+3,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+2,
+"llorafeliz"
+],
+[
+3,
+"risa"
+]
+]
+},
+{
+"q": "leo",
+"x": 640,
+"y": 960,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"frente": "mostrador",
+"s": [
+[
+"plancha",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "cumbre",
+"n": [
+[
+"N",
+"You get cocky. At a party you tell a stranger you're a diplomat. By Monday, you have a chair, a flag, and a tiny bottle of water.",
+0
+],
+[
+"delegado",
+"And what do you propose, Ambassador?",
+0,
+{
+"tono": "[formal]"
+}
+],
+[
+"leo",
+"Relax. Everyone here already agrees.",
+0
+],
+[
+"N",
+"And for eleven minutes, there is world peace.",
+0
+],
+[
+"N",
+"Then somebody brings up the cheese.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "delegado",
+"x": 560,
+"y": 850,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"arriba"
+],
+[
+4.5,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"enfado"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"risa"
+],
+[
+4.5,
+"enfado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "delegada",
+"x": 1390,
+"y": 850,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+3,
+"arriba"
+],
+[
+4.5,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"enfado"
+],
+[
+3,
+"risa"
+],
+[
+4.5,
+"enfado"
+]
+]
+},
+{
+"q": "leo",
+"x": 975,
+"y": 860,
+"e": 0.92,
+"p": [
+[
+0,
+"jarras"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"arriba"
+],
+[
+4.5,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+3,
+"risa"
+],
+[
+4.5,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 19,
+"rotulos": [
+"LIES TOLD"
+],
+"hasta": 2.9
+},
+{
+"t": "marcador",
+"idiomas": 20,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 2.9
+},
+{
+"t": "cartel",
+"txt": "WORLD PEACE",
+"y": 200,
+"tam": 140,
+"l": 3,
+"hasta": 4
+}
+],
+"musica": "comedia",
+"frente": "mesa",
+"s": [
+[
+"murmullo",
+0,
+0.4,
+40
+],
+[
+"aplausos",
+3,
+0.5,
+4
+],
+[
+"frenazo",
+4.3,
+0.5
+]
+]
+},
+{
+"f": "parque",
+"n": [
+[
+"N",
+"And then there's Grandpa Walt. Every Sunday, he sets up a chessboard in the park. He's been trying to teach you since you were six.",
+0
+],
+[
+"abuelo",
+"One day you'll beat me, kid. Not today. But one day.",
+0,
+{
+"tono": "[warmly]"
+}
+],
+[
+"N",
+"You've lost four hundred and twelve times in a row. He keeps count.",
+0
+],
+[
+"leo",
+"How do you always know what I'm going to do?",
+0
+],
+[
+"abuelo",
+"Easy. When you're bluffing, you smile.",
+0.4,
+{
+"tono": "[amused]"
+}
+]
+],
+"a": [
+{
+"q": "abuelo",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoHabla"
+],
+[
+2,
+"sentadoManos"
+],
+[
+4,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"feliz"
+],
+[
+4,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+2,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"feliz"
+],
+[
+2,
+"triste"
+],
+[
+3,
+"duda"
+],
+[
+4.5,
+"sorpresa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"colores": "quieto",
+"frente": "ajedrez",
+"cam": [
+1,
+960,
+540,
+1.2,
+960,
+560
+],
+"s": [
+[
+"parque",
+0,
+0.4,
+40
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"This Sunday, though, you're tired. It's cold. And he calls to ask if you're coming.",
+0
+],
+[
+"leo",
+"I can't, Grandpa. I'm really sick.",
+0,
+{
+"tono": "[tired]"
+}
+],
+[
+"abuelo",
+"Oh. Then you rest, kid. The board isn't going anywhere.",
+0,
+{
+"tono": "[gentle]"
+}
+],
+[
+"N",
+"He believes you, of course. So you spend that Sunday in bed, with a fever of a hundred and three.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"movil"
+],
+[
+1,
+"movil"
+],
+[
+3,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"triste"
+],
+[
+3,
+"cansado"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 21,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 3
+}
+],
+"musica": "comedia",
+"h": "tarde",
+"cam": [
+1.02,
+960,
+540,
+1.3,
+900,
+480
+],
+"s": [
+[
+"telefono",
+0,
+0.4,
+2
+],
+[
+"tos",
+3,
+0.5
+]
+]
+},
+{
+"f": "colina",
+"n": [
+[
+"N",
+"On Wednesday, your dad calls.",
+0.5,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"There's no other Sunday.",
+1.0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 560,
+"y": 960,
+"p": [
+[
+0,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.6
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 1380,
+"y": 960,
+"gira": true,
+"p": [
+[
+0,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.6
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "lluvia"
+}
+],
+"musica": "emotiva",
+"cam": [
+1.0,
+960,
+540,
+1.2,
+960,
+600
+],
+"s": [
+[
+"lluvia",
+0,
+0.45,
+30
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"You know what you try first. Anyone would.",
+0
+],
+[
+"leo",
+"Danny. He's not dead. He's at the park. He's setting up the board.",
+0,
+{
+"tono": "[pleading]"
+}
+],
+[
+"N",
+"Danny has believed every single thing you've ever told him. And he wants to believe this one more than anything.",
+0
+],
+[
+"N",
+"But he was standing next to you, in the rain.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"dani",
+"I'm sorry, man.",
+0.6,
+{
+"tono": "[sad]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"panico"
+],
+[
+3,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1280,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"pensar"
+],
+[
+4,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+4,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.02,
+960,
+540,
+1.2,
+960,
+520
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"On Friday you go back to work. And Maya asks you the question.",
+0
+],
+[
+"marta",
+"Hey. Are you okay?",
+0,
+{
+"tono": "[gently]"
+}
+],
+[
+"N",
+"And you say it. The one you tell every day. The one everybody tells.",
+0
+],
+[
+"leo",
+"I'm fine.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"And she believes you.",
+0.8,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"hundido"
+],
+[
+3,
+"quieto"
+],
+[
+4.5,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+3,
+"triste"
+],
+[
+4.6,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+4.6,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "marta",
+"x": 1270,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+4,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+4,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 22,
+"rotulos": [
+"LIES TOLD"
+],
+"l": 4.5
+}
+],
+"musica": "emotiva",
+"golpe": 4.6,
+"cam": [
+1.05,
+960,
+540,
+1.5,
+720,
+460
+],
+"s": [
+[
+"impacto",
+4.6,
+0.7
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"It's like somebody turned off a faucet. You feel fine. You feel completely, perfectly fine.",
+0
+],
+[
+"N",
+"You walk past the park. You don't even slow down.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"camina": 1,
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "FINE",
+"x": 960,
+"y": 220,
+"tam": 170,
+"color": "#7be08a",
+"l": 0.3,
+"hasta": 1
+}
+],
+"musica": "comedia",
+"mueve": 1,
+"s": [
+[
+"calle",
+0,
+0.35,
+30
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"You watch the saddest movie ever made. The dog dies. You eat your popcorn.",
+0
+],
+[
+"N",
+"Mom shows you a photo of Grandpa holding you, the day you were born. You say: nice sweater.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 940,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0
+]
+],
+[
+1,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 9: FINE",
+"x": 960,
+"y": 190,
+"tam": 120,
+"color": "#7be08a",
+"hasta": 1
+},
+{
+"t": "cartel",
+"txt": "DAY 14: FINE",
+"x": 960,
+"y": 190,
+"tam": 120,
+"color": "#7be08a",
+"l": 1
+}
+],
+"musica": "comedia",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.3,
+900,
+480
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"Your boss gives you a promotion, for having such a great attitude. Everyone claps. The flowers from the funeral are drying up on your desk. You throw them out, and you're whistling.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 800,
+"y": 940,
+"p": [
+[
+0,
+"arriba"
+],
+[
+0.55,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+],
+[
+0.5,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+0.7,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 17: FINE",
+"x": 960,
+"y": 150,
+"tam": 110,
+"color": "#7be08a"
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.35,
+820,
+490
+],
+"s": [
+[
+"oficina",
+0,
+0.3,
+30
+],
+[
+"aplausos",
+0.3,
+0.4,
+4
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"On day nineteen, you find a chess piece in your coat pocket. A white pawn. He must have put it there.",
+0
+],
+[
+"N",
+"You look at it for a long time. You know you should be feeling something. It's like pressing on a tooth, after the dentist.",
+0
+],
+[
+"N",
+"And you'd give the whole million to have it hurt.",
+0.5,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 860,
+"y": 930,
+"obj": "peon",
+"p": [
+[
+0,
+"movil"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"normal"
+],
+[
+2,
+"normal"
+]
+],
+"m": [
+[
+0,
+[
+0.6,
+0.8
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.55,
+880,
+560
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"But you know the trick. To undo a lie, tell the opposite one. You just have to say: I'm not okay.",
+0
+],
+[
+"N",
+"And somebody has to believe you.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"p": [
+[
+0,
+"pensar"
+],
+[
+1,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"feliz"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "I'M FINE",
+"x": 470,
+"y": 300,
+"tam": 110,
+"color": "#7be08a",
+"l": 0.2
+},
+{
+"t": "cartel",
+"txt": "I'M NOT OKAY",
+"x": 1420,
+"y": 300,
+"tam": 100,
+"color": "#ff6b5e",
+"rot": 3,
+"l": 0.65
+}
+],
+"musica": "emotiva",
+"colores": [
+"#16324f",
+"#2f7fae"
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"leo",
+"I'm not okay.",
+0
+],
+[
+"jefe",
+"Ha! Look at that smile. You're doing great, kid.",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"N",
+"Danny says you look better than ever. Samir gives you a free kebab. Maya believes half of what you say. Not this half.",
+0
+],
+[
+"N",
+"You did such a good job of being fine, that nobody can see anything else.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+3,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"arriba"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"feliz"
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"cam": [
+1.02,
+960,
+540,
+1.4,
+740,
+470
+],
+"s": [
+[
+"oficina",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"That night, you go to your dad's house. He's sitting alone with the lights off. The chessboard is on the table. Nobody has touched it.",
+0
+],
+[
+"leo",
+"Dad. I'm not okay.",
+0,
+{
+"tono": "[flat]"
+}
+],
+[
+"N",
+"You're grinning when you say it. You can't help it. You look like a toothpaste ad.",
+0
+],
+[
+"N",
+"And your dad looks at you. For a long time.",
+0.4,
+{
+"tono": "[softly]"
+}
+],
+[
+"padre",
+"I know, son. You're smiling.",
+1.0,
+{
+"tono": "[gently]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"hundido"
+],
+[
+3,
+"quieto"
+],
+[
+4,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.6
+]
+],
+[
+2,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 680,
+"y": 900,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+4.6,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "negro",
+"op": 0.25
+}
+],
+"musica": "emotiva",
+"h": "noche",
+"frente": "ajedrez",
+"cam": [
+1.02,
+960,
+540,
+1.4,
+960,
+520
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"And it hits you. All nineteen days of it, at once.",
+0,
+{
+"tono": "[emotional]"
+}
+],
+[
+"N",
+"The park. The four hundred and twelve games. The Sunday you stayed in bed.",
+0,
+{
+"tono": "[emotional]"
+}
+],
+[
+"leo",
+"I told him I was sick. I wasn't sick, Dad. I was just tired.",
+0,
+{
+"tono": "[crying]"
+}
+],
+[
+"padre",
+"He knew.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"padre",
+"He called me right after. He said: the kid's a terrible liar. Good for him, he needs the rest.",
+0.8,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1120,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"abrazo"
+],
+[
+3,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"llora"
+],
+[
+3,
+"triste"
+],
+[
+4,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 800,
+"y": 930,
+"p": [
+[
+0,
+"hundido"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"llora"
+],
+[
+3,
+"sorpresa"
+],
+[
+4.5,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "negro",
+"op": 0.25
+}
+],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.2,
+960,
+540,
+1.5,
+960,
+500
+]
+},
+{
+"f": "pasillo",
+"n": [
+[
+"N",
+"Which means he never believed you. So it never came from the lie.",
+0
+],
+[
+"N",
+"You really were sick that Sunday. You couldn't have gone. There was no lie to undo.",
+0.8,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 1010,
+"e": 0.62,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+0.6,
+"sorpresa"
+],
+[
+1.4,
+"llorafeliz"
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"cam": [
+1.0,
+960,
+540,
+1.25,
+960,
+640
+]
+},
+{
+"f": "parque",
+"n": [
+[
+"N",
+"You never find out if the power is gone. You just stop using it. Mostly.",
+0
+],
+[
+"N",
+"On Sunday, you and your dad go to the park, and set up the board.",
+0
+],
+[
+"leo",
+"You're pretty good at this, Dad.",
+0
+],
+[
+"N",
+"He's awful. He was awful.",
+0
+],
+[
+"padre",
+"Checkmate.",
+0,
+{
+"tono": "[surprised]"
+}
+],
+[
+"N",
+"Four hundred and thirteen.",
+0.5,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+4,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"risa"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"sorpresa"
+],
+[
+5,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+2,
+"sentadoHabla"
+],
+[
+4,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"listo"
+],
+[
+3,
+"listo"
+],
+[
+4,
+"panico"
+],
+[
+5,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "413 - 0",
+"x": 960,
+"y": 200,
+"tam": 140,
+"l": 5
+}
+],
+"musica": "comedia",
+"colores": "quieto",
+"frente": "ajedrez",
+"cam": [
+1,
+960,
+540,
+1.25,
+960,
+540
+],
+"s": [
+[
+"parque",
+0,
+0.4,
+40
+],
+[
+"impacto_comico",
+4.9,
+0.4
+]
+]
+},
+{
+"f": "parque",
+"n": [
+[
+"N",
+"What about you? What's the lie you tell the most?",
+0
+],
+[
+"N",
+"And if you told the truth tomorrow: who would believe you?",
+0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+1,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "abuelo",
+"x": 965,
+"y": 880,
+"e": 0.9,
+"op": 0.35,
+"gris": 1,
+"l": 1,
+"p": [
+[
+0,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+]
+}
+],
+"o": [
+{
+"t": "negro",
+"l": 1.95,
+"dur": 3.5
+}
+],
+"musica": "emotiva",
+"colores": "quieto",
+"frente": "ajedrez",
+"cam": [
+1.3,
+960,
+560,
+1.0,
+960,
+540
+],
+"s": [
+[
+"parque",
+0,
+0.35,
+20
+]
+]
+}
+]
+}

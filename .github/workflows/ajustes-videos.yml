@@ -1,0 +1,20 @@
+name: Ajustes y estado de vídeos
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["docs/ollie-ajustes.json"]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  ajustes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/ajustes_videos.py

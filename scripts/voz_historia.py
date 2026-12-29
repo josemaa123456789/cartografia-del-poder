@@ -32,7 +32,7 @@ EFECTOS = {  # nombre: (descripción, segundos, en bucle)
     "calle": ("Calm city street ambience, daytime, distant traffic", 10, True), "plancha": ("Kebab shop ambience, meat sizzling on a grill", 10, True),
     "oficina": ("Quiet office ambience, soft keyboards", 10, True), "risas": ("Two men chuckling in an office", 3, False),
     "murmullo": ("Diplomatic conference hall, low crowd murmur", 10, True), "aplausos": ("Conference audience applause and cheering", 8, False),
-    "fiesta": ("Group of friends suddenly shouting surprise at a birthday party, party horns, cheering", 3, False), "puerta": ("House front door opens with keys jingling", 2, False), "parque": ("Park in late afternoon, birds, light breeze", 10, True),
+    "lluvia": ("Steady soft rain on grass and umbrellas, somber", 10, True), "caja": ("Cash register cha-ching, bright cartoon", 1.2, False), "tos": ("Man coughing and sniffling, sick, comedic", 2, False), "helicoptero": ("Helicopter flying overhead with excited street crowd", 8, True), "fiesta": ("Group of friends suddenly shouting surprise at a birthday party, party horns, cheering", 3, False), "puerta": ("House front door opens with keys jingling", 2, False), "parque": ("Park in late afternoon, birds, light breeze", 10, True),
     "bici": ("Bicycle rolling, freewheel clicking", 7, False), "ronquido": ("Man snoring once, comedic", 2.5, False),
     "super": ("Supermarket ambience, checkout beeps, shopping carts", 10, True), "telefono": ("Mobile phone vibrating on a table", 2, False),
     "reloj_pared": ("Slow wall clock ticking in a quiet room", 10, True), "interruptor": ("Light switch click, close", 0.5, False)}

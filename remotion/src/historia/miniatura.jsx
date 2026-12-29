@@ -11,3 +11,10 @@ export const Miniatura = () => <svg viewBox="0 0 1280 720" width="1280" height="
   {[...Array(46)].map((_, i) => { const a = (i * 97) % 340, b = (i * 61) % 560; return <rect key={i} x={890 + a} y={110 + b} width={14 + (i % 4) * 9} height={14 + (i % 4) * 9} fill={['#b85a86', '#e6e0f0', '#f5c9a0'][i % 3]} opacity={1 - a / 420} transform={`rotate(${i * 31} ${890 + a} ${110 + b})`} />; })}
   <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke"><text fontFamily="Titular" x={955} y={132} textAnchor="middle" fontSize={106} strokeWidth={24} fill="#fff" transform="rotate(-3 955 128)">WHO IS SHE?</text></g>
 </svg>;
+
+// Episodio 2: la jirafa que Ollie se acaba de inventar está detrás de él.
+import {Jirafa} from './motor.jsx';
+export const MiniaturaMentira = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><defs><radialGradient id="fm2" cx=".35" cy=".5" r=".9"><stop offset="0" stopColor="#6fd6ff" /><stop offset="1" stopColor="#1f6fd0" /></radialGradient></defs><rect width="1280" height="720" fill="url(#fm2)" />
+  <g transform="translate(1330 1730) scale(-1.55 1.55)"><Jirafa t={0.2} /></g>
+  <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.3]} t={0.3} x={330} y={1110} escala={1.75} sombra={false} />
+  <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke" textAnchor="middle"><text fontFamily="Titular" x={850} y={655} fontSize={120} strokeWidth={26} fill="#ffc93c" transform="rotate(-3 840 640)">I MADE IT UP</text></g></svg>;

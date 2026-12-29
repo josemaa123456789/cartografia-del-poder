@@ -9,6 +9,7 @@ export const REPARTO = {
   marta:  {piel: '#ffd2b8', pelo: '#c4532d', peinado: 'melena', ropa: '#6b5bd2', ropa2: '#fff', pantalon: '#26304d', zapato: '#e8453c'},
   padre:  {piel: '#f6c79a', pelo: '#6b5a50', peinado: 'calvo', ropa: '#4b7fa8', ropa2: '#dcefff', pantalon: '#5a4b3c', zapato: '#3a2f28', bigote: true, ancho: 1.15},
   abuela: {piel: '#f7cfae', pelo: '#e9e6f2', peinado: 'mono', ropa: '#b85a86', ropa2: '#ffe3ef', pantalon: '#7c4562', zapato: '#4d3344', gafas: true, falda: true, alto: 0.86},
+  abuelo: {piel: '#f3c6a0', pelo: '#e4e1ec', peinado: 'calvo', ropa: '#6f7f4f', ropa2: '#fff7e0', pantalon: '#5a4b3c', zapato: '#3a2f28', gafas: true, bigote: true, alto: 0.93, ancho: 1.08},
   samir:  {piel: '#c68b5c', pelo: '#241c1c', peinado: 'corto', ropa: '#f4f4f4', ropa2: '#e8453c', pantalon: '#3b3b4d', zapato: '#222', bigote: true, delantal: true, ancho: 1.08},
   paco:   {piel: '#ffc9a3', pelo: '#8a8a94', peinado: 'corto', ropa: '#dfeaf2', ropa2: '#2f6fb0', pantalon: '#2f4a7a', zapato: '#2f6f52', delantal: true, gorro: true, ancho: 1.2},
   kenji:  {piel: '#f3cfa2', pelo: '#2a2a30', peinado: 'corto', ropa: '#ffffff', ropa2: '#1d1d24', pantalon: '#ffffff', zapato: '#f3cfa2'},
@@ -164,7 +165,7 @@ export const Personaje = ({quien, pose, cara = 'normal', abre = 0, mira = [0, 0]
           {(quien === 'delegada' || quien === 'delegado') && <path d={`M-20 ${hy - 18} L0 ${hy + 44} L20 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} />}
           {quien === 'delegado' && <path d={`M-7 ${hy - 10} L7 ${hy - 10} L11 ${hy + 50} L0 ${hy + 64} L-11 ${hy + 50}Z`} fill={l.ropa2} {...T} strokeWidth={4} />}
           {quien === 'kenji' && <g><path d={`M-34 ${hy - 16} L14 -30 M34 ${hy - 16} L-14 -30`} {...T} fill="none" /><rect x={-62} y={-30} width={124} height={20} fill={l.ropa2} {...T} strokeWidth={4} /></g>}
-          {['marta', 'padre', 'dani', 'abuela'].includes(quien) && <path d={`M-26 ${hy - 20} Q0 ${hy + 12} 26 ${hy - 20}`} fill={l.ropa2} {...T} strokeWidth={5} />}
+          {['marta', 'padre', 'dani', 'abuela', 'abuelo'].includes(quien) && <path d={`M-26 ${hy - 20} Q0 ${hy + 12} 26 ${hy - 20}`} fill={l.ropa2} {...T} strokeWidth={5} />}
           {/* cabeza */}
           <g transform={`translate(${mira[0] * 3} ${hy - 118 + resp * 0.5}) rotate(${(P.cab || 0) + Math.sin(t * 1.3 + semilla) * 1.2})`}>
             <PeloAtras l={l} />
