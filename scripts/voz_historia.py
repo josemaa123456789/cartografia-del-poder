@@ -32,7 +32,7 @@ EFECTOS = {  # nombre: (descripción, segundos, en bucle)
     "calle": ("Calm city street ambience, daytime, distant traffic", 10, True), "plancha": ("Kebab shop ambience, meat sizzling on a grill", 10, True),
     "oficina": ("Quiet office ambience, soft keyboards", 10, True), "risas": ("Two men chuckling in an office", 3, False),
     "murmullo": ("Diplomatic conference hall, low crowd murmur", 10, True), "aplausos": ("Conference audience applause and cheering", 8, False),
-    "puerta": ("House front door opens with keys jingling", 2, False), "parque": ("Park in late afternoon, birds, light breeze", 10, True),
+    "fiesta": ("Group of friends suddenly shouting surprise at a birthday party, party horns, cheering", 3, False), "puerta": ("House front door opens with keys jingling", 2, False), "parque": ("Park in late afternoon, birds, light breeze", 10, True),
     "bici": ("Bicycle rolling, freewheel clicking", 7, False), "ronquido": ("Man snoring once, comedic", 2.5, False),
     "super": ("Supermarket ambience, checkout beeps, shopping carts", 10, True), "telefono": ("Mobile phone vibrating on a table", 2, False),
     "reloj_pared": ("Slow wall clock ticking in a quiet room", 10, True), "interruptor": ("Light switch click, close", 0.5, False)}
@@ -63,15 +63,19 @@ def onda(f):
     return np.frombuffer(b, "<f4").reshape(-1, 2)
 
 
+IDIOMA = "es"
+
+
 def locutar(i, frase, previa, modelo):
     q, txt = frase[0], frase[1]
     d = frase[3] if len(frase) > 3 else {}
-    lee = leer_como(d.get("lee", txt))
+    lee = d.get("lee", txt)
+    if IDIOMA == "es": lee = leer_como(lee)
     if d.get("tono") and modelo != "eleven_multilingual_v2":
         lee = d["tono"] + " " + lee
     cuerpo = {"text": lee, "model_id": modelo, "seed": 77, "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}}
     if modelo != "eleven_multilingual_v2":
-        cuerpo["language_code"] = d.get("idioma", "es")
+        cuerpo["language_code"] = d.get("idioma", IDIOMA)
     else:
         cuerpo["previous_text"] = previa
     ruta = f"/v1/text-to-speech/{VOCES[q]}/with-timestamps?output_format=mp3_44100_128"
@@ -98,7 +102,9 @@ def locutar(i, frase, previa, modelo):
 
 
 def main(carpeta):
+    global IDIOMA
     h = json.loads((R / carpeta / "historia.json").read_text(encoding="utf-8"))
+    IDIOMA = h.get("idioma", "es"); VOCES.update(h.get("voces", {}))   # cada historia puede traer su idioma y sus voces
     frases = [f for p in h["planos"] for f in p["n"]]
     modelo = None
     for m in MODELOS:   # el primero que acepte la cuenta

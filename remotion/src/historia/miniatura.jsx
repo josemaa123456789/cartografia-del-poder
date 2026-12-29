@@ -9,5 +9,5 @@ export const Miniatura = () => <svg viewBox="0 0 1280 720" width="1280" height="
   <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, 0]} t={0.3} x={330} y={1090} escala={1.75} sombra={false} />
   <g mask="url(#mb)"><Personaje quien="abuela" pose={p('hablar')} cara="triste" mira={[-1, 0]} t={0.3} x={860} y={1060} escala={1.7} gira sombra={false} /></g>
   {[...Array(46)].map((_, i) => { const a = (i * 97) % 340, b = (i * 61) % 560; return <rect key={i} x={890 + a} y={110 + b} width={14 + (i % 4) * 9} height={14 + (i % 4) * 9} fill={['#b85a86', '#e6e0f0', '#f5c9a0'][i % 3]} opacity={1 - a / 420} transform={`rotate(${i * 31} ${890 + a} ${110 + b})`} />; })}
-  <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke"><text fontFamily="Titular" x={955} y={132} textAnchor="middle" fontSize={118} strokeWidth={24} fill="#fff" transform="rotate(-3 955 128)">¿QUIÉN ES?</text></g>
+  <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke"><text fontFamily="Titular" x={955} y={132} textAnchor="middle" fontSize={106} strokeWidth={24} fill="#fff" transform="rotate(-3 955 128)">WHO IS SHE?</text></g>
 </svg>;

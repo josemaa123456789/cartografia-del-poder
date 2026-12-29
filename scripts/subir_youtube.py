@@ -88,8 +88,8 @@ def main(carpeta, video, miniatura=None):
             "description": meta["descripcion"][:5000],
             "tags": meta.get("etiquetas", []),
             "categoryId": str(meta.get("categoria", 27)),  # 27 = Educación
-            "defaultLanguage": "es",
-            "defaultAudioLanguage": "es",
+            "defaultLanguage": meta.get("idioma", "es"),
+            "defaultAudioLanguage": meta.get("idioma", "es"),
         },
         "status": estado,
     }

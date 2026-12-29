@@ -8,11 +8,11 @@ from faster_whisper import WhisperModel
 sys.path.insert(0, str(Path(__file__).parent))
 from voz import norm
 video, voz, tm, out = sys.argv[1:]; out = Path(out); out.mkdir(parents=True, exist_ok=True)
-F = json.load(open(tm))["frases"]; a, sr = sf.read(voz, dtype="float32"); m = WhisperModel("small", device="cpu", compute_type="int8")
+F = json.load(open(tm))["frases"]; idioma = json.load(open(Path(tm).with_name("historia.json"))).get("idioma", "es"); a, sr = sf.read(voz, dtype="float32"); m = WhisperModel("small", device="cpu", compute_type="int8")
 L = []
 for i, f in enumerate(F):
     x = a[max(0, int((f["s"] - .08) * sr)):int((f["e"] + .08) * sr)]
-    o = " ".join(s.text.strip() for s in m.transcribe(np.pad(x, 4000), language="es", beam_size=3)[0])
+    o = " ".join(s.text.strip() for s in m.transcribe(np.pad(x, 4000), language=idioma, beam_size=3)[0])
     r = difflib.SequenceMatcher(None, "".join(map(norm, f["txt"].split())), "".join(map(norm, o.split()))).ratio()
     ppm = len(f["txt"].split()) / (f["e"] - f["s"]) * 60
     L.append(f"{'!!' if r < .88 else '  '} {i:3d} {f['s']:6.1f} {f['q']:8s} {r:.2f} {ppm:4.0f}ppm | {f['txt']}" + (f"  || OÍDO: {o}" if r < .88 else ""))

@@ -1,0 +1,4319 @@
+{
+"titulo": "What If You Learned a New Language Every Night, But Forgot Someone You Love?",
+"version": 1,
+"idioma": "en",
+"voces": {
+"N": "VCgLBmBjldJmfphyB8sZ",
+"leo": "yl2ZDV1MzN4HbQJbMihG",
+"dani": "6OzrBCQf8cjERkYgzSg8",
+"padre": "pCL8Ua4MoAGISUaDmw69",
+"marta": "WtA85syCrJwasGeHGH2p",
+"samir": "q0IMILNRPxOgtBTS4taI",
+"delegado": "1riC9LCgsmhq4ZULTvAz",
+"abuela": "5u41aNhyCU6hXOcjPPv0",
+"madre": "A0g6t0RQc9zkMPsGNEIG"
+},
+"planos": [
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"Your alarm goes off. You slap it, and you yell at it to shut up.",
+0
+],
+[
+"leo",
+"Urusai!",
+0,
+{
+"lee": "うるさい！",
+"idioma": "ja",
+"tono": "[shouting]"
+}
+],
+[
+"N",
+"That's Japanese.",
+0
+],
+[
+"N",
+"You don't speak Japanese.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 860,
+"y": 930,
+"p": [
+[
+0,
+"susto"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"enfado"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+0,
+0
+]
+]
+],
+"salta": 1
+}
+],
+"o": [
+{
+"t": "reloj",
+"txt": "7:00",
+"x": 420,
+"y": 300,
+"hasta": 2
+},
+{
+"t": "globo",
+"txt": "うるさい！",
+"x": 1130,
+"y": 200,
+"raro": true,
+"tam": 80,
+"px": -90,
+"l": 1,
+"hasta": 3
+}
+],
+"musica": "comedia",
+"golpe": 1,
+"cam": [
+1.05,
+960,
+540,
+1.32,
+900,
+470
+],
+"s": [
+[
+"alarma",
+0,
+0.5,
+2.4
+],
+[
+"golpe",
+0.42,
+0.9
+],
+[
+"impacto",
+3,
+0.5
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"Starting today, every single morning, you're going to wake up fluent in a new language. Perfect grammar. Perfect accent.",
+0
+],
+[
+"N",
+"But every language that moves in kicks something out of your head.",
+0
+],
+[
+"N",
+"And it's not the multiplication tables. It's a person.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"pensar"
+],
+[
+2,
+"susto"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "globo",
+"txt": "Hola",
+"x": 420,
+"y": 300,
+"l": 0.2,
+"hasta": 1,
+"cola": 60
+},
+{
+"t": "globo",
+"txt": "こんにちは",
+"x": 1500,
+"y": 280,
+"raro": true,
+"l": 0.4,
+"hasta": 1,
+"cola": -90
+},
+{
+"t": "globo",
+"txt": "مرحبا",
+"x": 380,
+"y": 600,
+"raro": true,
+"l": 0.55,
+"hasta": 1,
+"cola": 90
+},
+{
+"t": "globo",
+"txt": "Bonjour",
+"x": 1520,
+"y": 600,
+"l": 0.7,
+"hasta": 1,
+"cola": -90
+},
+{
+"t": "cartel",
+"txt": "+1 LANGUAGE",
+"x": 470,
+"y": 330,
+"tam": 104,
+"l": 1
+},
+{
+"t": "cartel",
+"txt": "-1 PERSON",
+"x": 1440,
+"y": 330,
+"tam": 110,
+"color": "#ff6b5e",
+"rot": 3,
+"l": 2
+}
+],
+"musica": "comedia",
+"golpe": 2,
+"s": [
+[
+"impacto",
+2,
+0.7
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"You don't know that yet, though. It's day one, and you're having a great time.",
+0
+],
+[
+"N",
+"You put on an anime with no subtitles, and find out the translators have been lying to you for years.",
+0
+],
+[
+"leo",
+"They weren't rivals! They were cousins!",
+0,
+{
+"tono": "[excited]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 820,
+"y": 930,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"movil"
+],
+[
+2,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"enfado"
+]
+],
+"obj": "movil",
+"salta": 0.3
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 1",
+"x": 420,
+"y": 170,
+"hasta": 1
+},
+{
+"t": "marcador",
+"idiomas": 1,
+"olvidados": "?",
+"l": 1
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.15,
+860,
+520
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"At work, you spend ten minutes on the phone with the client from Osaka, laughing about your boss.",
+0
+],
+[
+"N",
+"Your boss is laughing too. He has no idea why.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 640,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"risa"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 1,
+"olvidados": "?"
+}
+],
+"musica": "comedia",
+"s": [
+[
+"oficina",
+0,
+0.3,
+30
+],
+[
+"risas",
+1,
+0.35,
+3
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"Day two. Arabic.",
+0
+],
+[
+"N",
+"You go out for a kebab, and the owner greets you like he's known you your whole life.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"camina": 1,
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 2",
+"x": 420,
+"y": 190,
+"hasta": 1
+},
+{
+"t": "marcador",
+"idiomas": 2,
+"olvidados": "?",
+"l": 1
+}
+],
+"musica": "comedia",
+"mueve": 1,
+"s": [
+[
+"calle",
+0,
+0.35,
+30
+]
+]
+},
+{
+"f": "kebab",
+"n": [
+[
+"samir",
+"Ollie, my friend! The usual?",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"N",
+"You have never seen this man before.",
+0
+],
+[
+"N",
+"You answer him in Arabic, to be polite, and he almost drops the knife.",
+0
+],
+[
+"samir",
+"Three years you come here. Three years! And only now you tell me you speak Arabic?",
+0,
+{
+"tono": "[incredulous]"
+}
+],
+[
+"N",
+"Three years, he says. Poor guy. He must be thinking of someone else.",
+0
+]
+],
+"a": [
+{
+"q": "samir",
+"x": 1330,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"jarras"
+],
+[
+2,
+"susto"
+],
+[
+3,
+"hablar"
+],
+[
+4,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"feliz"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"sorpresa"
+],
+[
+4,
+"duda"
+]
+],
+"salta": 2.6
+},
+{
+"q": "leo",
+"x": 620,
+"y": 960,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"quieto"
+],
+[
+4,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"feliz"
+],
+[
+4,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "globo",
+"txt": "شكراً يا صديقي",
+"x": 660,
+"y": 315,
+"tam": 66,
+"raro": true,
+"l": 2,
+"hasta": 2.7
+},
+{
+"t": "marcador",
+"idiomas": 2,
+"olvidados": "?"
+}
+],
+"musica": "comedia",
+"frente": "mostrador",
+"cam": [
+1.02,
+960,
+540,
+1.14,
+1000,
+560
+],
+"s": [
+[
+"plancha",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"Day three, Finnish. Day four, Portuguese. Day five, Irish, which makes you weirdly emotional, and you can't explain why.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 970,
+"e": 1.05,
+"p": [
+[
+0,
+"jarras"
+],
+[
+0.33,
+"arriba"
+],
+[
+0.6,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.33,
+"risa"
+],
+[
+0.6,
+"llorafeliz"
+]
+],
+"salta": 0.6
+}
+],
+"o": [
+{
+"t": "globo",
+"txt": "Hyvää huomenta",
+"x": 420,
+"y": 330,
+"hasta": 0.25,
+"cola": 90
+},
+{
+"t": "globo",
+"txt": "Bom dia!",
+"x": 1480,
+"y": 330,
+"l": 0.25,
+"hasta": 0.45,
+"cola": -90
+},
+{
+"t": "globo",
+"txt": "Dia dhuit!",
+"x": 430,
+"y": 330,
+"l": 0.45,
+"cola": 90
+},
+{
+"t": "marcador",
+"idiomas": 5,
+"olvidados": "?"
+}
+],
+"musica": "comedia",
+"colores": [
+"#0f4c5c",
+"#2fae9a"
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"The trouble starts with the coffee.",
+0
+],
+[
+"marta",
+"Hey, Ollie, have you seen my stapler?",
+0,
+{
+"tono": "[casual]"
+}
+],
+[
+"N",
+"She's nice. She has red hair. And you have absolutely no idea who she is.",
+0
+],
+[
+"leo",
+"Sorry, are you new here?",
+0
+],
+[
+"N",
+"She laughs. Then she sees your face, and she stops laughing.",
+0
+],
+[
+"marta",
+"Ollie… I've been sitting next to you for four years.",
+0,
+{
+"tono": "[hurt]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"obj": "cafe",
+"p": [
+[
+0,
+"pensar"
+],
+[
+1,
+"quieto"
+],
+[
+3,
+"hablar"
+],
+[
+4,
+"quieto"
+],
+[
+5,
+"susto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"normal"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"feliz"
+],
+[
+4,
+"duda"
+],
+[
+5,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0
+]
+],
+[
+1,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "marta",
+"x": 1290,
+"y": 940,
+"de": 2050,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"jarras"
+],
+[
+4,
+"quieto"
+],
+[
+5,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+3.7,
+"risa"
+],
+[
+4.5,
+"duda"
+],
+[
+5,
+"triste"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "?",
+"x": 1290,
+"y": 130,
+"tam": 150,
+"l": 2,
+"hasta": 3,
+"rot": 8
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.24,
+980,
+480
+],
+"golpe": 5,
+"s": [
+[
+"oficina",
+0,
+0.3,
+40
+],
+[
+"frenazo",
+5,
+0.6
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"You open your photos. There she is. With you at the beach. With you at her wedding. With you, dressed as a shrimp.",
+0
+],
+[
+"N",
+"You remember all of it. The beach. The wedding. The shrimp.",
+0
+],
+[
+"N",
+"But in your head, there's nobody standing next to you.",
+0,
+{
+"tono": "[serious]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960
+}
+],
+"o": [
+{
+"t": "movil",
+"titulo": "Photos",
+"con": "marta",
+"borradas": [],
+"hasta": 2
+},
+{
+"t": "movil",
+"titulo": "Photos",
+"con": "marta",
+"borradas": [
+0,
+1,
+2,
+3,
+4,
+5
+],
+"l": 2
+}
+],
+"musica": "comedia",
+"golpe": 2,
+"s": [
+[
+"impacto",
+2,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"That night you buy a notebook, and write down everyone who matters, just in case.",
+0
+],
+[
+"N",
+"Mom. Dad. Grandma Rose. And Danny, your best friend, who you owe twenty dollars.",
+0
+],
+[
+"N",
+"Danny finds the notebook, and adds a zero.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960
+}
+],
+"o": [
+{
+"t": "cuaderno",
+"titulo": "DO NOT FORGET",
+"lineas": [
+{
+"txt": "Mom: can't sing. Never tell her",
+"l": 1
+},
+{
+"txt": "Dad: snores. Taught me to bike",
+"l": 1.15
+},
+{
+"txt": "Grandma Rose: care home, room 12",
+"l": 1.3
+},
+{
+"txt": "Danny: I owe him $20",
+"l": 1.55
+},
+{
+"txt": "($200. Signed: Danny)",
+"l": 2.4,
+"color": "#2fae7a"
+}
+]
+}
+],
+"musica": "comedia",
+"h": "noche"
+},
+{
+"f": "salon",
+"n": [
+[
+"dani",
+"Let me get this straight. You speak Swahili, but you don't know who your dentist is?",
+0,
+{
+"tono": "[skeptical]"
+}
+],
+[
+"leo",
+"I speak twelve languages, Danny. Twelve!",
+0,
+{
+"tono": "[excited]"
+}
+],
+[
+"dani",
+"And how do you say, \"you have a problem\", in all twelve?",
+0
+],
+[
+"N",
+"You tell him, in all twelve. It sounds great in every single one.",
+0
+]
+],
+"a": [
+{
+"q": "dani",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"jarras"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"enfado"
+],
+[
+3,
+"triste"
+]
+]
+},
+{
+"q": "leo",
+"x": 650,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"arriba"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+],
+"salta": 1.5
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 12",
+"x": 960,
+"y": 170,
+"hasta": 1
+},
+{
+"t": "marcador",
+"idiomas": 12,
+"olvidados": 12,
+"l": 1
+}
+],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"impacto_comico",
+3.8,
+0.4
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"Day sixteen. You come home, the lights snap on, and seven strangers scream at you.",
+0
+],
+[
+"leo",
+"Take the TV! Just take it!",
+0,
+{
+"tono": "[panicked]"
+}
+],
+[
+"dani",
+"Ollie. It's a surprise party.",
+0
+],
+[
+"leo",
+"Oh! For who?",
+0,
+{
+"tono": "[whispering]"
+}
+],
+[
+"dani",
+"For you, man. It's your birthday.",
+0,
+{
+"tono": "[sad]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 420,
+"y": 950,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.6,
+"susto"
+],
+[
+1,
+"arriba"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"hablar"
+],
+[
+4,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+0.6,
+"panico"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"feliz"
+],
+[
+4,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+],
+"salta": 0.6
+},
+{
+"q": "dani",
+"x": 790,
+"y": 960,
+"gira": true,
+"l": 1.8,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"cabeza"
+],
+[
+4,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+4,
+"triste"
+]
+]
+}
+],
+"o": [
+{
+"t": "gente",
+"n": 7,
+"caras": [
+"risa",
+"feliz",
+"risa"
+],
+"atras": true,
+"l": 0.55
+},
+{
+"t": "cartel",
+"txt": "SURPRISE!",
+"x": 1180,
+"y": 230,
+"tam": 150,
+"l": 0.6,
+"hasta": 1.9
+},
+{
+"t": "cartel",
+"txt": "DAY 16",
+"x": 420,
+"y": 190,
+"hasta": 0.55
+},
+{
+"t": "marcador",
+"idiomas": 16,
+"olvidados": 16,
+"l": 2
+}
+],
+"musica": "comedia",
+"h": "noche",
+"golpe": 0.6,
+"s": [
+[
+"fiesta",
+0.58,
+0.6,
+2.5
+],
+[
+"frenazo",
+2,
+0.5
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"They sing to you. Seven people who know your middle name, your worst haircut, and what you're allergic to.",
+0
+],
+[
+"N",
+"You blow out the candles and thank each of them in a different language. They think it's a bit.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 420,
+"y": 950,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"feliz"
+],
+[
+1.8,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 790,
+"y": 960,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"duda"
+]
+]
+}
+],
+"o": [
+{
+"t": "gente",
+"n": 7,
+"caras": [
+"risa",
+"feliz",
+"risa"
+],
+"atras": true
+},
+{
+"t": "marcador",
+"idiomas": 16,
+"olvidados": 16
+}
+],
+"musica": "comedia",
+"h": "noche",
+"cam": [
+1.02,
+960,
+540,
+1.3,
+560,
+540
+]
+},
+{
+"f": "cumbre",
+"n": [
+[
+"N",
+"And then the world finds out.",
+0
+],
+[
+"N",
+"Day twenty. Two countries have spent a week on the edge of a trade war, because of a cheese.",
+0
+],
+[
+"delegado",
+"He said our cheese is a threat!",
+0,
+{
+"tono": "[outraged]"
+}
+],
+[
+"N",
+"You raise your hand.",
+0
+]
+],
+"a": [
+{
+"q": "delegado",
+"x": 560,
+"y": 850,
+"p": [
+[
+0,
+"jarras"
+],
+[
+2,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"enfado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+],
+"obj": "queso"
+},
+{
+"q": "delegada",
+"x": 1390,
+"y": 850,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+2,
+"susto"
+]
+],
+"c": [
+[
+0,
+"enfado"
+],
+[
+2,
+"sorpresa"
+]
+]
+},
+{
+"q": "leo",
+"x": 975,
+"y": 860,
+"e": 0.92,
+"p": [
+[
+0,
+"quieto"
+],
+[
+3,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"listo"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 20",
+"x": 960,
+"y": 190,
+"l": 1,
+"hasta": 2
+},
+{
+"t": "marcador",
+"idiomas": 20,
+"olvidados": 20,
+"l": 2
+}
+],
+"musica": "comedia",
+"frente": "mesa",
+"s": [
+[
+"murmullo",
+1,
+0.4,
+40
+]
+]
+},
+{
+"f": "cumbre",
+"n": [
+[
+"leo",
+"She didn't say threat. She said it's to die for. It's a compliment.",
+0,
+{
+"tono": "[calm]"
+}
+],
+[
+"N",
+"Silence. Somebody tries the cheese. They hug.",
+0
+],
+[
+"N",
+"They offer you a million dollars a year. You're on every news channel. You're the most important person in the room.",
+0
+],
+[
+"N",
+"And you don't recognize a single person clapping for you.",
+0,
+{
+"tono": "[serious]"
+}
+]
+],
+"a": [
+{
+"q": "delegado",
+"x": 700,
+"y": 850,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1.6,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+1.6,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "delegada",
+"x": 1220,
+"y": 850,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1.6,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+1.6,
+"llorafeliz"
+]
+]
+},
+{
+"q": "leo",
+"x": 960,
+"y": 868,
+"e": 0.92,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"arriba"
+],
+[
+3,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"feliz"
+],
+[
+2,
+"risa"
+],
+[
+3,
+"triste"
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 20,
+"olvidados": 20
+},
+{
+"t": "cartel",
+"txt": "$1,000,000",
+"y": 210,
+"l": 2,
+"hasta": 3
+}
+],
+"musica": "comedia",
+"frente": "mesa",
+"cam": [
+1.02,
+960,
+540,
+1.3,
+960,
+520
+],
+"s": [
+[
+"aplausos",
+1.6,
+0.5,
+8
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"Day twenty-three. There's a man in your living room.",
+0
+],
+[
+"N",
+"Bald, mustache, holding keys to your house. He opens his arms and walks towards you.",
+0
+],
+[
+"leo",
+"Hey! Stop! Who are you? I'm calling the police!",
+0,
+{
+"tono": "[panicked]"
+}
+],
+[
+"N",
+"The man stops. He looks at the notebook in your hand. And very slowly, he lowers his arms.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"padre",
+"It's Dad, son.",
+1.0,
+{
+"tono": "[sad]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1310,
+"y": 930,
+"gira": true,
+"de": 1600,
+"dur": 3,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1.5,
+"abrazo"
+],
+[
+3.4,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"triste"
+],
+[
+4,
+"llora"
+]
+]
+},
+{
+"q": "leo",
+"x": 560,
+"y": 930,
+"obj": "cuaderno",
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"susto"
+],
+[
+3,
+"quieto"
+],
+[
+4,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+1,
+"panico"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+4.5,
+[
+0,
+1
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "marcador",
+"idiomas": 23,
+"olvidados": 23,
+"hasta": 2
+}
+],
+"musica": "emotiva",
+"golpe": 2,
+"h": "tarde",
+"cam": [
+1,
+960,
+540,
+1.25,
+1000,
+500
+],
+"s": [
+[
+"puerta",
+0,
+0.6
+],
+[
+"frenazo",
+2,
+0.5
+]
+]
+},
+{
+"f": "parque",
+"n": [
+[
+"N",
+"You read the page. \"Dad. Snores. Taught me to ride a bike.\"",
+0
+],
+[
+"N",
+"And you remember that afternoon. The park, the red bike, a hand on your back that wouldn't let go.",
+0,
+{
+"tono": "[nostalgic]"
+}
+],
+[
+"N",
+"You turn your head to see who it is.",
+0
+],
+[
+"N",
+"There's nobody there.",
+1.1,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 760,
+"y": 915,
+"e": 0.95,
+"p": [
+[
+0,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"op": 0.45,
+"gris": 1,
+"l": 1,
+"hasta": 2
+},
+{
+"q": "leo",
+"x": 980,
+"y": 880,
+"e": 0.72,
+"p": [
+[
+0,
+"bici"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+-1.3,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "bici",
+"x": 960,
+"y": 905,
+"atras": true
+}
+],
+"musica": "emotiva",
+"filtro": "sepia(.35) saturate(1.1)",
+"cam": [
+1.05,
+960,
+560,
+1.4,
+960,
+640
+],
+"s": [
+[
+"parque",
+0,
+0.4,
+22
+],
+[
+"bici",
+1,
+0.35,
+7
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"Your dad stays that night. He sits down across from you, and says you can ask him anything.",
+0
+],
+[
+"leo",
+"Did I fall? Off the bike?",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"padre",
+"Eleven times. You got up twelve.",
+0.5,
+{
+"tono": "[warmly]"
+}
+],
+[
+"N",
+"You write that down too.",
+0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1290,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+2,
+"feliz"
+],
+[
+3,
+"llorafeliz"
+]
+]
+},
+{
+"q": "leo",
+"x": 640,
+"y": 930,
+"obj": "boli",
+"p": [
+[
+0,
+"hundido"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"escribir"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+3,
+[
+0,
+1
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.25,
+960,
+520
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"Solution number one: never sleep again.",
+0
+],
+[
+"N",
+"You last sixty-one hours. You wake up on the floor, speaking Hungarian.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 860,
+"y": 930,
+"obj": "cafe",
+"p": [
+[
+0,
+"susto"
+],
+[
+1,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"panico"
+],
+[
+0.5,
+"cansado"
+]
+],
+"hasta": 1.35
+},
+{
+"q": "leo",
+"x": 1190,
+"y": 850,
+"rota": -88,
+"l": 1.35,
+"c": [
+[
+0,
+"dormido"
+],
+[
+1.8,
+"sorpresa"
+]
+]
+}
+],
+"o": [
+{
+"t": "reloj",
+"txt": "61:00",
+"x": 1420,
+"y": 300
+},
+{
+"t": "zzz",
+"x": 640,
+"y": 700,
+"l": 1.35,
+"hasta": 1.8
+}
+],
+"musica": "comedia",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.25,
+860,
+560
+],
+"s": [
+[
+"ronquido",
+1.35,
+0.5,
+2.5
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"Solution number two: figure out the trick.",
+0
+],
+[
+"N",
+"You go through the list with your dad. Japanese showed up when you forgot Kenji, your karate teacher.",
+0
+],
+[
+"N",
+"Finnish came with Maya, who spent a year in Helsinki. Irish, with Pat, the fish guy, who's from Galway.",
+0
+],
+[
+"leo",
+"They're not random languages. They're theirs!",
+0,
+{
+"tono": "[excited]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960
+}
+],
+"o": [
+{
+"t": "cuaderno",
+"titulo": "THE TRICK",
+"lineas": [
+{
+"txt": "Japanese  =  Kenji",
+"l": 1.4,
+"tacha": 1.75
+},
+{
+"txt": "Arabic  =  Samir",
+"l": 1.75,
+"tacha": 1.95
+},
+{
+"txt": "Finnish  =  Maya",
+"l": 2,
+"tacha": 2.4
+},
+{
+"txt": "Irish  =  Pat",
+"l": 2.55,
+"tacha": 2.9
+},
+{
+"txt": "IT TAKES THE PERSON!!",
+"l": 3,
+"color": "#e8453c"
+}
+]
+}
+],
+"musica": "comedia",
+"golpe": 3,
+"s": [
+[
+"impacto",
+3,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"And it's always the last person you think about before you fall asleep.",
+0
+],
+[
+"dani",
+"Then it's easy. Just think about somebody you don't care about.",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"N",
+"It's the best idea Danny has ever had. There is no second place.",
+0
+]
+],
+"a": [
+{
+"q": "dani",
+"x": 1300,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"pensar"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"listo"
+],
+[
+2,
+"risa"
+]
+],
+"salta": 1
+},
+{
+"q": "leo",
+"x": 640,
+"y": 940,
+"p": [
+[
+0,
+"pensar"
+],
+[
+2,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"h": "noche"
+},
+{
+"f": "super",
+"n": [
+[
+"N",
+"So you go to the supermarket, and introduce yourself to everyone.",
+0
+],
+[
+"leo",
+"Hi, I'm Ollie! Where are you from? Perfect. I'm going to forget you tonight.",
+0,
+{
+"tono": "[cheerful]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 480,
+"y": 950,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "gente",
+"n": 8,
+"atras": true
+}
+],
+"musica": "comedia",
+"s": [
+[
+"super",
+0,
+0.4,
+20
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The first night, Danny sits next to your bed to make sure you do it right.",
+0
+],
+[
+"dani",
+"Who are you thinking about?",
+0,
+{
+"tono": "[whispering]"
+}
+],
+[
+"leo",
+"Gary. From the gas company.",
+0,
+{
+"tono": "[whispering]"
+}
+],
+[
+"dani",
+"Good. Keep thinking about Gary. Do not think about your mom.",
+0,
+{
+"tono": "[whispering]"
+}
+],
+[
+"leo",
+"…Why would you say that?",
+0,
+{
+"tono": "[panicked]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 620,
+"y": 930,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"pensar"
+],
+[
+4,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+2,
+"listo"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+],
+"salta": 4
+},
+{
+"q": "dani",
+"x": 1260,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"senalar"
+],
+[
+4,
+"susto"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"feliz"
+],
+[
+3,
+"listo"
+],
+[
+4,
+"sorpresa"
+]
+]
+}
+],
+"o": [],
+"musica": "comedia",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.25,
+940,
+480
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+20
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"You don't fall asleep until five in the morning. You wake up speaking Romanian. Gary's family is from Bucharest.",
+0
+],
+[
+"N",
+"Gary will never know how close he came to being your mother.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 930,
+"p": [
+[
+0,
+"hundido"
+],
+[
+0.5,
+"arriba"
+],
+[
+1,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+0.5,
+"risa"
+],
+[
+1,
+"listo"
+]
+],
+"salta": 0.5
+}
+],
+"o": [
+{
+"t": "reloj",
+"txt": "5:04",
+"x": 420,
+"y": 300,
+"hasta": 0.45
+},
+{
+"t": "cartel",
+"txt": "ROMANIAN!",
+"x": 1400,
+"y": 200,
+"tam": 120,
+"l": 0.5,
+"hasta": 1
+}
+],
+"musica": "comedia",
+"s": [
+[
+"acierto",
+0.5,
+0.5
+],
+[
+"impacto_comico",
+1.95,
+0.4
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"After that, it's a system. A tourist who asks you for directions: Korean. Your ex: you don't even notice.",
+0
+],
+[
+"N",
+"Three perfect weeks. Forty-five languages, and you haven't lost a single person you love.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 915,
+"camina": 1,
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "KOREAN!",
+"x": 1420,
+"y": 190,
+"tam": 100,
+"l": 0.45,
+"hasta": 0.7
+},
+{
+"t": "cartel",
+"txt": "DAY 45",
+"x": 420,
+"y": 190,
+"l": 1
+},
+{
+"t": "marcador",
+"idiomas": 45,
+"olvidados": 45,
+"l": 1
+}
+],
+"musica": "comedia",
+"mueve": 1,
+"s": [
+[
+"calle",
+0,
+0.35,
+30
+],
+[
+"acierto",
+1,
+0.5
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"Until your mom calls.",
+0
+],
+[
+"madre",
+"Ollie, go see Grandma Rose. She's started talking strangely, and nobody can understand her.",
+0,
+{
+"tono": "[worried]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 900,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"movil"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"sorpresa"
+],
+[
+1.6,
+"triste"
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"h": "tarde",
+"cam": [
+1.05,
+960,
+540,
+1.35,
+900,
+480
+],
+"s": [
+[
+"telefono",
+0,
+0.5,
+2
+]
+]
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"Your grandma was born in a village lost in the mountains, with a language only forty people spoke.",
+0
+],
+[
+"N",
+"The other thirty-nine are gone.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"Now she's ninety-two, and everything else has slowly been erased. English. Names. You.",
+0
+],
+[
+"abuela",
+"Esh talu mirén, ne… ne lumi aské.",
+0,
+{
+"idioma": "es",
+"tono": "[weak]"
+}
+],
+[
+"N",
+"She repeats the same sentence all day long. The doctors say it doesn't mean anything.",
+0
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1130,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+3,
+"sentadoHabla"
+],
+[
+4,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+2,
+"triste"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0
+]
+],
+[
+3,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 560,
+"y": 950,
+"l": 1.5,
+"p": [
+[
+0,
+"quieto"
+],
+[
+3,
+"pensar"
+],
+[
+4,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+2,
+"triste"
+],
+[
+3,
+"duda"
+],
+[
+4,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "globo",
+"txt": "Esh talu mirén…",
+"x": 960,
+"y": 210,
+"l": 3,
+"hasta": 4,
+"px": 70,
+"cola": 40,
+"color": "#ffe3ef"
+}
+],
+"musica": "emotiva",
+"detras": "sillon",
+"h": "tarde",
+"cam": [
+1,
+960,
+540,
+1.2,
+960,
+560
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"You speak forty-five languages. You try all forty-five.",
+0
+],
+[
+"N",
+"Nothing.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"There's only one way to learn hers.",
+0
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1130,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"triste"
+]
+]
+},
+{
+"q": "leo",
+"x": 620,
+"y": 950,
+"p": [
+[
+0,
+"hablar"
+],
+[
+1,
+"hundido"
+],
+[
+2,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.6,
+"duda"
+],
+[
+1,
+"triste"
+],
+[
+2,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"detras": "sillon",
+"h": "tarde",
+"cam": [
+1.15,
+900,
+540,
+1.45,
+700,
+460
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+20
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"That night you sit on your bed, and open the notebook to a blank page.",
+0
+],
+[
+"N",
+"You write: \"Tomorrow, go to the care home. Room twelve. There will be a lady there. You won't know her. Listen to her.\"",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"Then you turn off the light.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"And for the first time in weeks, you think about someone you love.",
+0.6,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 820,
+"y": 930,
+"obj": "boli",
+"p": [
+[
+0,
+"escribir"
+],
+[
+2,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+2,
+"llora"
+],
+[
+3,
+"llorafeliz"
+]
+]
+}
+],
+"o": [
+{
+"t": "cuaderno",
+"titulo": "TOMORROW",
+"l": 1,
+"hasta": 2,
+"lineas": [
+{
+"txt": "Go to the care home. Room 12.",
+"l": 1.1
+},
+{
+"txt": "There will be a lady there.",
+"l": 1.45
+},
+{
+"txt": "You won't know her.",
+"l": 1.68
+},
+{
+"txt": "Listen to her.",
+"l": 1.85,
+"color": "#e8453c"
+}
+]
+},
+{
+"t": "negro",
+"op": 0.55,
+"l": 2
+}
+],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.4,
+820,
+480
+],
+"s": [
+[
+"interruptor",
+2,
+0.8
+]
+]
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"Day forty-six. Room twelve.",
+0
+],
+[
+"N",
+"There's a lady in an armchair. You've never seen her before, but the notebook says to listen. So you sit down.",
+0
+],
+[
+"abuela",
+"Esh talu mirén, ne lumi aské.",
+0,
+{
+"idioma": "es",
+"tono": "[softly]"
+}
+],
+[
+"N",
+"And you understand.",
+0.9,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1180,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+2,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+2,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 620,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+2,
+"duda"
+],
+[
+3,
+"sorpresa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "DAY 46",
+"x": 960,
+"y": 150,
+"tam": 130,
+"hasta": 1
+},
+{
+"t": "globo",
+"txt": "Esh talu mirén,\nne lumi aské",
+"x": 960,
+"y": 330,
+"l": 2,
+"hasta": 3,
+"px": 120,
+"cola": 60,
+"color": "#ffe3ef"
+}
+],
+"musica": "emotiva",
+"detras": "dossillones",
+"cam": [
+1.05,
+960,
+540,
+1.5,
+760,
+560
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "pasillo",
+"n": [
+[
+"N",
+"She's saying: \"Somebody leave the hallway light on for my grandson. He's afraid of the dark.\"",
+1.2,
+{
+"tono": "[emotional]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 1010,
+"e": 0.62,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+0.5,
+"feliz"
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"cam": [
+1.0,
+960,
+540,
+1.25,
+960,
+640
+],
+"s": [
+[
+"interruptor",
+0.3,
+0.8
+]
+]
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"She's been asking for the same thing for months. Months. And nobody understood her.",
+0,
+{
+"tono": "[emotional]"
+}
+],
+[
+"N",
+"You were afraid of the dark. Somebody left the light on for you, every single night. That, you remember.",
+0
+],
+[
+"N",
+"You just never could see who.",
+0.4,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1180,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 620,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1.5,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"detras": "dossillones",
+"cam": [
+1.3,
+760,
+560,
+1.6,
+700,
+520
+]
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"You take her hand, and you answer her in her own language.",
+0
+],
+[
+"leo",
+"The light is on, Grandma.",
+0.9,
+{
+"tono": "[tender]"
+}
+],
+[
+"N",
+"And she looks at you, and she smiles, and she starts to talk. She talks for three hours straight. She'd been saving it up for months.",
+0,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1090,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoManos"
+],
+[
+2.3,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"sorpresa"
+],
+[
+1.7,
+"llorafeliz"
+],
+[
+2.4,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"llorafeliz"
+],
+[
+2,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"detras": "dossillones",
+"cam": [
+1.2,
+900,
+540,
+1.5,
+890,
+540
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The next morning your alarm goes off, and you yell at it to shut up.",
+0
+],
+[
+"leo",
+"Shut up!",
+0,
+{
+"tono": "[shouting]"
+}
+],
+[
+"N",
+"In English. It's over. Maybe because you finally had the only one you needed.",
+0
+],
+[
+"N",
+"The memories don't come back. Not Maya. Not your dad. Not her.",
+0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 860,
+"y": 930,
+"p": [
+[
+0,
+"susto"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"enfado"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+0,
+0
+]
+]
+],
+"salta": 1
+}
+],
+"o": [
+{
+"t": "reloj",
+"txt": "7:00",
+"x": 420,
+"y": 300,
+"hasta": 2
+},
+{
+"t": "globo",
+"txt": "Shut up!",
+"x": 1130,
+"y": 200,
+"tam": 80,
+"px": -90,
+"l": 1,
+"hasta": 2
+}
+],
+"musica": "comedia",
+"golpe": 1,
+"s": [
+[
+"alarma",
+0,
+0.5,
+2.6
+],
+[
+"golpe",
+1,
+0.9
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"So you go to work, and walk up to the desk next to yours.",
+0
+],
+[
+"leo",
+"Hi. I'm Ollie. I think that's your stapler.",
+0
+],
+[
+"marta",
+"Hi, Ollie. I'm Maya.",
+0,
+{
+"tono": "[warmly]"
+}
+],
+[
+"leo",
+"I speak Finnish now, by the way.",
+0
+],
+[
+"marta",
+"Minäkin.",
+0,
+{
+"idioma": "fi",
+"tono": "[playful]"
+}
+],
+[
+"N",
+"It means \"me too\". And you didn't need anybody to translate it.",
+0,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"quieto"
+],
+[
+3,
+"jarras"
+],
+[
+5,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1,
+"feliz"
+],
+[
+3,
+"listo"
+],
+[
+4,
+"sorpresa"
+],
+[
+5,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "marta",
+"x": 1270,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"hablar"
+],
+[
+3,
+"quieto"
+],
+[
+4,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"llorafeliz"
+],
+[
+3,
+"feliz"
+],
+[
+4,
+"risa"
+]
+]
+}
+],
+"o": [
+{
+"t": "globo",
+"txt": "Minäkin!",
+"x": 1240,
+"y": 250,
+"l": 4,
+"hasta": 5,
+"px": 30,
+"cola": 40
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.2,
+970,
+490
+],
+"s": [
+[
+"oficina",
+0,
+0.3,
+40
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"That night, you open the notebook to the first page, and you start over.",
+0
+],
+[
+"N",
+"\"Dad. Met him three weeks ago. Snores.\" \"Maya. Owns a stapler. Hilarious.\"",
+0
+],
+[
+"N",
+"\"Rose. Met her yesterday. She's my grandma.\"",
+0.9,
+{
+"tono": "[warmly]"
+}
+],
+[
+"dani",
+"And you owe me two thousand dollars.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960
+}
+],
+"o": [
+{
+"t": "cuaderno",
+"titulo": "NEW PEOPLE",
+"lineas": [
+{
+"txt": "Dad: met him 3 weeks ago",
+"l": 1
+},
+{
+"txt": "Maya: owns a stapler",
+"l": 1.55
+},
+{
+"txt": "Rose: met her yesterday.",
+"l": 2
+},
+{
+"txt": "She's my grandma.",
+"l": 2.55,
+"color": "#b85a86"
+},
+{
+"txt": "Danny: $2,000  (suspicious)",
+"l": 3.3,
+"color": "#2fae7a"
+}
+]
+}
+],
+"musica": "comedia",
+"h": "noche"
+},
+{
+"f": "residencia",
+"n": [
+[
+"N",
+"What about you? If you could wake up tomorrow speaking any language in the world, which one would you pick?",
+0
+],
+[
+"N",
+"And, more importantly: who would you try not to think about?",
+0
+]
+],
+"a": [
+{
+"q": "abuela",
+"x": 1090,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+1,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+1,
+[
+0,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "negro",
+"l": 1.95,
+"dur": 3.5
+}
+],
+"musica": "emotiva",
+"detras": "dossillones",
+"h": "noche",
+"cam": [
+1.45,
+890,
+540,
+1.05,
+960,
+540
+],
+"s": [
+[
+"interruptor",
+1.97,
+0.8
+]
+]
+}
+]
+}
