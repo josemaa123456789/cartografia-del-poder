@@ -101,8 +101,8 @@
    100  426.9 N        1.00  208ppm | You're grinning when you say it. You can't help it. You look like a toothpaste ad.
    101  431.7 N        1.00  192ppm | And your dad looks at you. For a long time.
    102  435.4 padre    1.00  128ppm | I know, son. You're smiling.
-!! 103  439.1 N        0.85  152ppm | And it hits you. All nineteen days of it, at once.  || OÍDO: And it hits you all 19 days of it at once
-!! 104  443.6 N        0.77  165ppm | The park. The four hundred and twelve games. The Sunday you stayed in bed.  || OÍDO: The park. The 412 games. The Sunday you stayed in bed.
+!! 103  439.1 N        0.85  152ppm | And it hits you. All nineteen days of it, at once.  || OÍDO: And it hits you. All 19 days of it at once.
+!! 104  443.6 N        0.77  165ppm | The park. The four hundred and twelve games. The Sunday you stayed in bed.  || OÍDO: The park the 412 games the Sunday you stayed in bed
    105  448.8 leo      1.00  136ppm | I told him I was sick. I wasn't sick, Dad. I was just tired.
    106  455.2 padre    1.00  108ppm | He knew.
    107  456.4 padre    1.00  180ppm | He called me right after. He said: the kid's a terrible liar. Good for him, he needs the rest.
@@ -131,5 +131,5 @@ Summary:
 
   True peak:
     Peak:       -0.3 dBFS
-[out#0/null @ 0x563acbe43280] video:0KiB audio:94316KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:08:23.06 bitrate=N/A speed= 353x elapsed=0:00:01.42    
+[out#0/null @ 0x555fc49bf280] video:0KiB audio:94316KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:23.06 bitrate=N/A speed= 475x elapsed=0:00:01.05    
