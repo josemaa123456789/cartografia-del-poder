@@ -2,6 +2,9 @@ name: Marca del canal
 
 on:
   workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['docs/marca-canal.json']
 
 permissions:
   contents: read
