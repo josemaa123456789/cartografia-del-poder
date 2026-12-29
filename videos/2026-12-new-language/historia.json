@@ -1553,7 +1553,7 @@
 ],
 [
 "delegado",
-"He said our cheese is a threat!",
+"She called our cheese a threat!",
 0,
 {
 "tono": "[outraged]"
@@ -2156,7 +2156,7 @@
 "n": [
 [
 "N",
-"Your dad stays that night. He sits down across from you, and says you can ask him anything.",
+"Your dad stays that night. He tells you that you can ask him anything.",
 0
 ],
 [
@@ -2632,7 +2632,7 @@
 "n": [
 [
 "N",
-"The first night, Danny sits next to your bed to make sure you do it right.",
+"The first night, Danny stays over, to make sure you do it right.",
 0
 ],
 [
@@ -2924,7 +2924,7 @@
 "t": "cartel",
 "txt": "DAY 45",
 "x": 420,
-"y": 190,
+"y": 270,
 "l": 1
 },
 {
