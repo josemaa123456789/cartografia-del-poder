@@ -1,126 +1,215 @@
 {
- "nombre": "2026-12-ronda2",
- "desde_dias": 120,
+ "nombre": "2026-12-ronda3-ingles",
+ "desde_dias": 150,
  "canal_nuevo_dias": 540,
- "max_canales": 250,
+ "max_canales": 450,
  "consultas": [
   {
-   "nicho": "base-que-pasaria",
-   "q": "qué pasaría si pudieras",
+   "nicho": "muestra-en",
+   "q": "what if you woke up",
    "dur": "medium",
-   "idioma": "es",
+   "idioma": "en",
+   "region": "US",
    "orden": "date",
    "hace": [
-    40,
+    45,
     20
    ]
   },
   {
-   "nicho": "base-que-pasaria",
+   "nicho": "muestra-en",
+   "q": "what if you could animated",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-en",
+   "q": "what if every day you",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-en",
+   "q": "you wake up with a superpower animated",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-en",
+   "q": "pov you animated story",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-en",
+   "q": "what happens if you suddenly",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-es",
    "q": "y si despertaras",
    "dur": "medium",
    "idioma": "es",
+   "region": "ES",
    "orden": "date",
    "hace": [
-    40,
+    45,
     20
    ]
   },
   {
-   "nicho": "base-que-pasaria",
-   "q": "what if you had animated",
+   "nicho": "muestra-es",
+   "q": "qué pasaría si pudieras animado",
+   "dur": "medium",
+   "idioma": "es",
+   "region": "ES",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-es",
+   "q": "y si cada día",
+   "dur": "medium",
+   "idioma": "es",
+   "region": "ES",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-es",
+   "q": "te despiertas con un superpoder animado",
+   "dur": "medium",
+   "idioma": "es",
+   "region": "ES",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-es",
+   "q": "pov historia animada",
+   "dur": "medium",
+   "idioma": "es",
+   "region": "ES",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "muestra-es",
+   "q": "qué pasa si de repente",
+   "dur": "medium",
+   "idioma": "es",
+   "region": "ES",
+   "orden": "date",
+   "hace": [
+    45,
+    20
+   ]
+  },
+  {
+   "nicho": "top-en",
+   "q": "what if you",
    "dur": "medium",
    "idioma": "en",
-   "orden": "date",
-   "hace": [
-    40,
-    20
-   ]
+   "region": "US"
   },
   {
-   "nicho": "base-cuerpo",
-   "q": "qué pasa si cuerpo humano 3d",
-   "dur": "short",
-   "idioma": "es",
-   "orden": "date",
-   "hace": [
-    40,
-    20
-   ]
+   "nicho": "top-en",
+   "q": "what if you woke up as",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
   },
   {
-   "nicho": "base-dormir",
-   "q": "historia para dormir",
+   "nicho": "top-en",
+   "q": "what if you could animated",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
+  },
+  {
+   "nicho": "top-en",
+   "q": "you wake up with a superpower",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
+  },
+  {
+   "nicho": "top-en",
+   "q": "what if you never had to sleep",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
+  },
+  {
+   "nicho": "top-en",
+   "q": "what if every day",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
+  },
+  {
+   "nicho": "top-en",
+   "q": "your life if you",
+   "dur": "medium",
+   "idioma": "en",
+   "region": "US"
+  },
+  {
+   "nicho": "top-en",
+   "q": "what if you animated story",
    "dur": "long",
-   "idioma": "es",
-   "orden": "date",
-   "hace": [
-    40,
-    20
-   ]
+   "idioma": "en",
+   "region": "US"
   },
   {
-   "nicho": "base-explicado",
-   "q": "explicado en minutos",
-   "dur": "medium",
-   "idioma": "es",
-   "orden": "date",
-   "hace": [
-    40,
-    20
-   ]
-  },
-  {
-   "nicho": "que-pasaria-si",
-   "q": "y si pudieras",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "que-pasaria-si",
-   "q": "volvieras a la primaria con la mente",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "que-pasaria-si",
-   "q": "qué pasaría si",
+   "nicho": "top-en",
+   "q": "what if you had a superpower",
    "dur": "long",
-   "idioma": "es"
-  },
-  {
-   "nicho": "que-pasaria-si",
-   "q": "te despiertas con superpoderes animado",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "supervivencia-anim",
-   "q": "sobrevivir animación apocalipsis",
-   "dur": "medium",
-   "idioma": "es"
-  },
-  {
-   "nicho": "iceberg",
-   "q": "iceberg explicado",
-   "dur": "long",
-   "idioma": "es"
+   "idioma": "en",
+   "region": "US"
   }
- ],
- "modelos": [
-  "toi-histoire",
-  "imposiversoo",
-  "mikoif",
-  "ysi-verso",
-  "giro-imposible",
-  "vgrostory",
-  "ysienespanolocifial",
-  "efectoinfinito-e5x",
-  "borninlore",
-  "jeremybearimytheory",
-  "doomperk",
-  "pordentrodetodo",
-  "dorcky-1",
-  "sabiosalanochecer"
  ]
 }
