@@ -43,100 +43,100 @@
     42  174.9 N        1.00  238ppm | You blow out the candles and thank each of them in a different language. They think it's a bit.
     43  180.1 N        1.00  170ppm | And then the world finds out.
     44  182.4 N        0.94  183ppm | Day twenty. Two countries have spent a week on the edge of a trade war, because of a cheese.
-!!  45  188.7 delegado 0.83  206ppm | He said our cheese is a threat!  || OÍDO: He sent our cheese as a threat!
-    46  190.9 N        1.00  224ppm | You raise your hand.
+    45  188.7 delegado 1.00  174ppm | She called our cheese a threat!
+    46  191.0 N        1.00  224ppm | You raise your hand.
     47  192.4 leo      1.00  156ppm | She didn't say threat. She said it's to die for. It's a compliment.
     48  197.6 N        1.00  116ppm | Silence. Somebody tries the cheese. They hug.
-    49  201.3 N        1.00  200ppm | They offer you a million dollars a year. You're on every news channel. You're the most important person in the room.
+    49  201.4 N        1.00  200ppm | They offer you a million dollars a year. You're on every news channel. You're the most important person in the room.
     50  207.8 N        1.00  185ppm | And you don't recognize a single person clapping for you.
-!!  51  211.4 N        0.82  165ppm | Day twenty-three. There's a man in your living room.  || OÍDO: Day 23. There's a man in your living room.
-    52  214.8 N        1.00  151ppm | Bald, mustache, holding keys to your house. He opens his arms and walks towards you.
+!!  51  211.5 N        0.82  165ppm | Day twenty-three. There's a man in your living room.  || OÍDO: Day 23. There's a man in your living room.
+    52  214.9 N        1.00  151ppm | Bald, mustache, holding keys to your house. He opens his arms and walks towards you.
     53  221.0 leo      1.00  157ppm | Hey! Stop! Who are you? I'm calling the police!
     54  224.6 N        1.00  158ppm | The man stops. He looks at the notebook in your hand. And very slowly, he lowers his arms.
     55  231.6 padre    1.00  113ppm | It's Dad, son.
-    56  234.5 N        1.00  163ppm | You read the page. "Dad. Snores. Taught me to ride a bike."
+    56  234.6 N        1.00  163ppm | You read the page. "Dad. Snores. Taught me to ride a bike."
     57  239.1 N        1.00  177ppm | And you remember that afternoon. The park, the red bike, a hand on your back that wouldn't let go.
     58  245.7 N        1.00  266ppm | You turn your head to see who it is.
     59  247.9 N        1.00  135ppm | There's nobody there.
-    60  250.7 N        1.00  215ppm | Your dad stays that night. He sits down across from you, and says you can ask him anything.
-    61  255.9 leo      1.00  166ppm | Did I fall? Off the bike?
-!!  62  258.2 padre    0.62  119ppm | Eleven times. You got up twelve.  || OÍDO: 11 times! You got up 12!
-    63  261.9 N        1.00  192ppm | You write that down too.
-    64  263.9 N        1.00  116ppm | Solution number one: never sleep again.
-    65  267.1 N        0.91  143ppm | You last sixty-one hours. You wake up on the floor, speaking Hungarian.
-    66  272.5 N        1.00  147ppm | Solution number two: figure out the trick.
-    67  275.6 N        1.00  202ppm | You go through the list with your dad. Japanese showed up when you forgot Kenji, your karate teacher.
-    68  281.1 N        1.00  181ppm | Finnish came with Maya, who spent a year in Helsinki. Irish, with Pat, the fish guy, who's from Galway.
-    69  287.5 leo      1.00  116ppm | They're not random languages. They're theirs!
-    70  291.0 N        1.00  203ppm | And it's always the last person you think about before you fall asleep.
-    71  295.0 dani     1.00  185ppm | Then it's easy. Just think about somebody you don't care about.
-    72  298.8 N        1.00  171ppm | It's the best idea Danny has ever had. There is no second place.
-    73  303.7 N        1.00  194ppm | So you go to the supermarket, and introduce yourself to everyone.
-    74  307.3 leo      0.98  156ppm | Hi, I'm Ollie! Where are you from? Perfect. I'm going to forget you tonight.
-    75  313.0 N        1.00  242ppm | The first night, Danny sits next to your bed to make sure you do it right.
-    76  317.2 dani     1.00  224ppm | Who are you thinking about?
-    77  318.7 leo      1.00  133ppm | Gary. From the gas company.
-    78  321.1 dani     1.00  152ppm | Good. Keep thinking about Gary. Do not think about your mom.
-    79  325.6 leo      1.00  197ppm | …Why would you say that?
-    80  327.5 N        0.97  165ppm | You don't fall asleep until five in the morning. You wake up speaking Romanian. Gary's family is from Bucharest.
-    81  334.5 N        1.00  213ppm | Gary will never know how close he came to being your mother.
-    82  338.3 N        1.00  145ppm | After that, it's a system. A tourist who asks you for directions: Korean. Your ex: you don't even notice.
-!!  83  346.3 N        0.87  142ppm | Three perfect weeks. Forty-five languages, and you haven't lost a single person you love.  || OÍDO: 3 perfect weeks. 45 languages, and you haven't lost a single person you love.
-    84  352.6 N        1.00  169ppm | Until your mom calls.
-    85  354.2 madre    0.99  124ppm | Ollie, go see Grandma Rose. She's started talking strangely, and nobody can understand her.
-    86  361.4 N        0.95  200ppm | Your grandma was born in a village lost in the mountains, with a language only forty people spoke.
-!!  87  366.9 N        0.71  162ppm | The other thirty-nine are gone.  || OÍDO: The other 39 are gone.
-    88  368.9 N        0.91  105ppm | Now she's ninety-two, and everything else has slowly been erased. English. Names. You.
-    89  376.5 abuela   0.94  116ppm | Esh talu mirén, ne… ne lumi aské.
-    90  380.3 N        1.00  174ppm | She repeats the same sentence all day long. The doctors say it doesn't mean anything.
-!!  91  385.8 N        0.70  121ppm | You speak forty-five languages. You try all forty-five.  || OÍDO: You speak 45 languages. You try all 45.
-    92  390.0 N        1.00   58ppm | Nothing.
-    93  391.2 N        1.00  211ppm | There's only one way to learn hers.
-    94  393.5 N        1.00  217ppm | That night you sit on your bed, and open the notebook to a blank page.
-    95  397.8 N        0.95  176ppm | You write: "Tomorrow, go to the care home. Room twelve. There will be a lady there. You won't know her. Listen to her."
-    96  405.8 N        1.00  268ppm | Then you turn off the light.
-    97  407.3 N        1.00  205ppm | And for the first time in weeks, you think about someone you love.
-!!  98  412.1 N        0.44   93ppm | Day forty-six. Room twelve.  || OÍDO: Day 46, Room 12
-    99  414.9 N        1.00  187ppm | There's a lady in an armchair. You've never seen her before, but the notebook says to listen. So you sit down.
-   100  421.8 abuela   0.91  131ppm | Esh talu mirén, ne lumi aské.
-   101  424.7 N        1.00  123ppm | And you understand.
-   102  427.4 N        1.00  169ppm | She's saying: "Somebody leave the hallway light on for my grandson. He's afraid of the dark."
-   103  434.7 N        1.00  144ppm | She's been asking for the same thing for months. Months. And nobody understood her.
-   104  440.7 N        1.00  168ppm | You were afraid of the dark. Somebody left the light on for you, every single night. That, you remember.
-   105  447.6 N        1.00  206ppm | You just never could see who.
-   106  450.2 N        1.00  215ppm | You take her hand, and you answer her in her own language.
-   107  453.7 leo      1.00  184ppm | The light is on, Grandma.
-   108  456.4 N        1.00  178ppm | And she looks at you, and she smiles, and she starts to talk. She talks for three hours straight. She'd been saving it up for months.
-   109  465.5 N        1.00  220ppm | The next morning your alarm goes off, and you yell at it to shut up.
-   110  469.8 leo      1.00  117ppm | Shut up!
-   111  471.0 N        1.00  165ppm | In English. It's over. Maybe because you finally had the only one you needed.
-   112  476.2 N        1.00  139ppm | The memories don't come back. Not Maya. Not your dad. Not her.
-   113  481.8 N        1.00  247ppm | So you go to work, and walk up to the desk next to yours.
-   114  485.4 leo      1.00  139ppm | Hi. I'm Ollie. I think that's your stapler.
-   115  489.0 marta    1.00  116ppm | Hi, Ollie. I'm Maya.
-   116  491.2 leo      1.00  228ppm | I speak Finnish now, by the way.
-   117  493.2 marta    1.00   58ppm | Minäkin.
-   118  494.4 N        1.00  174ppm | It means "me too". And you didn't need anybody to translate it.
-   119  498.9 N        1.00  207ppm | That night, you open the notebook to the first page, and you start over.
-   120  503.1 N        1.00  113ppm | "Dad. Met him three weeks ago. Snores." "Maya. Owns a stapler. Hilarious."
-   121  509.7 N        1.00  145ppm | "Rose. Met her yesterday. She's my grandma."
-!! 122  513.6 dani     0.50  185ppm | And you owe me two thousand dollars.  || OÍDO: And you owe me $2,000.
-   123  516.3 N        1.00  216ppm | What about you? If you could wake up tomorrow speaking any language in the world, which one would you pick?
-   124  522.0 N        1.00  169ppm | And, more importantly: who would you try not to think about?
+    60  250.7 N        1.00  218ppm | Your dad stays that night. He tells you that you can ask him anything.
+    61  254.8 leo      1.00  166ppm | Did I fall? Off the bike?
+!!  62  257.1 padre    0.62  119ppm | Eleven times. You got up twelve.  || OÍDO: 11 times! You got up 12!
+    63  260.8 N        1.00  192ppm | You write that down too.
+    64  262.7 N        1.00  116ppm | Solution number one: never sleep again.
+    65  266.0 N        0.91  143ppm | You last sixty-one hours. You wake up on the floor, speaking Hungarian.
+    66  271.4 N        1.00  147ppm | Solution number two: figure out the trick.
+    67  274.4 N        1.00  202ppm | You go through the list with your dad. Japanese showed up when you forgot Kenji, your karate teacher.
+    68  279.9 N        1.00  181ppm | Finnish came with Maya, who spent a year in Helsinki. Irish, with Pat, the fish guy, who's from Galway.
+    69  286.4 leo      1.00  116ppm | They're not random languages. They're theirs!
+    70  289.9 N        1.00  203ppm | And it's always the last person you think about before you fall asleep.
+    71  293.9 dani     1.00  185ppm | Then it's easy. Just think about somebody you don't care about.
+    72  297.6 N        1.00  171ppm | It's the best idea Danny has ever had. There is no second place.
+    73  302.6 N        1.00  194ppm | So you go to the supermarket, and introduce yourself to everyone.
+    74  306.1 leo      0.98  156ppm | Hi, I'm Ollie! Where are you from? Perfect. I'm going to forget you tonight.
+    75  311.9 N        0.95  202ppm | The first night, Danny stays over, to make sure you do it right.
+    76  315.9 dani     1.00  224ppm | Who are you thinking about?
+    77  317.4 leo      1.00  133ppm | Gary. From the gas company.
+    78  319.8 dani     1.00  152ppm | Good. Keep thinking about Gary. Do not think about your mom.
+    79  324.3 leo      1.00  197ppm | …Why would you say that?
+    80  326.2 N        0.97  165ppm | You don't fall asleep until five in the morning. You wake up speaking Romanian. Gary's family is from Bucharest.
+    81  333.3 N        1.00  213ppm | Gary will never know how close he came to being your mother.
+    82  337.0 N        1.00  145ppm | After that, it's a system. A tourist who asks you for directions: Korean. Your ex: you don't even notice.
+    83  345.1 N        0.92  142ppm | Three perfect weeks. Forty-five languages, and you haven't lost a single person you love.
+    84  351.4 N        1.00  169ppm | Until your mom calls.
+    85  353.0 madre    0.99  124ppm | Ollie, go see Grandma Rose. She's started talking strangely, and nobody can understand her.
+    86  360.1 N        0.95  200ppm | Your grandma was born in a village lost in the mountains, with a language only forty people spoke.
+!!  87  365.7 N        0.71  162ppm | The other thirty-nine are gone.  || OÍDO: The other 39 are gone.
+    88  367.7 N        0.91  105ppm | Now she's ninety-two, and everything else has slowly been erased. English. Names. You.
+    89  375.3 abuela   0.94  116ppm | Esh talu mirén, ne… ne lumi aské.
+    90  379.0 N        1.00  174ppm | She repeats the same sentence all day long. The doctors say it doesn't mean anything.
+!!  91  384.6 N        0.70  121ppm | You speak forty-five languages. You try all forty-five.  || OÍDO: You speak 45 languages. You try all 45.
+    92  388.7 N        1.00   58ppm | Nothing.
+    93  389.9 N        1.00  211ppm | There's only one way to learn hers.
+    94  392.3 N        1.00  217ppm | That night you sit on your bed, and open the notebook to a blank page.
+    95  396.6 N        0.95  176ppm | You write: "Tomorrow, go to the care home. Room twelve. There will be a lady there. You won't know her. Listen to her."
+    96  404.6 N        1.00  268ppm | Then you turn off the light.
+    97  406.1 N        1.00  205ppm | And for the first time in weeks, you think about someone you love.
+!!  98  410.9 N        0.44   93ppm | Day forty-six. Room twelve.  || OÍDO: Day 46, Room 12
+    99  413.6 N        1.00  187ppm | There's a lady in an armchair. You've never seen her before, but the notebook says to listen. So you sit down.
+   100  420.5 abuela   0.91  131ppm | Esh talu mirén, ne lumi aské.
+   101  423.4 N        1.00  123ppm | And you understand.
+   102  426.2 N        1.00  169ppm | She's saying: "Somebody leave the hallway light on for my grandson. He's afraid of the dark."
+   103  433.4 N        1.00  144ppm | She's been asking for the same thing for months. Months. And nobody understood her.
+   104  439.4 N        1.00  168ppm | You were afraid of the dark. Somebody left the light on for you, every single night. That, you remember.
+   105  446.4 N        1.00  206ppm | You just never could see who.
+   106  448.9 N        1.00  215ppm | You take her hand, and you answer her in her own language.
+   107  452.4 leo      1.00  184ppm | The light is on, Grandma.
+   108  455.1 N        1.00  178ppm | And she looks at you, and she smiles, and she starts to talk. She talks for three hours straight. She'd been saving it up for months.
+   109  464.3 N        1.00  220ppm | The next morning your alarm goes off, and you yell at it to shut up.
+   110  468.5 leo      1.00  117ppm | Shut up!
+   111  469.7 N        1.00  165ppm | In English. It's over. Maybe because you finally had the only one you needed.
+   112  475.0 N        1.00  139ppm | The memories don't come back. Not Maya. Not your dad. Not her.
+   113  480.5 N        1.00  247ppm | So you go to work, and walk up to the desk next to yours.
+   114  484.1 leo      1.00  139ppm | Hi. I'm Ollie. I think that's your stapler.
+   115  487.7 marta    1.00  116ppm | Hi, Ollie. I'm Maya.
+   116  490.0 leo      1.00  228ppm | I speak Finnish now, by the way.
+   117  492.0 marta    1.00   58ppm | Minäkin.
+   118  493.1 N        1.00  174ppm | It means "me too". And you didn't need anybody to translate it.
+   119  497.7 N        1.00  207ppm | That night, you open the notebook to the first page, and you start over.
+   120  501.9 N        1.00  113ppm | "Dad. Met him three weeks ago. Snores." "Maya. Owns a stapler. Hilarious."
+   121  508.4 N        1.00  145ppm | "Rose. Met her yesterday. She's my grandma."
+!! 122  512.4 dani     0.50  185ppm | And you owe me two thousand dollars.  || OÍDO: and you owe me $2,000.
+   123  515.0 N        1.00  216ppm | What about you? If you could wake up tomorrow speaking any language in the world, which one would you pick?
+   124  520.7 N        1.00  169ppm | And, more importantly: who would you try not to think about?
 
 Summary:
 
   Integrated loudness:
     I:         -14.3 LUFS
-    Threshold: -24.3 LUFS
+    Threshold: -24.4 LUFS
 
   Loudness range:
     LRA:         3.2 LU
-    Threshold: -34.3 LUFS
+    Threshold: -34.4 LUFS
     LRA low:   -16.0 LUFS
     LRA high:  -12.9 LUFS
 
   True peak:
     Peak:       -0.6 dBFS
-[out#0/null @ 0x563682ced240] video:0KiB audio:99532KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:08:50.92 bitrate=N/A speed= 487x elapsed=0:00:01.09    
+[out#0/null @ 0x560a8592d240] video:0KiB audio:99300KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:49.64 bitrate=N/A speed= 487x elapsed=0:00:01.08    
