@@ -13,7 +13,7 @@ def C(txt, **k): return dict(t="cartel", txt=txt, **k)
 
 VOCES = {"N": "VCgLBmBjldJmfphyB8sZ", "leo": "yl2ZDV1MzN4HbQJbMihG", "dani": "6OzrBCQf8cjERkYgzSg8", "padre": "pCL8Ua4MoAGISUaDmw69", "marta": "WtA85syCrJwasGeHGH2p",
          "samir": "q0IMILNRPxOgtBTS4taI", "delegado": "1riC9LCgsmhq4ZULTvAz", "abuela": "5u41aNhyCU6hXOcjPPv0", "madre": "A0g6t0RQc9zkMPsGNEIG"}
-def guardar(archivo, titulo):
-    (Path(archivo).parent / "historia.json").write_text(json.dumps({"titulo": titulo, "version": 1, "idioma": "en", "voces": VOCES, "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
+def guardar(archivo, titulo, version=1):
+    (Path(archivo).parent / "historia.json").write_text(json.dumps({"titulo": titulo, "version": version, "idioma": "en", "voces": VOCES, "planos": P}, ensure_ascii=False, indent=0), encoding="utf-8")
     txt = [x[1] for p in P for x in p["n"]]
     print(len(P), "planos", len(txt), "frases", sum(map(len, txt)), "caracteres", sum(len(t.split()) for t in txt), "palabras")

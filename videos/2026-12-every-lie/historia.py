@@ -96,4 +96,4 @@ plano("parque", [N("What about you? What's the lie you tell the most?"), N("And 
   [A("padre",1240,y=900,gira=True,p=[[0,"sentadoManos"]],c=[[0,"feliz"]],m=[[0,[1,0]]]),A("leo",690,y=900,p=[[0,"sentadoManos"]],c=[[0,"feliz"]],m=[[0,[1,0]],[1,[0,0]]]),A("abuelo",965,y=880,e=.9,op=.35,gris=1,l=1,p=[[0,"jarras"]],c=[[0,"feliz"]])],[dict(t="negro",l=1.95,dur=3.5)],colores="quieto",frente="ajedrez",cam=[1.3,960,560,1.0,960,540],s=[["parque",0,.35,20]])
 
 VOCES.update(jefe="ZSWSO3mSuEXk4sBLKioG", abuelo="NOpBlnGInO9m6vDvFkFC")
-guardar(__file__, "What If Every Lie You Told Came True?")
+guardar(__file__, "What If Every Lie You Told Came True?", version=2)
