@@ -16,4 +16,4 @@ Límites: 131.000 créditos de ElevenLabs al mes (unos 3.300 por episodio). Cada
 | Fecha | Carpeta | Regla | Precio o giro | Vídeo |
 |---|---|---|---|---|
 | 29/12/2026 | 2026-12-new-language | Un idioma nuevo cada noche | Olvidas a la persona; aprendes el de la abuela | RXYTnctBFmA |
-| 30/12/2026 | 2026-12-every-lie | Cada mentira se cumple si alguien la cree | «I'm fine»: dejas de sentir; solo tu padre no se lo cree | |
+| 30/12/2026 | 2026-12-every-lie | Cada mentira se cumple si alguien la cree | «I'm fine»: dejas de sentir; solo tu padre no se lo cree | WI0h9T8gfho |
