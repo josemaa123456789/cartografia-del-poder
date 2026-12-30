@@ -46,7 +46,7 @@ jobs:
   dibujo:
     needs: sonido
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     strategy: {matrix: {parte: [0, 1, 2, 3]}}
     steps:
       - uses: actions/checkout@v4
@@ -58,11 +58,12 @@ jobs:
       - working-directory: remotion
         env: {P: "${{ matrix.parte }}"}
         run: |
-          npm ci --no-audit --no-fund && npx remotion browser ensure
+          npm ci --no-audit --no-fund && { timeout 3m npx remotion browser ensure || timeout 3m npx remotion browser ensure; }
           R=$(python3 -c "
           import json,math,os
           f=json.load(open('src/historia/datos/tiempos.json'))['frases'];n=math.ceil((f[-1]['e']+5)*30);p=int(os.environ['P']);print(f'{n*p//4}-{n*(p+1)//4-1}')")
-          npx remotion render src/historia-root.jsx Historia out/p$P.mp4 --frames=$R --muted --concurrency=4 --crf=18 --log=error
+          dibuja() { timeout -k 20 9m npx remotion render src/historia-root.jsx Historia out/p$P.mp4 --frames=$R --muted --concurrency=4 --crf=18 --log=error; }
+          dibuja || dibuja   # el 30/12/2026 una parte se quedó colgada: se corta y se repite
       - uses: actions/upload-artifact@v4
         with: {name: "parte-${{ matrix.parte }}", path: "remotion/out/p*.mp4", retention-days: 3}
   union:
