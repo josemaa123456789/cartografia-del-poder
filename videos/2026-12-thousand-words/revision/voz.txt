@@ -1,0 +1,131 @@
+     0    0.5 N        0.96  202ppm | You wake up, you stub your toe, and you say eleven words your mother doesn't know you know. And next to your head, a number drops.
+     1    8.4 leo      1.00  135ppm | What is that?
+     2    9.9 N        1.00  152ppm | Three more.
+     3   10.8 leo      1.00  184ppm | Is it counting my words?
+     4   12.6 N        1.00  159ppm | Five more.
+     5   13.6 leo      1.00  191ppm | Oh no. No, no, no, no, no, no.
+!!   6   16.5 N        0.79  136ppm | You have one thousand words left. Not today. Ever.  || OÍDO: You have 1,000 words left. Not today. Ever.
+     7   20.6 N        1.00  160ppm | Every word you say costs one. Every word you write costs two, so don't even think about texting.
+     8   27.5 N        1.00  199ppm | And when it gets to zero, that's it. You never speak again.
+     9   31.3 N        1.00  182ppm | Which is bad timing. Because on Saturday, you have to give a speech.
+    10   35.9 N        1.00  147ppm | Danny, your best friend, is getting married. To Grace, from downstairs. You're the best man.
+    11   42.2 dani     1.00  182ppm | Four days, man! Is the speech ready? Is it funny? Is it too funny?
+!!  12   47.0 leo      0.43  128ppm | Two hundred words.  || OÍDO: 200 words
+    13   48.6 dani     1.00  176ppm | You counted them?
+    14   49.8 N        1.00  159ppm | You have no idea, Danny.
+    15   52.0 N        0.93  190ppm | So you make a budget. In your head, because a pencil costs double. Two hundred for the speech. A hundred for Mom. Fifty for emergencies. And the rest, for the rest of your life. Easy.
+    16   63.4 N        1.00  222ppm | Then the internet goes down, and you have to call the company.
+    17   66.8 robot    1.00  230ppm | Please tell me the reason for your call.
+    18   69.1 leo      1.00   63ppm | Representative.
+    19   70.2 robot    1.00  118ppm | Did you say: refrigerator?
+    20   72.4 leo      1.00   49ppm | Representative!
+    21   73.8 robot    1.00  135ppm | Great. Let's talk about your refrigerator.
+    22   76.6 leo      1.00  171ppm | I don't want a refrigerator! I want a human being!
+    23   80.3 robot    0.92  138ppm | Did you say: human bean?
+!!  24   82.8 N        0.72  145ppm | Forty minutes. Two hundred and six words. You now own a refrigerator.  || OÍDO: 40 minutes. 206 words. You now own a refrigerator.
+    25   88.2 N        1.00  188ppm | You need comfort. You go to see Samir.
+    26   90.9 leo      1.00  138ppm | One kebab. Everything on it.
+    27   93.2 samir    1.00   71ppm | Onions?
+    28   94.2 leo      1.00   90ppm | Yes.
+    29   95.1 samir    1.00   77ppm | Lettuce?
+    30   96.0 leo      1.00   90ppm | Yes.
+    31   96.8 samir    1.00   76ppm | Sauce?
+    32   97.8 leo      1.00  144ppm | That's what everything means, Samir!
+    33  100.0 samir    1.00   80ppm | …So, no sauce?
+    34  102.7 N        0.90  179ppm | By Tuesday night, you're down to six hundred. So you decide to stop talking completely.
+    35  107.8 N        1.00  170ppm | And that's when it gets weird.
+    36  110.3 N        1.00  138ppm | On Wednesday there's a big meeting. Everybody talks. You don't.
+    37  114.8 jefe     1.00  144ppm | Ollie hasn't said a word. He's seen something. What have we missed, Ollie?
+    38  120.4 leo      1.00  102ppm | Why?
+    39  121.2 N        1.00  109ppm | The room goes quiet. One minute. Two.
+    40  125.2 jefe     1.00  143ppm | My God. He's right. Why are we doing any of this?
+    41  129.9 N        0.99  185ppm | They cancel the whole project. You get an office with a door. It cost you one word.
+    42  135.8 N        1.00  184ppm | Then Maya sits down next to you, and tells you about her day. You can't interrupt. So she keeps going.
+    43  142.5 N        1.00  141ppm | She plays the drums. She's scared of elevators. In March, she almost quit.
+    44  148.2 marta    0.94  166ppm | I tried to tell you. You were explaining your fantasy football team.
+    45  152.7 N        1.00  196ppm | You've sat next to her for four years.
+    46  155.5 N        0.96  180ppm | Mom calls. She talks for forty minutes about a neighbor's hip. And at the end, instead of yeah yeah okay bye, you pick your words.
+    47  164.1 leo      1.00  214ppm | I love you, Mom.
+    48  165.3 N        1.00  139ppm | There's a long silence.
+    49  167.2 madre    1.00  128ppm | …Oliver, are you in jail?
+    50  170.0 N        0.93  158ppm | A lady says bless you. You say thank you. She says no, thank you. It's a trap. It costs you nineteen words.
+    51  178.4 N        0.94  205ppm | Then a man asks you for directions. You point. He gets there. You used to do that in ninety words, and people ended up at the airport.
+    52  186.7 N        0.93  168ppm | Then you wake up on Thursday, and eighty-one words are gone. Overnight. It turns out you talk in your sleep.
+    53  194.1 N        1.00  137ppm | Danny asks what you said. Mostly refrigerator.
+    54  197.3 N        1.00  229ppm | From now on, you sleep with a sock in your mouth.
+    55  200.5 N        1.00  175ppm | And then there's Nina. She's nine. She's Grace's daughter. Every morning, for two years, you've said good morning to her on the stairs.
+    56  208.6 N        1.00  177ppm | She has never said it back. Not once. You always thought she was kind of rude.
+    57  214.2 N        1.00  155ppm | But today you're saving words. So you just wave.
+    58  218.0 N        1.00  162ppm | And she waves back. With both hands. Then her hands keep going.
+    59  222.6 N        1.00  118ppm | She's not rude. She's deaf.
+    60  225.8 N        0.92  160ppm | Seven hundred good mornings, to a girl who couldn't hear a single one. Danny told you. He told you twice. You were talking.
+    61  234.9 N        1.00  160ppm | So you sit on the stairs, and she teaches you. Hello. Thank you. Kebab.
+    62  240.2 N        0.99  173ppm | And you notice something. You've been talking for an hour. And the number hasn't moved.
+    63  245.6 N        1.00  196ppm | Whoever built this thing, thought words only come out of mouths.
+    64  249.4 N        1.00  175ppm | You're terrible at it, obviously. You try to tell her you're tired. Nina laughs so hard, she has to sit down.
+    65  256.7 N        1.00  208ppm | You told her you're a potato.
+    66  258.6 N        1.00  182ppm | But it's fine, she says. Danny's been learning for two years. And yesterday, he told her he was a horse.
+    67  265.6 N        1.00  172ppm | Every evening, Nina quizzes you. By Friday, you can tell a joke. A bad one. She says it's the worst one she's ever seen.
+    68  274.3 N        1.00  222ppm | That night, you go over the speech in your head. It's got the school bus in it. It's got the camping trip. It's the best thing you've ever written, and you can't write it down.
+!!  69  284.0 N        0.88  177ppm | You count it one more time. Two hundred, exactly. Then you put in the sock.  || OÍDO: You count it one more time, 200 exactly, then you put in the sock.
+!!  70  289.4 N        0.70  163ppm | Saturday. You wake up with two hundred and fourteen words. Two hundred for the speech, and fourteen to spare. You did it.  || OÍDO: Saturday. You wake up with 214 words. 200 for the speech and 14 to spare. You did it!
+    71  297.7 novia    1.00  129ppm | Ollie? Danny's locked himself in the bathroom.
+    72  301.1 N        1.00  162ppm | Of course he has.
+    73  303.0 dani     1.00  199ppm | I can't do it, Ollie. What if I'm bad at this?
+    74  306.5 dani     1.00  204ppm | It's not just Grace. It's Nina. She lets me sit next to her at dinner. And I told that kid I was a horse.
+    75  313.9 N        1.00  209ppm | You could give him a thumbs up. You could sign something nice. But there's a door between you.
+    76  319.2 N        1.00  178ppm | You look at the number. You know exactly what this costs.
+    77  323.8 padrino  1.00  178ppm | Danny. In third grade, I wet my pants on the bus.
+    78  327.7 padrino  1.00  216ppm | And you poured your juice on yourself. So nobody would know which one of us it was.
+    79  332.8 padrino  1.00  155ppm | You learned a whole language, badly, for a nine year old. She doesn't think you're a horse.
+    80  339.5 padrino  1.00  198ppm | She thinks you're the one who tried.
+    81  342.4 N        1.00  198ppm | And you keep going. The camping trip. The hospital. The night you had nowhere to sleep, and he gave you the bed.
+    82  349.2 N        1.00  161ppm | You give him the speech. The whole speech. Through a bathroom door, to one person.
+    83  355.7 N        1.00  147ppm | The door opens.
+    84  357.1 dani     1.00   84ppm | Was that… the speech?
+!!  85  360.1 leo      0.67  112ppm | Yep.  || OÍDO: Yup
+    86  360.8 dani     1.00   75ppm | It's really good.
+    87  363.4 leo      1.00  137ppm | Zip your fly.
+!!  88  364.8 N        0.80  144ppm | Three words left. And a hundred and forty people waiting outside.  || OÍDO: Three words left, and 140 people waiting outside.
+    89  369.8 N        1.00  147ppm | Somebody taps a glass. Everybody turns around. You stand up. And you don't say anything.
+    90  376.1 N        1.00  130ppm | Five seconds. Ten. Your boss is here. He whispers: watch this, he's a genius.
+    91  382.7 N        1.00  185ppm | In the front row, Nina is looking at her shoes. She does that at speeches. Nobody ever remembers to translate.
+    92  390.0 N        1.00  200ppm | So you raise your hands.
+    93  392.0 N        1.00  129ppm | Nina looks up.
+    94  394.4 N        1.00  179ppm | You sign it badly. You sign it like a man fighting a bee. You say: this is Danny. Danny is my horse.
+    95  401.9 N        1.00  159ppm | And Nina laughs. Out loud. Alone. The only person at the whole wedding who gets the joke.
+    96  408.5 N        1.00  171ppm | For once in her life, it's everybody else who's waiting for the translation.
+    97  413.9 N        1.00  225ppm | So Nina stands on her chair, and signs it back properly. And Grace says it out loud, for the rest of them.
+    98  419.9 novia    1.00  115ppm | He says: Danny is not the best looking. Or the smartest.
+    99  425.8 novia    0.96  181ppm | But when you're scared, he's the one who gets wet with you.
+   100  429.9 N        1.00  152ppm | Danny is crying so much, the photographer gives up.
+   101  433.8 N        1.00  190ppm | You still have three words. And everybody's waiting for the obvious three. But you don't need to spend them. You've got a hand.
+   102  442.1 N        1.00  198ppm | A year goes by. You still have three words. You keep them, like the last three matches in the box. You still sleep with the sock.
+   103  450.1 N        0.98  164ppm | And people start to learn. Samir learns onions. He signs it across the street, at everyone.
+   104  456.1 N        0.92  159ppm | Your meetings are silent now. They're eleven minutes long. Your mom learned from videos. She still talks for forty minutes.
+   105  464.0 N        0.93  163ppm | And then, one Sunday in spring, Danny calls you to the hospital. Room twelve.
+   106  469.4 N        1.00  164ppm | Grace is holding somebody very small. Nina is signing to him already. Of course she is. She's his big sister.
+   107  477.2 N        1.00  209ppm | And you finally know what the three words were for.
+   108  481.1 leo      1.00   85ppm | Hi.
+   109  482.5 leo      1.00  109ppm | I'm Ollie.
+   110  485.2 N        1.00  143ppm | Zero. The number goes out, like a lamp.
+   111  489.3 N        1.00  208ppm | That was the last thing you ever said. And you've never talked so much in your life.
+   112  495.2 N        0.88  178ppm | So, what about you? If you had one thousand words left, starting now: who would get them?
+   113  501.1 N        1.00  242ppm | And who have you been saying good morning to, without ever checking if they heard it?
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         3.3 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -16.1 LUFS
+    LRA high:  -12.8 LUFS
+
+  True peak:
+    Peak:       -0.7 dBFS
+[out#0/null @ 0x5651efb3d040] video:0KiB audio:95636KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:30.08 bitrate=N/A speed= 372x elapsed=0:00:01.37    
