@@ -26,13 +26,13 @@
     25   88.2 N        1.00  188ppm | You need comfort. You go to see Samir.
     26   90.9 leo      1.00  138ppm | One kebab. Everything on it.
     27   93.2 samir    1.00   71ppm | Onions?
-    28   94.2 leo      1.00   90ppm | Yes.
+    28   94.2 leo      1.00   91ppm | Yes.
     29   95.1 samir    1.00   77ppm | Lettuce?
-    30   96.0 leo      1.00   90ppm | Yes.
+    30   96.0 leo      1.00   91ppm | Yes.
     31   96.8 samir    1.00   76ppm | Sauce?
     32   97.8 leo      1.00  144ppm | That's what everything means, Samir!
     33  100.0 samir    1.00   80ppm | …So, no sauce?
-    34  102.7 N        0.90  179ppm | By Tuesday night, you're down to six hundred. So you decide to stop talking completely.
+    34  102.6 N        0.90  179ppm | By Tuesday night, you're down to six hundred. So you decide to stop talking completely.
     35  107.8 N        1.00  170ppm | And that's when it gets weird.
     36  110.3 N        1.00  138ppm | On Wednesday there's a big meeting. Everybody talks. You don't.
     37  114.8 jefe     1.00  144ppm | Ollie hasn't said a word. He's seen something. What have we missed, Ollie?
@@ -51,15 +51,15 @@
     50  170.0 N        0.93  158ppm | A lady says bless you. You say thank you. She says no, thank you. It's a trap. It costs you nineteen words.
     51  178.4 N        0.94  205ppm | Then a man asks you for directions. You point. He gets there. You used to do that in ninety words, and people ended up at the airport.
     52  186.7 N        0.93  168ppm | Then you wake up on Thursday, and eighty-one words are gone. Overnight. It turns out you talk in your sleep.
-    53  194.1 N        1.00  137ppm | Danny asks what you said. Mostly refrigerator.
+    53  194.0 N        1.00  137ppm | Danny asks what you said. Mostly refrigerator.
     54  197.3 N        1.00  229ppm | From now on, you sleep with a sock in your mouth.
     55  200.5 N        1.00  175ppm | And then there's Nina. She's nine. She's Grace's daughter. Every morning, for two years, you've said good morning to her on the stairs.
     56  208.6 N        1.00  177ppm | She has never said it back. Not once. You always thought she was kind of rude.
-    57  214.2 N        1.00  155ppm | But today you're saving words. So you just wave.
+    57  214.1 N        1.00  155ppm | But today you're saving words. So you just wave.
     58  218.0 N        1.00  162ppm | And she waves back. With both hands. Then her hands keep going.
     59  222.6 N        1.00  118ppm | She's not rude. She's deaf.
     60  225.8 N        0.92  160ppm | Seven hundred good mornings, to a girl who couldn't hear a single one. Danny told you. He told you twice. You were talking.
-    61  234.9 N        1.00  160ppm | So you sit on the stairs, and she teaches you. Hello. Thank you. Kebab.
+    61  234.8 N        1.00  161ppm | So you sit on the stairs, and she teaches you. Hello. Thank you. Kebab.
     62  240.2 N        0.99  173ppm | And you notice something. You've been talking for an hour. And the number hasn't moved.
     63  245.6 N        1.00  196ppm | Whoever built this thing, thought words only come out of mouths.
     64  249.4 N        1.00  175ppm | You're terrible at it, obviously. You try to tell her you're tired. Nina laughs so hard, she has to sit down.
@@ -90,28 +90,28 @@
     89  369.8 N        1.00  147ppm | Somebody taps a glass. Everybody turns around. You stand up. And you don't say anything.
     90  376.1 N        1.00  130ppm | Five seconds. Ten. Your boss is here. He whispers: watch this, he's a genius.
     91  382.7 N        1.00  185ppm | In the front row, Nina is looking at her shoes. She does that at speeches. Nobody ever remembers to translate.
-    92  390.0 N        1.00  200ppm | So you raise your hands.
+    92  390.0 N        1.00  199ppm | So you raise your hands.
     93  392.0 N        1.00  129ppm | Nina looks up.
     94  394.4 N        1.00  179ppm | You sign it badly. You sign it like a man fighting a bee. You say: this is Danny. Danny is my horse.
     95  401.9 N        1.00  159ppm | And Nina laughs. Out loud. Alone. The only person at the whole wedding who gets the joke.
     96  408.5 N        1.00  171ppm | For once in her life, it's everybody else who's waiting for the translation.
     97  413.9 N        1.00  225ppm | So Nina stands on her chair, and signs it back properly. And Grace says it out loud, for the rest of them.
     98  419.9 novia    1.00  115ppm | He says: Danny is not the best looking. Or the smartest.
-    99  425.8 novia    0.96  181ppm | But when you're scared, he's the one who gets wet with you.
-   100  429.9 N        1.00  152ppm | Danny is crying so much, the photographer gives up.
-   101  433.8 N        1.00  190ppm | You still have three words. And everybody's waiting for the obvious three. But you don't need to spend them. You've got a hand.
-   102  442.1 N        1.00  198ppm | A year goes by. You still have three words. You keep them, like the last three matches in the box. You still sleep with the sock.
-   103  450.1 N        0.98  164ppm | And people start to learn. Samir learns onions. He signs it across the street, at everyone.
-   104  456.1 N        0.92  159ppm | Your meetings are silent now. They're eleven minutes long. Your mom learned from videos. She still talks for forty minutes.
-   105  464.0 N        0.93  163ppm | And then, one Sunday in spring, Danny calls you to the hospital. Room twelve.
-   106  469.4 N        1.00  164ppm | Grace is holding somebody very small. Nina is signing to him already. Of course she is. She's his big sister.
-   107  477.2 N        1.00  209ppm | And you finally know what the three words were for.
-   108  481.1 leo      1.00   85ppm | Hi.
-   109  482.5 leo      1.00  109ppm | I'm Ollie.
-   110  485.2 N        1.00  143ppm | Zero. The number goes out, like a lamp.
-   111  489.3 N        1.00  208ppm | That was the last thing you ever said. And you've never talked so much in your life.
-   112  495.2 N        0.88  178ppm | So, what about you? If you had one thousand words left, starting now: who would get them?
-   113  501.1 N        1.00  242ppm | And who have you been saying good morning to, without ever checking if they heard it?
+    99  425.8 novia    1.00  169ppm | But when you're scared, he makes sure you're not the only one.
+   100  430.2 N        1.00  152ppm | Danny is crying so much, the photographer gives up.
+   101  434.1 N        1.00  190ppm | You still have three words. And everybody's waiting for the obvious three. But you don't need to spend them. You've got a hand.
+   102  442.4 N        1.00  198ppm | A year goes by. You still have three words. You keep them, like the last three matches in the box. You still sleep with the sock.
+   103  450.4 N        0.98  164ppm | And people start to learn. Samir learns onions. He signs it across the street, at everyone.
+   104  456.4 N        0.92  159ppm | Your meetings are silent now. They're eleven minutes long. Your mom learned from videos. She still talks for forty minutes.
+   105  464.3 N        0.93  163ppm | And then, one Sunday in spring, Danny calls you to the hospital. Room twelve.
+   106  469.6 N        1.00  164ppm | Grace is holding somebody very small. Nina is signing to him already. Of course she is. She's his big sister.
+   107  477.5 N        1.00  209ppm | And you finally know what the three words were for.
+   108  481.3 leo      1.00   85ppm | Hi.
+   109  482.8 leo      1.00  109ppm | I'm Ollie.
+   110  485.5 N        1.00  143ppm | Zero. The number goes out, like a lamp.
+   111  489.6 N        1.00  208ppm | That was the last thing you ever said. And you've never talked so much in your life.
+   112  495.5 N        0.88  178ppm | So, what about you? If you had one thousand words left, starting now: who would get them?
+   113  501.4 N        1.00  242ppm | And who have you been saying good morning to, without ever checking if they heard it?
 
 Summary:
 
@@ -120,12 +120,12 @@ Summary:
     Threshold: -24.3 LUFS
 
   Loudness range:
-    LRA:         3.3 LU
+    LRA:         3.2 LU
     Threshold: -34.3 LUFS
-    LRA low:   -16.1 LUFS
+    LRA low:   -16.0 LUFS
     LRA high:  -12.8 LUFS
 
   True peak:
-    Peak:       -0.7 dBFS
-[out#0/null @ 0x5651efb3d040] video:0KiB audio:95636KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
-size=N/A time=00:08:30.08 bitrate=N/A speed= 372x elapsed=0:00:01.37    
+    Peak:       -0.5 dBFS
+[out#0/null @ 0x56068789c300] video:0KiB audio:95680KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:30.34 bitrate=N/A speed= 287x elapsed=0:00:01.77    
