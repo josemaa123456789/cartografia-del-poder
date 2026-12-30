@@ -18,3 +18,9 @@ export const MiniaturaMentira = () => <svg viewBox="0 0 1280 720" width="1280" h
   <g transform="translate(1330 1730) scale(-1.55 1.55)"><Jirafa t={0.2} /></g>
   <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.3]} t={0.3} x={330} y={1110} escala={1.75} sombra={false} />
   <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke" textAnchor="middle"><text fontFamily="Titular" x={850} y={655} fontSize={120} strokeWidth={26} fill="#ffc93c" transform="rotate(-3 840 640)">I MADE IT UP</text></g></svg>;
+
+// Episodio 3: tres palabras y un calcetín en la boca.
+export const MiniaturaPalabras = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><defs><radialGradient id="fm3" cx=".35" cy=".5" r=".9"><stop offset="0" stopColor="#ffe14d" /><stop offset="1" stopColor="#ff9a1f" /></radialGradient></defs><rect width="1280" height="720" fill="url(#fm3)" />
+  <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.2]} t={0.3} x={360} y={1110} escala={1.75} sombra={false} />
+  <g transform="translate(385 452) scale(1.7) rotate(-4)" stroke={TINTA} strokeWidth={6} strokeLinejoin="round"><path d="M-26 -8 H26 V58 Q26 78 46 84 L78 92 Q98 104 84 122 Q74 132 40 126 Q-26 118 -26 66Z" fill="#fff" /><path d="M-22 18 H22 M-22 36 H22" stroke="#e8453c" strokeWidth={9} /></g>
+  <g transform="translate(955 350) rotate(4)"><rect x={-270} y={-275} width={540} height={550} rx={60} fill={TINTA} stroke="#fff" strokeWidth={14} /><text y={95} textAnchor="middle" fontFamily="Titular" fontSize={430} fill="#ff4d3d">3</text><text y={225} textAnchor="middle" fontFamily="Titular" fontSize={86} fill="#fff">WORDS LEFT</text></g></svg>;
