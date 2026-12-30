@@ -1,6 +1,6 @@
 {
 "titulo": "What If You Only Had 1,000 Words Left to Say?",
-"version": 1,
+"version": 2,
 "idioma": "en",
 "voces": {
 "N": "VCgLBmBjldJmfphyB8sZ",
@@ -3720,7 +3720,7 @@
 ],
 [
 "novia",
-"But when you're scared, he's the one who gets wet with you.",
+"But when you're scared, he makes sure you're not the only one.",
 0,
 {
 "tono": "[emotional]"
@@ -3905,10 +3905,6 @@
 "p": [
 [
 0,
-"quieto"
-],
-[
-0.7,
 "tq"
 ]
 ],
@@ -4651,24 +4647,36 @@
 "x": 780,
 "y": 960,
 "e": 1.0,
-"obj": "tq",
+"hasta": 1,
 "p": [
 [
 0,
 "pensar"
-],
-[
-1,
-"tq"
 ]
 ],
 "c": [
 [
 0,
 "duda"
-],
+]
+]
+},
+{
+"q": "leo",
+"x": 780,
+"y": 960,
+"e": 1.0,
+"obj": "tq",
+"l": 1,
+"p": [
 [
-1,
+0,
+"tq"
+]
+],
+"c": [
+[
+0,
 "feliz"
 ]
 ]
