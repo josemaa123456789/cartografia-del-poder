@@ -9,7 +9,7 @@ Un episodio nuevo cada día, público a las 21:00 de Madrid. Rama de trabajo: `c
 5. **Miniatura.** Componente propio en `remotion/src/historia/miniatura.jsx`, guardada como `miniatura.png` en la carpeta. Dos figuras grandes, 2-3 palabras.
 6. **Producir.** `publicacion.json` con `"subir": false` y push de `historia.json`. Revisar `revision/voz.txt` (frases con `!!`) y las hojas de fotogramas.
 7. **Subir.** `"subir": true` y `"publicar_el": "AAAA-MM-DDTHH:MM"` (Madrid), cambiando también `version` en `historia.json` para que arranque. Después, `"subir": false` y `video_id`.
-8. **Apuntar** el episodio en la tabla y la miniatura en `docs/ollie-ajustes.json`.
+8. **Apuntar** el episodio en la tabla. La subida ya pone la miniatura: en `docs/ollie-ajustes.json` solo van las que hayan fallado (YouTube limita cuántas se ponen al día), y se quitan al quedar puestas.
 
 Límites: 131.000 créditos de ElevenLabs al mes (unos 3.300 por episodio). Cada subida gasta 1.600 de las 10.000 unidades diarias de YouTube. El repositorio es público: ni audios, ni vídeos, ni claves.
 
