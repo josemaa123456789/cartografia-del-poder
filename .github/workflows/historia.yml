@@ -25,7 +25,7 @@ jobs:
           echo "$C" | grep -Eq '^videos/[A-Za-z0-9._-]+$' && echo "carpeta=$C" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: pip install -q numpy && for i in 1 2 3; do sudo timeout -k 10 150 sh -c 'apt-get update -qq \&\& apt-get install -y -qq ffmpeg > /dev/null' \&\& break; done
       - uses: actions/cache/restore@v4
         with: {path: ~/.cache/historia, key: "historia-${{ github.run_id }}", restore-keys: historia-}
       - env:
@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-core > /dev/null
+      - run: for i in 1 2 3; do sudo timeout -k 10 150 sh -c 'apt-get update -qq \&\& apt-get install -y -qq fonts-noto-cjk fonts-noto-core > /dev/null' \&\& break; done
       - uses: actions/download-artifact@v4
         with: {name: sonido, path: remotion}
       - working-directory: remotion
@@ -76,7 +76,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: a, merge-multiple: true}
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          for i in 1 2 3; do sudo timeout -k 10 150 sh -c 'apt-get update -qq \&\& apt-get install -y -qq ffmpeg > /dev/null' \&\& break; done
           find a -type f; for i in 0 1 2 3; do echo "file '$PWD/a/p$i.mp4'"; done > l.txt
           ffmpeg -v error -f concat -safe 0 -i l.txt -i "$(find a -name historia.m4a)" -map 0:v -map 1:a -c copy -shortest -movflags +faststart video.mp4
           ffprobe -v error -show_entries stream=codec_type,duration video.mp4
