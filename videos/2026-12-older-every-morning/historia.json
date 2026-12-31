@@ -1,0 +1,5121 @@
+{
+"titulo": "What If You Woke Up One Year Older Every Morning?",
+"version": 1,
+"idioma": "en",
+"voces": {
+"N": "VCgLBmBjldJmfphyB8sZ",
+"leo": "yl2ZDV1MzN4HbQJbMihG",
+"dani": "6OzrBCQf8cjERkYgzSg8",
+"padre": "pCL8Ua4MoAGISUaDmw69",
+"marta": "WtA85syCrJwasGeHGH2p",
+"samir": "q0IMILNRPxOgtBTS4taI",
+"delegado": "1riC9LCgsmhq4ZULTvAz",
+"abuela": "5u41aNhyCU6hXOcjPPv0",
+"madre": "A0g6t0RQc9zkMPsGNEIG",
+"jefe": "ZSWSO3mSuEXk4sBLKioG",
+"leo40": "RPEIZnKMqlQiZyZd1Dae",
+"leo58": "RPEIZnKMqlQiZyZd1Dae",
+"leo81": "bRlp5mUWs01wX4H4oW4X",
+"betty": "0rEo3eAjssGDUCXHYENf"
+},
+"planos": [
+{
+"f": "fiesta",
+"n": [
+[
+"N",
+"It's New Year's Eve. Ten seconds to midnight. And you say the same thing you say every single year.",
+0
+],
+[
+"leo",
+"I just can't wait for this year to be over.",
+0,
+{
+"tono": "[sighing]"
+}
+],
+[
+"N",
+"And this time, something hears you.",
+0,
+{
+"tono": "[mysterious]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 760,
+"y": 930,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+2,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+1,
+-1
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1300,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+],
+"salta": 0.3
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"DEC 31",
+28
+]
+]
+}
+],
+"musica": "comedia",
+"golpe": 2.6,
+"s": [
+[
+"fiesta",
+0,
+0.4,
+4
+],
+[
+"impacto",
+2.6,
+0.6
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The next morning, you wake up with a white hair. The morning after that, your back makes a noise.",
+0
+],
+[
+"N",
+"Because every time you wake up, you're exactly one year older.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 880,
+"y": 930,
+"p": [
+[
+0,
+"pensar"
+],
+[
+0.62,
+"susto"
+],
+[
+1,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+0.62,
+"panico"
+],
+[
+1,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 1",
+29
+],
+[
+0.5,
+"JAN 2",
+30
+],
+[
+1.3,
+"JAN 3",
+31
+],
+[
+1.6,
+"JAN 4",
+32
+]
+]
+}
+],
+"musica": "comedia",
+"golpe": 0.85,
+"s": [
+[
+"crujido",
+0.85,
+0.9
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"Not older like, more mature. Older. A whole year, every night.",
+0
+],
+[
+"N",
+"On January twelfth, you'll be forty. By the end of February, you'll be almost ninety. And if you make it to the middle of March, you'll be a hundred.",
+0
+],
+[
+"N",
+"Nobody makes it to the middle of April.",
+0.4,
+{
+"tono": "[serious]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"hasta": 1,
+"p": [
+[
+0,
+"pensar"
+]
+],
+"c": [
+[
+0,
+"duda"
+]
+]
+},
+{
+"q": "leo40",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"l": 1,
+"hasta": 1.3,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+]
+]
+},
+{
+"q": "leo81",
+"x": 960,
+"y": 960,
+"e": 1.05,
+"l": 1.3,
+"hasta": 2,
+"p": [
+[
+0,
+"susto"
+]
+],
+"c": [
+[
+0,
+"panico"
+]
+]
+}
+],
+"o": [
+{
+"t": "cartel",
+"txt": "JAN 12: 40",
+"x": 400,
+"y": 330,
+"tam": 96,
+"l": 1.05
+},
+{
+"t": "cartel",
+"txt": "FEB 28: 87",
+"x": 1520,
+"y": 330,
+"tam": 96,
+"l": 1.35,
+"color": "#ffb03b"
+},
+{
+"t": "cartel",
+"txt": "MAR 13: 100",
+"x": 960,
+"y": 170,
+"tam": 100,
+"l": 1.65,
+"color": "#ff6b5e"
+},
+{
+"t": "cartel",
+"txt": "?",
+"x": 960,
+"y": 560,
+"tam": 420,
+"l": 2
+}
+],
+"musica": "comedia",
+"golpe": 2,
+"colores": [
+"#3a1238",
+"#a8324f"
+],
+"s": [
+[
+"impacto",
+2,
+0.7
+]
+]
+},
+{
+"f": "portal",
+"n": [
+[
+"N",
+"On the fourth, you're thirty-two, and late for work. On the stairs there's Betty, from the fourth floor. She's eighty-one. She's always there, and she always wants to talk.",
+0
+],
+[
+"betty",
+"What's the hurry, kid? Sit down. I'll tell you about the time I stole a bus.",
+0,
+{
+"tono": "[playful]"
+}
+],
+[
+"leo",
+"Some other day, Betty!",
+0,
+{
+"tono": "[rushed]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 300,
+"y": 930,
+"de": 300,
+"hasta": 1.5,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.4,
+"movil"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 760,
+"y": 930,
+"de": 300,
+"dur": 2.2,
+"l": 1.5,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+2,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoHabla"
+],
+[
+2,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"normal"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 4",
+32
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+}
+],
+"musica": "comedia",
+"colores": "2B"
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"Your mom takes it really well. She takes it as a birthday.",
+0
+],
+[
+"madre",
+"Happy birthday, sweetheart! Again!",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"N",
+"On day one there's a three-layer cake. By the second week, it's a cupcake. By the third, it's a candle in a bagel.",
+0
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 640,
+"y": 940,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"feliz"
+],
+[
+2.6,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "madre",
+"x": 1260,
+"y": 940,
+"gira": true,
+"obj": "tarta",
+"p": [
+[
+0,
+"movil"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"movil"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+2.7,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 5",
+33
+]
+]
+},
+{
+"t": "confeti",
+"l": 1,
+"hasta": 2
+}
+],
+"musica": "comedia",
+"s": [
+[
+"globo",
+1,
+0.6
+],
+[
+"globo",
+1.4,
+0.5
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"On the eighth, you're thirty-six. You walk past some teenagers on skateboards, and a voice comes out of you. It isn't your voice. It's your mother's.",
+0
+],
+[
+"leo",
+"Where are your helmets?",
+0,
+{
+"tono": "[stern]"
+}
+],
+[
+"N",
+"They call you sir. You go home and lie down.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 620,
+"y": 915,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.7,
+"susto"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+0.7,
+"sorpresa"
+],
+[
+1,
+"enfado"
+],
+[
+2,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "vecino5",
+"x": 1230,
+"y": 915,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"sorpresa"
+],
+[
+2,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "vecino2",
+"x": 1500,
+"y": 915,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 8",
+36
+]
+]
+}
+],
+"musica": "comedia",
+"s": [
+[
+"calle",
+0,
+0.3,
+30
+],
+[
+"impacto_comico",
+2.4,
+0.4
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"N",
+"At forty, you start laughing at your boss's jokes. Out of nowhere. It just happens.",
+0
+],
+[
+"jefe",
+"Hey, Ollie! Working hard, or hardly working?",
+0,
+{
+"tono": "[jolly]"
+}
+],
+[
+"leo40",
+"Ha! Good one, sir.",
+0,
+{
+"tono": "[laughing]"
+}
+],
+[
+"N",
+"Oh no.",
+0,
+{
+"tono": "[horrified]"
+}
+],
+[
+"leo40",
+"Is it Friday yet?",
+0
+],
+[
+"jefe",
+"It's Tuesday.",
+0
+],
+[
+"leo40",
+"I just want this week to be over.",
+0,
+{
+"tono": "[groaning]"
+}
+]
+],
+"a": [
+{
+"q": "leo40",
+"x": 660,
+"y": 940,
+"obj": "cafe",
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"arriba"
+],
+[
+3,
+"cabeza"
+],
+[
+4,
+"hablar"
+],
+[
+6,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"risa"
+],
+[
+3,
+"panico"
+],
+[
+4,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+3,
+[
+0,
+0
+]
+],
+[
+4,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"senalar"
+],
+[
+2,
+"arriba"
+],
+[
+3,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+5,
+"normal"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 12",
+40
+]
+]
+}
+],
+"musica": "comedia",
+"golpe": 3,
+"s": [
+[
+"oficina",
+0,
+0.3,
+20
+],
+[
+"impacto_comico",
+2,
+0.4
+],
+[
+"frenazo",
+3,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"dani",
+"Dude. You look like my dentist.",
+0,
+{
+"tono": "[amazed]"
+}
+],
+[
+"leo40",
+"Danny, this is serious.",
+0
+],
+[
+"dani",
+"I know, I know. Quick question. Can you co-sign my mortgage?",
+0,
+{
+"tono": "[eager]"
+}
+]
+],
+"a": [
+{
+"q": "leo40",
+"x": 620,
+"y": 940,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"triste"
+],
+[
+2,
+"enfado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1240,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"cabeza"
+],
+[
+1,
+"quieto"
+],
+[
+2,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+2,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 14",
+42
+]
+]
+}
+],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"impacto_comico",
+2.95,
+0.4
+]
+]
+},
+{
+"f": "kebab",
+"n": [
+[
+"N",
+"At forty-five, you get heartburn. For the first time in your life, you look at Samir's menu, and you see the word: salad.",
+0
+],
+[
+"samir",
+"The usual, my friend? Extra spicy?",
+0,
+{
+"tono": "[cheerful]"
+}
+],
+[
+"leo40",
+"Is it… heavy?",
+0,
+{
+"tono": "[worried]"
+}
+],
+[
+"samir",
+"Who are you? What have you done with Ollie?",
+0,
+{
+"tono": "[horrified]"
+}
+]
+],
+"a": [
+{
+"q": "samir",
+"x": 1330,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+2.6,
+"susto"
+],
+[
+3,
+"senalar"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2.5,
+"sorpresa"
+],
+[
+3,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo40",
+"x": 620,
+"y": 960,
+"p": [
+[
+0,
+"pensar"
+],
+[
+2,
+"abrazo"
+],
+[
+3,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"duda"
+],
+[
+3,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-0.6
+]
+],
+[
+1,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 17",
+45
+]
+]
+}
+],
+"musica": "comedia",
+"frente": "mostrador",
+"s": [
+[
+"plancha",
+0,
+0.3,
+30
+],
+[
+"frenazo",
+2.8,
+0.4
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"At forty-seven, you make a noise every time you sit down. At fifty, you make a noise when somebody else sits down.",
+0
+]
+],
+"a": [
+{
+"q": "leo40",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.35,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+0.35,
+"panico"
+],
+[
+0.5,
+"cansado"
+],
+[
+0.85,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.85,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.9,
+"duda"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 19",
+47
+],
+[
+0.5,
+"JAN 22",
+50
+]
+]
+}
+],
+"musica": "comedia",
+"s": [
+[
+"crujido",
+0.38,
+0.8
+],
+[
+"crujido",
+0.88,
+0.9
+]
+]
+},
+{
+"f": "espera",
+"n": [
+[
+"N",
+"You go to the doctor. You have number ninety-four.",
+0
+],
+[
+"leo40",
+"Come on, come on. When is this going to be over?",
+0,
+{
+"tono": "[impatient]"
+}
+],
+[
+"N",
+"After three hours, he looks at your tests.",
+0
+],
+[
+"delegado",
+"Excellent news. You're in great shape, for a fifty-year-old.",
+0
+],
+[
+"leo40",
+"I'm twenty-eight.",
+0
+],
+[
+"delegado",
+"Ah. Then it's terrible news.",
+0,
+{
+"tono": "[grave]"
+}
+]
+],
+"a": [
+{
+"q": "leo40",
+"x": 520,
+"y": 930,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"arriba"
+],
+[
+2,
+"quieto"
+],
+[
+4,
+"hablar"
+],
+[
+5,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"enfado"
+],
+[
+3,
+"feliz"
+],
+[
+4,
+"duda"
+],
+[
+5,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-0.6
+]
+],
+[
+2,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "delegado",
+"x": 1180,
+"y": 930,
+"gira": true,
+"l": 2,
+"p": [
+[
+0,
+"pensar"
+],
+[
+3,
+"arriba"
+],
+[
+4,
+"jarras"
+],
+[
+5,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+3,
+"risa"
+],
+[
+4,
+"sorpresa"
+],
+[
+5,
+"triste"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 22",
+50
+]
+]
+},
+{
+"t": "turno",
+"x": 1280,
+"y": 250,
+"n": "12",
+"hasta": 1.95
+},
+{
+"t": "turno",
+"x": 1280,
+"y": 250,
+"n": "94",
+"l": 1.95
+}
+],
+"musica": "comedia",
+"s": [
+[
+"ding",
+1.95,
+0.5
+],
+[
+"impacto_comico",
+5.9,
+0.4
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"On the twenty-sixth, you're fifty-four. You're older than your mom. She calls to ask if you're wearing a jacket. You ask her if she's wearing a jacket. Nobody is wearing a jacket.",
+0
+]
+],
+"a": [
+{
+"q": "leo58",
+"x": 900,
+"y": 915,
+"obj": "movil",
+"p": [
+[
+0,
+"movil"
+],
+[
+0.6,
+"jarras"
+],
+[
+0.85,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+0.35,
+"duda"
+],
+[
+0.6,
+"enfado"
+],
+[
+0.85,
+"triste"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 26",
+54
+]
+]
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.2,
+900,
+480
+],
+"s": [
+[
+"calle",
+0,
+0.3,
+30
+],
+[
+"telefono",
+0.35,
+0.4,
+1
+],
+[
+"impacto_comico",
+0.99,
+0.35
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"On January thirtieth, you turn fifty-eight. That's how old your dad is.",
+0
+],
+[
+"N",
+"He calls you that night. Not to fix his printer. He just asks if you want to grab a beer.",
+0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo58",
+"x": 900,
+"y": 940,
+"obj": "movil",
+"p": [
+[
+0,
+"hundido"
+],
+[
+1,
+"movil"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"sorpresa"
+],
+[
+1.7,
+"feliz"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 30",
+58
+]
+]
+}
+],
+"musica": "emotiva",
+"h": "tarde",
+"cam": [
+1.02,
+960,
+540,
+1.25,
+900,
+480
+],
+"s": [
+[
+"telefono",
+1,
+0.4,
+1.2
+]
+]
+},
+{
+"f": "bar",
+"n": [
+[
+"N",
+"And your dad talks to you like he's never talked to you before. Like you're just some guy his age.",
+0
+],
+[
+"padre",
+"The day you were born, I drove home at twelve miles an hour. People were honking. I was crying.",
+0,
+{
+"tono": "[laughing softly]"
+}
+],
+[
+"leo58",
+"You never told me that.",
+0
+],
+[
+"padre",
+"You were never fifty-eight.",
+0.5,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+1,
+"sentadoManos"
+],
+[
+1.5,
+"sentadoHabla"
+],
+[
+2,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+1,
+"risa"
+],
+[
+1.8,
+"llorafeliz"
+],
+[
+2,
+"feliz"
+],
+[
+3,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo58",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+2,
+"sentadoHabla"
+],
+[
+3,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"sorpresa"
+],
+[
+1.6,
+"risa"
+],
+[
+2,
+"duda"
+],
+[
+3.4,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 30",
+58
+]
+]
+}
+],
+"musica": "emotiva",
+"frente": "mesabar",
+"cam": [
+1,
+960,
+540,
+1.25,
+960,
+560
+],
+"s": [
+[
+"bar",
+0,
+0.35,
+40
+]
+]
+},
+{
+"f": "bar",
+"n": [
+[
+"N",
+"You stay until they put the chairs on the tables. You don't look at your phone once.",
+0.4,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoManos"
+],
+[
+0.5,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo58",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+0.5,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 30",
+58
+]
+]
+}
+],
+"musica": "emotiva",
+"frente": "mesabar",
+"cam": [
+1.25,
+960,
+560,
+1.0,
+960,
+540
+],
+"s": [
+[
+"bar",
+0,
+0.3,
+20
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The next morning your knees hurt, it's raining, and you have to do your taxes.",
+0
+],
+[
+"leo58",
+"Ugh. Can this day be over already?",
+0,
+{
+"tono": "[groaning]"
+}
+]
+],
+"a": [
+{
+"q": "leo58",
+"x": 880,
+"y": 930,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.3,
+"hundido"
+],
+[
+1,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"enfado"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 31",
+58
+]
+]
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.15,
+900,
+500
+],
+"s": [
+[
+"crujido",
+0.2,
+0.6
+]
+]
+},
+{
+"f": "oficina",
+"n": [
+[
+"jefe",
+"Sixty-two! And we didn't even throw you a party! Happy retirement, Ollie!",
+0,
+{
+"tono": "[jolly]"
+}
+],
+[
+"N",
+"You've worked there for three years. They give you a gold watch, and a card that says: finally. You take the watch.",
+0
+]
+],
+"a": [
+{
+"q": "leo58",
+"x": 660,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"jarras"
+],
+[
+1.7,
+"movil"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+],
+[
+1,
+"duda"
+],
+[
+1.8,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "jefe",
+"x": 1330,
+"y": 940,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+],
+[
+1,
+"hablar"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 4",
+62
+]
+]
+},
+{
+"t": "confeti",
+"hasta": 1
+}
+],
+"musica": "comedia",
+"s": [
+[
+"aplausos",
+0,
+0.4,
+4
+]
+]
+},
+{
+"f": "calle",
+"n": [
+[
+"N",
+"In February it speeds up. Or maybe you just slow down. At sixty-five, the movies are cheaper. At seventy, Maya helps you cross the street.",
+0
+],
+[
+"marta",
+"Take your time, Ollie. The light's only been red twice.",
+0,
+{
+"tono": "[kindly]"
+}
+]
+],
+"a": [
+{
+"q": "leo58",
+"x": 660,
+"y": 915,
+"p": [
+[
+0,
+"arriba"
+],
+[
+0.6,
+"hundido"
+],
+[
+1,
+"movil"
+]
+],
+"obj": "baston",
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.6,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "marta",
+"x": 1080,
+"y": 915,
+"gira": true,
+"l": 0.7,
+"p": [
+[
+0,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 7",
+65
+],
+[
+0.65,
+"FEB 12",
+70
+]
+]
+}
+],
+"musica": "comedia",
+"s": [
+[
+"calle",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"One night, you stand up, you walk to the thermostat, and you turn it down two degrees. Nobody taught you that. It was just in there, waiting.",
+0
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 860,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+0.35,
+"senalar"
+],
+[
+0.65,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+0.35,
+"enfado"
+],
+[
+0.65,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+0.65,
+[
+0,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 14",
+72
+]
+]
+}
+],
+"musica": "comedia",
+"h": "noche",
+"cam": [
+1.02,
+960,
+540,
+1.25,
+900,
+480
+],
+"s": [
+[
+"interruptor",
+0.45,
+0.6
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"And at seventy-four, you start falling asleep in the middle of a",
+2.0
+],
+[
+"N",
+"sentence.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 860,
+"y": 940,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"susto"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+0.75,
+"dormido"
+],
+[
+1,
+"sorpresa"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 16",
+74
+]
+]
+},
+{
+"t": "zzz",
+"x": 1000,
+"y": 330,
+"l": 0.95,
+"hasta": 1
+}
+],
+"musica": "comedia",
+"h": "tarde",
+"s": [
+[
+"ronquido",
+0.98,
+0.6
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"On the twentieth, you do the math. If you're lucky, you've got ten mornings left.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"N",
+"And you find an old list, in a drawer. Things you were going to do when you had the time. Learn the piano. Fix things with your sister. See the ocean at night.",
+0
+],
+[
+"N",
+"The title just says: later.",
+0.5,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 880,
+"y": 930,
+"p": [
+[
+0,
+"hundido"
+],
+[
+1,
+"movil"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+2,
+"llora"
+]
+],
+"m": [
+[
+0,
+[
+0,
+0.8
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 20",
+78
+],
+[
+1,
+"FEB 20",
+78
+]
+]
+},
+{
+"t": "cuaderno",
+"titulo": "LATER",
+"l": 1.2,
+"lineas": [
+{
+"txt": "Learn the piano",
+"l": 1.6
+},
+{
+"txt": "Fix things with my sister",
+"l": 1.72
+},
+{
+"txt": "See the ocean at night",
+"l": 1.86
+}
+]
+}
+],
+"musica": "emotiva",
+"h": "noche",
+"cam": [
+1.05,
+960,
+540,
+1.3,
+880,
+520
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "portal",
+"n": [
+[
+"N",
+"On February twenty-third, the elevator breaks. You're eighty-one. It takes you forty minutes to get to the second floor.",
+0
+],
+[
+"N",
+"And there she is.",
+0
+],
+[
+"betty",
+"What's the hurry, kid?",
+0,
+{
+"tono": "[amused]"
+}
+],
+[
+"leo81",
+"No hurry, Betty. No hurry at all.",
+0,
+{
+"tono": "[out of breath, chuckling]"
+}
+],
+[
+"N",
+"And for the first time in your life, you sit down.",
+0.3,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 620,
+"y": 930,
+"hasta": 4.3,
+"obj": "baston",
+"p": [
+[
+0,
+"hundido"
+],
+[
+1,
+"quieto"
+],
+[
+3,
+"movil"
+]
+],
+"c": [
+[
+0,
+"cansado"
+],
+[
+1,
+"sorpresa"
+],
+[
+3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo81",
+"x": 700,
+"y": 900,
+"l": 4.3,
+"p": [
+[
+0,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+2,
+"sentadoHabla"
+],
+[
+3,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"listo"
+],
+[
+3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 23",
+81
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true,
+"l": 4.3
+}
+],
+"musica": "comedia",
+"s": [
+[
+"crujido",
+4.35,
+0.6
+]
+],
+"colores": "2B"
+},
+{
+"f": "portal",
+"n": [
+[
+"betty",
+"So, it's nineteen sixty-eight. I'm late for my own wedding. And there's a bus. With the engine running.",
+0,
+{
+"tono": "[storytelling]"
+}
+],
+[
+"N",
+"The story takes three hours. There's a goat in it. You laugh so hard, your teeth come out.",
+0
+],
+[
+"N",
+"They're new. The teeth, I mean. You didn't know they did that.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoManos"
+],
+[
+1.6,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"risa"
+],
+[
+2,
+"sorpresa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+0.6,
+"sentadoManos"
+],
+[
+1,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"risa"
+],
+[
+0.6,
+"sorpresa"
+],
+[
+1,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 23",
+81
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.25,
+960,
+560
+],
+"s": [
+[
+"risas",
+1.3,
+0.35
+]
+],
+"colores": "2B"
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"And the next morning, you wake up, and nothing hurts more than it did yesterday.",
+0
+],
+[
+"N",
+"Eighty-one. Still eighty-one.",
+0.4,
+{
+"tono": "[amazed]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 880,
+"y": 930,
+"p": [
+[
+0,
+"quieto"
+],
+[
+1,
+"cabeza"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"sorpresa"
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 24",
+81
+]
+]
+}
+],
+"musica": "emotiva",
+"golpe": 1,
+"cam": [
+1.02,
+960,
+540,
+1.3,
+880,
+480
+],
+"s": [
+[
+"impacto",
+1,
+0.5
+]
+]
+},
+{
+"f": "portal",
+"n": [
+[
+"N",
+"You run to tell Betty. Well. You get there by lunchtime. She takes out a pencil.",
+0
+],
+[
+"betty",
+"Fifty-five mornings. Fifty-three birthdays. It skipped you twice, kid. Today, and one other day.",
+0,
+{
+"tono": "[thoughtful]"
+}
+],
+[
+"N",
+"She's right. January thirtieth, you were fifty-eight. January thirty-first: fifty-eight.",
+0
+],
+[
+"N",
+"Go back and check. It was on the screen the whole time.",
+0.4,
+{
+"tono": "[conspiratorial]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoManos"
+],
+[
+2,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"sorpresa"
+],
+[
+3,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+3,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"obj": "boli",
+"p": [
+[
+0,
+"sentadoManos"
+],
+[
+1,
+"sentadoHabla"
+],
+[
+3,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"duda"
+],
+[
+2,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+3,
+[
+0,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 24",
+81
+],
+[
+2.5,
+"JAN 30",
+58
+],
+[
+2.75,
+"JAN 31",
+58
+],
+[
+3.5,
+"FEB 24",
+81
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true
+}
+],
+"musica": "emotiva",
+"golpe": 2.8,
+"s": [
+[
+"papel",
+2.5,
+0.6
+],
+[
+"papel",
+2.75,
+0.6
+],
+[
+"impacto",
+2.85,
+0.5
+]
+],
+"colores": "2B"
+},
+{
+"f": "portal",
+"n": [
+[
+"betty",
+"So. What did you do on the thirtieth?",
+0
+],
+[
+"leo81",
+"Nothing. I had a beer with my dad.",
+0
+],
+[
+"betty",
+"And did you want it to be over?",
+0.6,
+{
+"tono": "[gently]"
+}
+],
+[
+"leo81",
+"…No.",
+0.8,
+{
+"tono": "[softly, realizing]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoHabla"
+],
+[
+2,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+1,
+"normal"
+],
+[
+2.8,
+"sorpresa"
+],
+[
+3,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+1,
+"sentado"
+],
+[
+2,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+2,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 24",
+81
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true
+}
+],
+"musica": "emotiva",
+"cam": [
+1.2,
+960,
+560,
+1.5,
+900,
+540
+],
+"s": [
+[
+"reloj_pared",
+0,
+0.25,
+30
+]
+],
+"colores": "2B"
+},
+{
+"f": "pasillo",
+"n": [
+[
+"N",
+"Is it Friday yet. I want this week to be over. When is this going to end. Some other day, Betty.",
+0,
+{
+"tono": "[slowly]"
+}
+],
+[
+"N",
+"Every single day, you asked for it to be over. And somebody was just giving you what you asked for.",
+0.5,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 330,
+"y": 1010,
+"e": 0.55,
+"op": 0.5,
+"gris": 1,
+"l": 0.05,
+"p": [
+[
+0,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+]
+]
+},
+{
+"q": "leo40",
+"x": 640,
+"y": 1010,
+"e": 0.55,
+"op": 0.5,
+"gris": 1,
+"l": 0.25,
+"p": [
+[
+0,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+]
+]
+},
+{
+"q": "leo58",
+"x": 1290,
+"y": 1010,
+"e": 0.55,
+"op": 0.5,
+"gris": 1,
+"l": 0.5,
+"p": [
+[
+0,
+"hundido"
+]
+],
+"c": [
+[
+0,
+"cansado"
+]
+]
+},
+{
+"q": "leo81",
+"x": 960,
+"y": 1010,
+"e": 0.62,
+"p": [
+[
+0,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1.6,
+"sorpresa"
+]
+]
+}
+],
+"o": [],
+"musica": "emotiva",
+"cam": [
+1.0,
+960,
+540,
+1.2,
+960,
+640
+]
+},
+{
+"f": "portal",
+"n": [
+[
+"leo81",
+"Can I go back?",
+0,
+{
+"tono": "[quietly]"
+}
+],
+[
+"betty",
+"You wished for the year to be over, didn't you? So get to the end of it. But this time, kid… don't wait for it.",
+0.4,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1.6,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"triste"
+],
+[
+1,
+"feliz"
+],
+[
+1.7,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"FEB 24",
+81
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true
+}
+],
+"musica": "emotiva",
+"cam": [
+1.1,
+960,
+540,
+1.35,
+960,
+540
+],
+"colores": "2B"
+},
+{
+"f": "espera",
+"n": [
+[
+"N",
+"Ten months. Without wanting a single day to be over. Try it. Try it at the dentist.",
+0
+],
+[
+"N",
+"You enjoy the dentist. You ask him about his childhood. It makes him very uncomfortable.",
+0
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 620,
+"y": 930,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"arriba"
+],
+[
+1.4,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"listo"
+],
+[
+1,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "delegado",
+"x": 1200,
+"y": 930,
+"gira": true,
+"l": 0.7,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1.4,
+"susto"
+]
+],
+"c": [
+[
+0,
+"normal"
+],
+[
+1.3,
+"panico"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"MAR 9",
+81
+]
+]
+}
+],
+"musica": "comedia",
+"s": [
+[
+"impacto_comico",
+1.95,
+0.4
+]
+]
+},
+{
+"f": "salon",
+"n": [
+[
+"N",
+"You only slip twice. Once, at the DMV. And once, at Danny's vacation photos. All eleven hundred of them.",
+0
+],
+[
+"dani",
+"And this is the same beach, but from the other side!",
+0,
+{
+"tono": "[enthusiastic]"
+}
+],
+[
+"N",
+"Eighty-three. Worth it? No.",
+0,
+{
+"tono": "[deadpan]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 620,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1.6,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.5,
+"cansado"
+],
+[
+1,
+"cansado"
+],
+[
+1.6,
+"panico"
+],
+[
+2,
+"cansado"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+2,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "dani",
+"x": 1240,
+"y": 940,
+"gira": true,
+"obj": "movil",
+"p": [
+[
+0,
+"senalar"
+],
+[
+1,
+"hablar"
+],
+[
+2,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"MAY 3",
+81
+],
+[
+0.25,
+"MAY 4",
+82
+],
+[
+1.95,
+"JUL 19",
+83
+]
+]
+},
+{
+"t": "silla",
+"x": 655,
+"y": 790,
+"atras": true
+}
+],
+"musica": "comedia",
+"h": "noche",
+"s": [
+[
+"impacto_comico",
+2.9,
+0.4
+]
+]
+},
+{
+"f": "vacio",
+"n": [
+[
+"N",
+"Then you take the list that says later. You cross it out, and you write: now. You learn the piano. One song. Badly. You see the ocean at night. You bring a thermos. And you call your sister. She doesn't recognize your voice. You talk until the battery dies.",
+0
+]
+],
+"a": [],
+"o": [
+{
+"t": "cuaderno",
+"titulo": "NOW",
+"lineas": [
+{
+"txt": "Learn the piano",
+"l": 0.02,
+"tacha": 0.4
+},
+{
+"txt": "Fix things with my sister",
+"l": 0.03,
+"tacha": 0.97
+},
+{
+"txt": "See the ocean at night",
+"l": 0.04,
+"tacha": 0.58
+}
+]
+}
+],
+"musica": "comedia",
+"colores": [
+"#3a1238",
+"#a8324f"
+]
+},
+{
+"f": "bar",
+"n": [
+[
+"N",
+"And on Sundays, you have a beer with your dad. He's fifty-eight. You're eighty-three. The waiter asks him what his father would like to drink.",
+0
+],
+[
+"N",
+"Your dad laughs so hard, he has to go outside.",
+0,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.9,
+"sorpresa"
+],
+[
+1,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo81",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+0.9,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.85,
+"enfado"
+],
+[
+1.3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"AUG 8",
+83
+]
+]
+}
+],
+"musica": "emotiva",
+"frente": "mesabar",
+"cam": [
+1,
+960,
+540,
+1.2,
+960,
+560
+],
+"s": [
+[
+"bar",
+0,
+0.35,
+30
+],
+[
+"risas",
+1,
+0.4
+]
+]
+},
+{
+"f": "parque",
+"n": [
+[
+"N",
+"You've never been so slow. And you've never had so much time. You learn the name of every dog in the park. You see an entire sunset. They're longer than you thought.",
+0.4,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+],
+[
+0.5,
+"sentadoHabla"
+],
+[
+0.7,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+0.5,
+"risa"
+],
+[
+0.7,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+0.7,
+[
+1,
+-0.6
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1150,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-0.4
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"OCT 3",
+83
+]
+]
+},
+{
+"t": "silla",
+"x": 725,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 1185,
+"y": 790,
+"atras": true
+}
+],
+"musica": "emotiva",
+"colores": "quieto",
+"cam": [
+1.0,
+960,
+540,
+1.2,
+1000,
+500
+],
+"s": [
+[
+"parque",
+0,
+0.4,
+30
+]
+]
+},
+{
+"f": "bar",
+"n": [
+[
+"N",
+"On the last Sunday of the year, he lifts his glass.",
+0
+],
+[
+"padre",
+"So. Next week, I get my kid back.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"leo81",
+"Good news, isn't it?",
+0
+],
+[
+"padre",
+"Yeah. I'm just going to miss my friend.",
+0.5,
+{
+"tono": "[emotional]"
+}
+],
+[
+"leo81",
+"Same table. Next Sunday.",
+0.5,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "padre",
+"x": 1240,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+2,
+"sentado"
+],
+[
+3,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"triste"
+],
+[
+3,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo81",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+],
+[
+2,
+"sentadoHabla"
+],
+[
+3,
+"sentado"
+],
+[
+4,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+3,
+"triste"
+],
+[
+4,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"DEC 26",
+83
+]
+]
+}
+],
+"musica": "emotiva",
+"frente": "mesabar",
+"cam": [
+1.1,
+960,
+540,
+1.45,
+960,
+540
+],
+"s": [
+[
+"bar",
+0,
+0.3,
+30
+]
+]
+},
+{
+"f": "fiesta",
+"n": [
+[
+"N",
+"And then it's New Year's Eve again. Ten seconds to midnight. Everybody's screaming the numbers. Everybody, except you.",
+0
+],
+[
+"betty",
+"You'll be young again in ten seconds, kid.",
+0,
+{
+"tono": "[softly]"
+}
+],
+[
+"leo81",
+"I know.",
+0.7,
+{
+"tono": "[softly]"
+}
+],
+[
+"leo81",
+"No rush.",
+0.9,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "dani",
+"x": 330,
+"y": 880,
+"e": 0.9,
+"p": [
+[
+0,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+]
+},
+{
+"q": "marta",
+"x": 1660,
+"y": 880,
+"e": 0.9,
+"gira": true,
+"p": [
+[
+0,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+]
+},
+{
+"q": "leo81",
+"x": 800,
+"y": 930,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"quieto"
+],
+[
+3,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+-0.6
+]
+],
+[
+1,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1180,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"jarras"
+],
+[
+1,
+"hablar"
+],
+[
+3,
+"quieto"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+3,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"DEC 31",
+83
+]
+]
+}
+],
+"musica": "emotiva",
+"cam": [
+1.0,
+960,
+540,
+1.4,
+970,
+500
+],
+"s": [
+[
+"fiesta",
+0,
+0.3,
+4
+]
+]
+},
+{
+"f": "fiesta",
+"n": [
+[
+"leo81",
+"Happy New Year, Betty.",
+0.8,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "leo81",
+"x": 800,
+"y": 930,
+"p": [
+[
+0,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"llorafeliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1120,
+"y": 930,
+"gira": true,
+"p": [
+[
+0,
+"abrazo"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "confeti"
+}
+],
+"musica": "emotiva",
+"cam": [
+1.4,
+970,
+500,
+1.15,
+960,
+520
+],
+"s": [
+[
+"fuegos",
+0,
+0.45,
+8
+]
+]
+},
+{
+"f": "dormitorio",
+"n": [
+[
+"N",
+"The next morning, you're twenty-nine. The number you were always supposed to be.",
+0
+],
+[
+"N",
+"Nothing cracks. Nothing hurts. You run down the stairs four at a time, just because you can.",
+0,
+{
+"tono": "[excited]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 880,
+"y": 930,
+"hasta": 1.4,
+"p": [
+[
+0,
+"pensar"
+],
+[
+0.4,
+"susto"
+],
+[
+1,
+"arriba"
+]
+],
+"c": [
+[
+0,
+"duda"
+],
+[
+0.4,
+"sorpresa"
+],
+[
+1,
+"risa"
+]
+],
+"salta": 1
+},
+{
+"q": "leo",
+"x": 1500,
+"y": 930,
+"de": 880,
+"dur": 1.5,
+"l": 1.4,
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 1",
+29
+]
+]
+}
+],
+"musica": "comedia",
+"s": [
+[
+"acierto",
+0.5,
+0.5
+]
+]
+},
+{
+"f": "portal",
+"n": [
+[
+"N",
+"And on the second floor, you stop.",
+0
+],
+[
+"betty",
+"What's the hurry, kid?",
+0,
+{
+"tono": "[amused]"
+}
+],
+[
+"leo",
+"None. Tell me the one about the bus.",
+0
+],
+[
+"betty",
+"Again?",
+0,
+{
+"tono": "[delighted]"
+}
+],
+[
+"leo",
+"Again.",
+0.6,
+{
+"tono": "[warmly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 620,
+"y": 930,
+"hasta": 2.5,
+"p": [
+[
+0,
+"quieto"
+],
+[
+2,
+"jarras"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+2,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.4
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 700,
+"y": 900,
+"l": 2.5,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentado"
+],
+[
+1,
+"sentadoHabla"
+],
+[
+3,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+],
+[
+1,
+"listo"
+],
+[
+3,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "calendario",
+"pasos": [
+[
+0,
+"JAN 1",
+29
+]
+]
+},
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true,
+"l": 2.5
+}
+],
+"musica": "comedia",
+"cam": [
+1.02,
+960,
+540,
+1.2,
+960,
+560
+],
+"colores": "2B"
+},
+{
+"f": "portal",
+"n": [
+[
+"N",
+"So, what about you? What are you waiting to be over, right now?",
+0
+],
+[
+"N",
+"And if somebody was actually listening: how old would you wake up tomorrow?",
+0,
+{
+"tono": "[softly]"
+}
+]
+],
+"a": [
+{
+"q": "leo",
+"x": 700,
+"y": 900,
+"p": [
+[
+0,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"feliz"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+1,
+[
+0,
+0
+]
+]
+]
+},
+{
+"q": "betty",
+"x": 1250,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoHabla"
+],
+[
+0.6,
+"sentadoManos"
+]
+],
+"c": [
+[
+0,
+"risa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+],
+[
+1.2,
+[
+0,
+0
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "silla",
+"x": 1215,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 735,
+"y": 790,
+"atras": true
+},
+{
+"t": "negro",
+"l": 1.95,
+"dur": 3.5
+}
+],
+"musica": "emotiva",
+"cam": [
+1.2,
+960,
+560,
+1.0,
+960,
+540
+],
+"colores": "2B"
+}
+]
+}

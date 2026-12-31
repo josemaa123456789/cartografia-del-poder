@@ -20,6 +20,11 @@ export const REPARTO = {
   novio:  {piel: '#c98a5b', pelo: '#1f1a24', peinado: 'rizos', ropa: '#2b3350', ropa2: '#fff', pantalon: '#2b3350', zapato: '#111', gafas: true, traje: '#2fae7a'},
   padrino: {piel: '#ffd9b0', pelo: '#2b2140', peinado: 'tupe', ropa: '#a8323f', ropa2: '#fff', pantalon: '#3b2a4a', zapato: '#111', traje: '#ffc93c'},
   nina:   {piel: '#b97a4f', pelo: '#2a1a1c', peinado: 'coletas', ropa: '#ff7fa5', ropa2: '#ffe27a', pantalon: '#6b5bd2', zapato: '#ffc93c', falda: true},
+  madre:  {piel: '#ffd9b0', pelo: '#5a3a3a', peinado: 'mono', ropa: '#8a5fb8', ropa2: '#ffe3ef', pantalon: '#3a3f6b', zapato: '#fff'},
+  leo40:  {piel: '#fbd3aa', pelo: '#4b4358', peinado: 'tupe', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.1, barba: '#8b7f92', corta: true},
+  leo58:  {piel: '#f6c9a2', pelo: '#a29bac', peinado: 'tupe', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.16, barba: '#b5aebf'},
+  leo81:  {piel: '#f1c4a2', pelo: '#f1eff6', peinado: 'calvo', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.04, alto: 0.93, barba: '#f4f2f8', gafas: true},
+  betty:  {piel: '#f3c9ae', pelo: '#f4eef8', peinado: 'rizos', ropa: '#28a5a8', ropa2: '#ffe27a', pantalon: '#1d6f7c', zapato: '#ff7fa5', alto: 0.88, gafas: true},
   jefe:   {piel: '#ffd9c0', pelo: '#8a8a94', peinado: 'corto', ropa: '#e9eef5', ropa2: '#3a86c8', pantalon: '#3b3f46', zapato: '#222', gafas: true, ancho: 1.2},
   vecino1: {piel: '#f3cfa2', pelo: '#3a2a22', peinado: 'melena', ropa: '#ff9f6e', ropa2: '#fff', pantalon: '#4a4458', zapato: '#222'},
   vecino2: {piel: '#a86b43', pelo: '#1c1620', peinado: 'corto', ropa: '#ffc93c', ropa2: '#2f4a7a', pantalon: '#2f4a7a', zapato: '#fff'},
@@ -171,7 +176,7 @@ export const Personaje = ({quien, pose, cara = 'normal', abre = 0, mira = [0, 0]
           <path d={`M${20 * an} ${hy - 20} Q${70 * an} -60 ${58 * an} 18 Q30 26 16 26 Q44 -50 ${20 * an} ${hy - 20}Z`} fill="#160f2c" opacity={0.13} />
           {l.falda && <path d={P.alza < -30 ? 'M-62 -12 L62 -14 Q134 -8 134 24 L130 88 L22 88 L18 46 L-66 42Z' : `M${-62 * an} -8 L${-88 * an} 118 Q0 140 ${88 * an} 118 L${62 * an} -8Z`} fill={l.pantalon} {...T} />}
           {l.delantal && <path d={`M${-36 * an} ${hy + 34} H${36 * an} L${50 * an} 40 H${-50 * an}Z`} fill={l.ropa2} {...T} strokeWidth={5} />}
-          {quien === 'leo' && <g><path d={`M${-66 * an} -66 Q0 -46 ${66 * an} -66 L${66 * an} -44 Q0 -24 ${-66 * an} -44Z`} fill={l.ropa2} stroke={TINTA} strokeWidth={4} />
+          {quien.startsWith('leo') && <g><path d={`M${-66 * an} -66 Q0 -46 ${66 * an} -66 L${66 * an} -44 Q0 -24 ${-66 * an} -44Z`} fill={l.ropa2} stroke={TINTA} strokeWidth={4} />
             <path d={`M-34 ${hy - 14} Q0 ${hy + 34} 34 ${hy - 14}`} fill="none" stroke={TINTA} strokeWidth={6} /><path d={`M-14 ${hy + 14} v30 M14 ${hy + 14} v26`} stroke="#fff" strokeWidth={6} strokeLinecap="round" /></g>}
           {(quien === 'delegada' || quien === 'delegado') && <path d={`M-20 ${hy - 18} L0 ${hy + 44} L20 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} />}
           {l.traje && <g><path d={`M-24 ${hy - 18} L0 ${hy + 56} L24 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} /><path d={`M0 ${hy + 4} l-24 -14 v28Z M0 ${hy + 4} l24 -14 v28Z`} fill={l.traje} {...T} strokeWidth={4} /></g>}
@@ -193,6 +198,7 @@ export const Personaje = ({quien, pose, cara = 'normal', abre = 0, mira = [0, 0]
                 <path d="M-20 0 H20" transform={`translate(-38 ${-54 + c.cj[1]}) rotate(${c.cj[0]})`} />
                 <path d="M-20 0 H20" transform={`translate(38 ${-54 + (c.cj2 || c.cj)[1]}) rotate(${-(c.cj2 || c.cj)[0]})`} /></g>
               <path d="M-4 24 Q8 30 6 18" fill="none" stroke={TINTA} strokeWidth={5} strokeLinecap="round" />
+              {l.barba && <path d={l.corta ? 'M-94 14 Q-90 92 0 96 Q90 92 94 14 Q80 52 44 34 Q0 22 -44 34 Q-80 52 -94 14Z' : 'M-102 0 Q-100 118 0 140 Q100 118 102 0 Q84 50 46 30 Q0 18 -46 30 Q-84 50 -102 0Z'} fill={l.barba} opacity={l.corta ? 0.45 : 1} {...(l.corta ? {} : T)} strokeWidth={5} />}
               <g transform="translate(0 52)"><Boca b={c.b} abre={abre} /></g>
               {l.bigote && <path d="M0 38 Q-22 24 -46 46 Q-22 54 0 46 Q22 54 46 46 Q22 24 0 38Z" fill={l.pelo} {...T} strokeWidth={4} />}
               {c.lagrima && [-1, 1].map((s) => { const k = ((t * 0.7 + (s > 0 ? 0.5 : 0)) % 1); return <path key={s} d={`M${s * 52} ${26 + k * 60} q-12 18 0 24 q12 -6 0 -24Z`} fill="#6cc8ff" stroke="#2d7fc0" strokeWidth={3} opacity={1 - k * 0.5} />; })}

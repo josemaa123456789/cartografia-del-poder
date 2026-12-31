@@ -24,3 +24,10 @@ export const MiniaturaPalabras = () => <svg viewBox="0 0 1280 720" width="1280" 
   <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.2]} t={0.3} x={360} y={1110} escala={1.75} sombra={false} />
   <g transform="translate(385 452) scale(1.7) rotate(-4)" stroke={TINTA} strokeWidth={6} strokeLinejoin="round"><path d="M-26 -8 H26 V58 Q26 78 46 84 L78 92 Q98 104 84 122 Q74 132 40 126 Q-26 118 -26 66Z" fill="#fff" /><path d="M-22 18 H22 M-22 36 H22" stroke="#e8453c" strokeWidth={9} /></g>
   <g transform="translate(955 350) rotate(4)"><rect x={-270} y={-275} width={540} height={550} rx={60} fill={TINTA} stroke="#fff" strokeWidth={14} /><text y={95} textAnchor="middle" fontFamily="Titular" fontSize={430} fill="#ff4d3d">3</text><text y={225} textAnchor="middle" fontFamily="Titular" fontSize={86} fill="#fff">WORDS LEFT</text></g></svg>;
+
+// Episodio 4: el mismo Ollie, 53 días después.
+const Hoja = ({x, mes, dia, g}) => <g transform={`translate(${x} 575) rotate(${g})`}><rect x={-150} y={-90} width={300} height={205} rx={26} fill="#fffaf0" stroke={TINTA} strokeWidth={12} /><path d="M-150 -18 V-64 a26 26 0 0 1 26 -26 H124 a26 26 0 0 1 26 26 V-18Z" fill="#e8453c" stroke={TINTA} strokeWidth={12} /><text y={-30} textAnchor="middle" fontFamily="Titular" fontSize={60} fill="#fff">{mes}</text><text y={98} textAnchor="middle" fontFamily="Titular" fontSize={125} fill={TINTA}>{dia}</text></g>;
+export const MiniaturaEdad = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><rect width="1280" height="720" fill="#ffd23f" /><path d="M690 0H1280V720H590Z" fill="#7a2fc0" /><path d="M690 0L590 720" stroke="#fff" strokeWidth={16} />
+  <Personaje quien="leo" pose={p('jarras')} cara="feliz" mira={[0.3, 0]} t={0.3} x={400} y={1040} escala={1.65} sombra={false} />
+  <Personaje quien="leo81" pose={p('cabeza')} cara="panico" mira={[-0.6, 0]} t={0.3} x={885} y={1020} escala={1.7} sombra={false} />
+  <Hoja x={165} mes="JAN" dia="1" g={-5} /><Hoja x={1115} mes="FEB" dia="23" g={5} /></svg>;
