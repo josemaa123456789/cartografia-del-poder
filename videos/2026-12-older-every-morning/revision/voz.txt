@@ -1,0 +1,125 @@
+     0    0.5 N        0.97  172ppm | It's New Year's Eve. Ten seconds to midnight. And you say the same thing you say every single year.
+     1    7.3 leo      1.00  173ppm | I just can't wait for this year to be over.
+     2   10.9 N        1.00  124ppm | And this time, something hears you.
+     3   14.2 N        1.00  202ppm | The next morning, you wake up with a white hair. The morning after that, your back makes a noise.
+     4   20.0 N        1.00  178ppm | Because every time you wake up, you're exactly one year older.
+     5   24.1 N        1.00  113ppm | Not older like, more mature. Older. A whole year, every night.
+!!   6   30.1 N        0.84  200ppm | On January twelfth, you'll be forty. By the end of February, you'll be almost ninety. And if you make it to the middle of March, you'll be a hundred.  || OÍDO: On January 12th, you'll be 40. By the end of February, you'll be almost 90. And if you make it to the middle of March, you'll be 100.
+     7   38.9 N        1.00  225ppm | Nobody makes it to the middle of April.
+!!   8   41.8 N        0.87  167ppm | On the fourth, you're thirty-two, and late for work. On the stairs there's Betty, from the fourth floor. She's eighty-one. She's always there, and she always wants to talk.  || OÍDO: On the 4th, you're 32 and late for work. On the stairs, there's Betty from the 4th floor. She's 81. She's always there and she always wants to talk.
+     9   52.4 betty    1.00  178ppm | What's the hurry, kid? Sit down. I'll tell you about the time I stole a bus.
+    10   58.0 leo      1.00  198ppm | Some other day, Betty!
+    11   59.6 N        1.00  226ppm | Your mom takes it really well. She takes it as a birthday.
+    12   62.9 madre    1.00   80ppm | Happy birthday, sweetheart! Again!
+    13   66.1 N        1.00  192ppm | On day one there's a three-layer cake. By the second week, it's a cupcake. By the third, it's a candle in a bagel.
+    14   73.7 N        0.93  173ppm | On the eighth, you're thirty-six. You walk past some teenagers on skateboards, and a voice comes out of you. It isn't your voice. It's your mother's.
+    15   82.9 leo      1.00  154ppm | Where are your helmets?
+    16   84.6 N        1.00  186ppm | They call you sir. You go home and lie down.
+    17   88.2 N        0.94  167ppm | At forty, you start laughing at your boss's jokes. Out of nowhere. It just happens.
+    18   93.7 jefe     1.00  113ppm | Hey, Ollie! Working hard, or hardly working?
+!!  19   97.6 leo40    0.86   99ppm | Ha! Good one, sir.  || OÍDO: Ha ha ha! Good one, sir!
+    20  100.2 N        1.00   94ppm | Oh no.
+    21  101.7 leo40    1.00  183ppm | Is it Friday yet?
+    22  103.1 jefe     1.00  116ppm | It's Tuesday.
+    23  104.3 leo40    1.00  134ppm | I just want this week to be over.
+    24  108.3 dani     1.00  130ppm | Dude. You look like my dentist.
+    25  111.2 leo40    1.00  123ppm | Danny, this is serious.
+    26  113.3 dani     1.00  172ppm | I know, I know. Quick question. Can you co-sign my mortgage?
+    27  117.5 N        0.94  184ppm | At forty-five, you get heartburn. For the first time in your life, you look at Samir's menu, and you see the word: salad.
+    28  125.2 samir    1.00  146ppm | The usual, my friend? Extra spicy?
+    29  127.8 leo40    1.00  111ppm | Is it… heavy?
+    30  129.6 samir    1.00  178ppm | Who are you? What have you done with Ollie?
+    31  133.0 N        0.88  183ppm | At forty-seven, you make a noise every time you sit down. At fifty, you make a noise when somebody else sits down.
+!!  32  140.6 N        0.83  164ppm | You go to the doctor. You have number ninety-four.  || OÍDO: You go to the doctor you have number 94
+    33  144.1 leo40    1.00  200ppm | Come on, come on. When is this going to be over?
+    34  147.5 N        1.00  184ppm | After three hours, he looks at your tests.
+    35  150.3 delegado 0.92  128ppm | Excellent news. You're in great shape, for a fifty-year-old.
+!!  36  154.7 leo40    0.24  110ppm | I'm twenty-eight.  || OÍDO: I'm 28.
+    37  155.9 delegado 0.95  111ppm | Ah. Then it's terrible news.
+    38  159.0 N        0.91  189ppm | On the twenty-sixth, you're fifty-four. You're older than your mom. She calls to ask if you're wearing a jacket. You ask her if she's wearing a jacket. Nobody is wearing a jacket.
+!!  39  169.5 N        0.78  156ppm | On January thirtieth, you turn fifty-eight. That's how old your dad is.  || OÍDO: On January 30th, you turn 58. That's how old your dad is.
+    40  174.3 N        1.00  229ppm | He calls you that night. Not to fix his printer. He just asks if you want to grab a beer.
+    41  179.9 N        1.00  237ppm | And your dad talks to you like he's never talked to you before. Like you're just some guy his age.
+    42  185.2 padre    0.94  148ppm | The day you were born, I drove home at twelve miles an hour. People were honking. I was crying.
+    43  193.0 leo58    1.00  220ppm | You never told me that.
+!!  44  194.5 padre    0.67  125ppm | You were never fifty-eight.  || OÍDO: You were never 58.
+    45  197.3 N        1.00  213ppm | You stay until they put the chairs on the tables. You don't look at your phone once.
+    46  202.9 N        1.00  181ppm | The next morning your knees hurt, it's raining, and you have to do your taxes.
+    47  208.0 leo58    1.00  106ppm | Ugh. Can this day be over already?
+    48  212.4 jefe     0.91  142ppm | Sixty-two! And we didn't even throw you a party! Happy retirement, Ollie!
+    49  217.7 N        1.00  187ppm | You've worked there for three years. They give you a gold watch, and a card that says: finally. You take the watch.
+    50  225.1 N        0.90  163ppm | In February it speeds up. Or maybe you just slow down. At sixty-five, the movies are cheaper. At seventy, Maya helps you cross the street.
+    51  234.5 marta    1.00  171ppm | Take your time, Ollie. The light's only been red twice.
+    52  238.4 N        1.00  191ppm | One night, you stand up, you walk to the thermostat, and you turn it down two degrees. Nobody taught you that. It was just in there, waiting.
+!!  53  247.2 N        0.86  209ppm | And at seventy-four, you start falling asleep in the middle of a  || OÍDO: And at 74, you start falling asleep in the middle of a...
+    54  252.8 N        1.00   64ppm | sentence.
+!!  55  254.2 N        0.88  176ppm | On the twentieth, you do the math. If you're lucky, you've got ten mornings left.  || OÍDO: On the 20th, you do the math. If you're lucky, you've got 10 mornings left.
+    56  259.4 N        1.00  199ppm | And you find an old list, in a drawer. Things you were going to do when you had the time. Learn the piano. Fix things with your sister. See the ocean at night.
+    57  269.6 N        1.00  124ppm | The title just says: later.
+!!  58  272.9 N        0.83  156ppm | On February twenty-third, the elevator breaks. You're eighty-one. It takes you forty minutes to get to the second floor.  || OÍDO: On February 23rd, the elevator breaks. You're 81. It takes you 40 minutes to get to the second floor.
+    59  280.3 N        1.00  193ppm | And there she is.
+    60  281.7 betty    1.00  135ppm | What's the hurry, kid?
+    61  283.7 leo81    1.00  118ppm | No hurry, Betty. No hurry at all.
+    62  287.4 N        1.00  203ppm | And for the first time in your life, you sit down.
+!!  63  291.3 betty    0.84  135ppm | So, it's nineteen sixty-eight. I'm late for my own wedding. And there's a bus. With the engine running.  || OÍDO: So it's 1968. I'm late for my own wedding and there's a bus with the engine running.
+    64  299.5 N        0.95  190ppm | The story takes three hours. There's a goat in it. You laugh so hard, your teeth come out.
+    65  305.4 N        1.00  181ppm | They're new. The teeth, I mean. You didn't know they did that.
+    66  309.7 N        1.00  193ppm | And the next morning, you wake up, and nothing hurts more than it did yesterday.
+!!  67  314.6 N        0.31   62ppm | Eighty-one. Still eighty-one.  || OÍDO: 81. Still 81.
+    68  318.3 N        1.00  182ppm | You run to tell Betty. Well. You get there by lunchtime. She takes out a pencil.
+    69  323.7 betty    1.00  101ppm | Fifty-five mornings. Fifty-three birthdays. It skipped you twice, kid. Today, and one other day.
+!!  70  332.2 N        0.61   96ppm | She's right. January thirtieth, you were fifty-eight. January thirty-first: fifty-eight.  || OÍDO: She's right January 30th. You were 58 January 31st 58
+    71  338.6 N        1.00  229ppm | Go back and check. It was on the screen the whole time.
+!!  72  342.5 betty    0.82  179ppm | So. What did you do on the thirtieth?  || OÍDO: So what did you do on the 30th?
+    73  345.4 leo81    1.00  205ppm | Nothing. I had a beer with my dad.
+    74  347.9 betty    1.00  204ppm | And did you want it to be over?
+!!  75  351.0 leo81    0.67   31ppm | …No.  || OÍDO: No. No.
+    76  354.1 N        1.00  158ppm | Is it Friday yet. I want this week to be over. When is this going to end. Some other day, Betty.
+    77  362.2 N        1.00  192ppm | Every single day, you asked for it to be over. And somebody was just giving you what you asked for.
+    78  369.4 leo81    1.00  211ppm | Can I go back?
+    79  370.7 betty    1.00  200ppm | You wished for the year to be over, didn't you? So get to the end of it. But this time, kid… don't wait for it.
+    80  378.9 N        0.96  166ppm | Ten months. Without wanting a single day to be over. Try it. Try it at the dentist.
+    81  385.3 N        1.00  162ppm | You enjoy the dentist. You ask him about his childhood. It makes him very uncomfortable.
+    82  391.2 N        0.98  139ppm | You only slip twice. Once, at the DMV. And once, at Danny's vacation photos. All eleven hundred of them.
+    83  399.5 dani     1.00  223ppm | And this is the same beach, but from the other side!
+!!  84  402.7 N        0.58   84ppm | Eighty-three. Worth it? No.  || OÍDO: 83. Worth it? No.
+    85  405.9 N        1.00  173ppm | Then you take the list that says later. You cross it out, and you write: now. You learn the piano. One song. Badly. You see the ocean at night. You bring a thermos. And you call your sister. She doesn't recognize your voice. You talk until the battery dies.
+!!  86  423.3 N        0.88  192ppm | And on Sundays, you have a beer with your dad. He's fifty-eight. You're eighty-three. The waiter asks him what his father would like to drink.  || OÍDO: And on Sundays, you have a beer with your dad. He's 58. You're 83. The waiter asks him what his father would like to drink.
+    87  431.3 N        1.00  174ppm | Your dad laughs so hard, he has to go outside.
+    88  435.1 N        1.00  179ppm | You've never been so slow. And you've never had so much time. You learn the name of every dog in the park. You see an entire sunset. They're longer than you thought.
+    89  446.6 N        1.00  214ppm | On the last Sunday of the year, he lifts his glass.
+    90  449.8 padre    0.96  144ppm | So. Next week, I get my kid back.
+    91  453.3 leo81    1.00  168ppm | Good news, isn't it?
+    92  454.9 padre    1.00  157ppm | Yeah. I'm just going to miss my friend.
+    93  458.6 leo81    1.00  116ppm | Same table. Next Sunday.
+    94  461.6 N        0.97  135ppm | And then it's New Year's Eve again. Ten seconds to midnight. Everybody's screaming the numbers. Everybody, except you.
+    95  469.8 betty    0.92  175ppm | You'll be young again in ten seconds, kid.
+    96  472.7 leo81    1.00  128ppm | I know.
+    97  474.5 leo81    1.00  114ppm | No rush.
+    98  476.8 leo81    1.00  153ppm | Happy New Year, Betty.
+    99  479.5 N        0.90  172ppm | The next morning, you're twenty-nine. The number you were always supposed to be.
+   100  484.2 N        1.00  180ppm | Nothing cracks. Nothing hurts. You run down the stairs four at a time, just because you can.
+   101  490.3 N        1.00  189ppm | And on the second floor, you stop.
+   102  492.7 betty    1.00  135ppm | What's the hurry, kid?
+   103  494.6 leo      1.00  196ppm | None. Tell me the one about the bus.
+   104  497.2 betty    1.00   66ppm | Again?
+   105  498.3 leo      1.00   70ppm | Again.
+   106  500.1 N        1.00  186ppm | So, what about you? What are you waiting to be over, right now?
+   107  504.5 N        1.00  182ppm | And if somebody was actually listening: how old would you wake up tomorrow?
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         3.3 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -16.0 LUFS
+    LRA high:  -12.7 LUFS
+
+  True peak:
+    Peak:       -0.1 dBFS
+[out#0/null @ 0x56496a0d0240] video:0KiB audio:96320KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:33.74 bitrate=N/A speed= 278x elapsed=0:00:01.84    
