@@ -1,6 +1,6 @@
 {
 "titulo": "What If You Woke Up One Year Older Every Morning?",
-"version": 1,
+"version": 2,
 "idioma": "en",
 "voces": {
 "N": "VCgLBmBjldJmfphyB8sZ",
@@ -3333,10 +3333,10 @@
 ],
 [
 "leo81",
-"…No.",
-0.8,
+"No.",
+0.9,
 {
-"tono": "[softly, realizing]"
+"tono": "[softly]"
 }
 ]
 ],
