@@ -1,6 +1,6 @@
 {
 "titulo": "What If You Could Undo the Last 10 Seconds?",
-"version": 1,
+"version": 2,
 "idioma": "en",
 "voces": {
 "N": "VCgLBmBjldJmfphyB8sZ",
@@ -5036,7 +5036,104 @@
 "N",
 "She takes out the blue button. She looks at it. And she drops it in your coffee.",
 0.3
+]
 ],
+"a": [
+{
+"q": "june",
+"x": 1230,
+"y": 900,
+"gira": true,
+"p": [
+[
+0,
+"sentadoManos"
+],
+[
+0.7,
+"sentadoHabla"
+]
+],
+"c": [
+[
+0,
+"listo"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0
+]
+]
+]
+},
+{
+"q": "leo",
+"x": 690,
+"y": 900,
+"p": [
+[
+0,
+"sentado"
+]
+],
+"c": [
+[
+0,
+"sorpresa"
+]
+],
+"m": [
+[
+0,
+[
+1,
+0.5
+]
+]
+]
+}
+],
+"o": [
+{
+"t": "silla",
+"x": 1195,
+"y": 790,
+"atras": true
+},
+{
+"t": "silla",
+"x": 725,
+"y": 790,
+"atras": true
+}
+],
+"musica": "comedia",
+"colores": "lluvia",
+"frente": "tazasboton",
+"cam": [
+1.1,
+960,
+540,
+1.25,
+960,
+540
+],
+"s": [
+[
+"cafeteria",
+0,
+0.25,
+20
+]
+]
+},
+{
+"f": "cafeteria",
+"n": [
 [
 "june",
 "I'm having a really nice time. And I'm terrified.",
@@ -5076,28 +5173,20 @@
 "p": [
 [
 0,
-"sentadoManos"
-],
-[
-1,
 "sentadoHabla"
 ],
 [
-2,
+1,
 "sentado"
 ]
 ],
 "c": [
 [
 0,
-"listo"
-],
-[
-1,
 "llorafeliz"
 ],
 [
-2,
+1,
 "feliz"
 ]
 ],
@@ -5121,25 +5210,17 @@
 "sentado"
 ],
 [
-4,
+3,
 "sentadoHabla"
 ]
 ],
 "c": [
 [
 0,
-"sorpresa"
-],
-[
-1,
 "feliz"
 ],
 [
-3,
-"panico"
-],
-[
-4.9,
+2,
 "panico"
 ]
 ],
@@ -5148,25 +5229,18 @@
 0,
 [
 1,
-0.5
-]
-],
-[
-1,
-[
-1,
 0
 ]
 ],
 [
-3,
+2,
 [
 0,
 0
 ]
 ],
 [
-4,
+3,
 [
 1,
 0
@@ -5190,27 +5264,27 @@
 }
 ],
 "musica": "comedia",
-"frente": "tazasboton",
 "colores": "lluvia",
+"frente": "tazas",
 "cam": [
-1.1,
+1.25,
 960,
 540,
-1.4,
+1.45,
 960,
 540
 ],
 "s": [
 [
+"chapoteo",
+0,
+0.5
+],
+[
 "cafeteria",
 0,
 0.25,
 20
-],
-[
-"chapoteo",
-0.9,
-0.5
 ]
 ]
 },
