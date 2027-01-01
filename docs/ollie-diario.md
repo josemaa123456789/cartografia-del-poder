@@ -17,6 +17,6 @@ Límites: 131.000 créditos de ElevenLabs al mes (unos 3.300 por episodio). Cada
 |---|---|---|---|---|
 | 29/12/2026 | 2026-12-new-language | Un idioma nuevo cada noche | Olvidas a la persona; aprendes el de la abuela | RXYTnctBFmA |
 | 30/12/2026 | 2026-12-every-lie | Cada mentira se cumple si alguien la cree | «I'm fine»: dejas de sentir; solo tu padre no se lo cree | WI0h9T8gfho |
-
 | 31/12/2026 | 2026-12-thousand-words | Te quedan 1.000 palabras para siempre (contador en pantalla) | Gasta el discurso de boda a través de una puerta; las manos no cuentan; las 3 últimas, para el bebé | 4ut-O_1s6SE |
 | 01/01/2027 | 2026-12-older-every-morning | Un año más viejo cada mañana (calendario en pantalla) | Solo envejece los días que desea que se acaben; pista visible: 30 y 31 de enero, 58 años | _hkbUmis_n8 |
+| 02/01/2027 | 2027-01-undo-button | Un botón deshace los últimos 10 segundos (rebobinado rojo en pantalla) | Quien tiene otro botón lo recuerda todo: June (azul). Comedia romántica; se repite «You too» y acaba con el pato | 9CqKUUqipFU |
