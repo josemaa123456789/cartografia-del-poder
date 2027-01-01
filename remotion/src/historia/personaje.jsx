@@ -25,6 +25,7 @@ export const REPARTO = {
   leo58:  {piel: '#f6c9a2', pelo: '#a29bac', peinado: 'tupe', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.16, barba: '#b5aebf'},
   leo81:  {piel: '#f1c4a2', pelo: '#f1eff6', peinado: 'calvo', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.04, alto: 0.93, barba: '#f4f2f8', gafas: true},
   betty:  {piel: '#f3c9ae', pelo: '#f4eef8', peinado: 'rizos', ropa: '#28a5a8', ropa2: '#ffe27a', pantalon: '#1d6f7c', zapato: '#ff7fa5', alto: 0.88, gafas: true},
+  june:   {piel: '#eebf95', pelo: '#1f8a94', peinado: 'bob', ropa: '#ffd02e', ropa2: '#fff4c2', pantalon: '#3b3468', zapato: '#e8453c', capucha: true},
   jefe:   {piel: '#ffd9c0', pelo: '#8a8a94', peinado: 'corto', ropa: '#e9eef5', ropa2: '#3a86c8', pantalon: '#3b3f46', zapato: '#222', gafas: true, ancho: 1.2},
   vecino1: {piel: '#f3cfa2', pelo: '#3a2a22', peinado: 'melena', ropa: '#ff9f6e', ropa2: '#fff', pantalon: '#4a4458', zapato: '#222'},
   vecino2: {piel: '#a86b43', pelo: '#1c1620', peinado: 'corto', ropa: '#ffc93c', ropa2: '#2f4a7a', pantalon: '#2f4a7a', zapato: '#fff'},
@@ -127,6 +128,7 @@ const Boca = ({b, abre}) => {
   }
 };
 const PeloAtras = ({l}) => l.peinado === 'melena' ? <path d="M-112 -10 Q-130 -130 0 -136 Q130 -130 112 -10 Q124 90 92 118 L-92 118 Q-124 90 -112 -10Z" fill={l.pelo} {...T} />
+  : l.peinado === 'bob' ? <path d="M-104 -60 Q0 -110 104 -60 Q132 20 124 70 Q118 104 84 96 L-84 96 Q-118 104 -124 70 Q-132 20 -104 -60Z" fill={l.pelo} {...T} />
   : l.peinado === 'coletas' ? <g fill={l.pelo} {...T}><circle cx={-122} cy={-62} r={44} /><circle cx={122} cy={-62} r={44} /><path d="M-94 -76 l-14 24 M94 -76 l14 24" stroke="#ffe27a" strokeWidth={14} /></g>
   : l.peinado === 'mono' ? <circle cx={0} cy={-128} r={46} fill={l.pelo} {...T} /> : null;
 const Pelo = ({l}) => {
@@ -136,6 +138,7 @@ const Pelo = ({l}) => {
     case 'rizos': return <g>{[[-88, -56, 34], [-56, -100, 38], [-6, -120, 42], [46, -106, 38], [86, -62, 34], [-30, -84, 30], [26, -84, 30]].map((c, i) => <circle key={i} cx={c[0]} cy={c[1]} r={c[2]} {...p} />)}
       {[[-52, -92, 30], [-4, -106, 34], [44, -96, 30], [-24, -80, 26], [24, -80, 26]].map((c, i) => <circle key={i} cx={c[0]} cy={c[1]} r={c[2]} fill={l.pelo} />)}</g>;
     case 'melena': return <path d="M-106 0 Q-118 -112 0 -122 Q118 -112 106 0 Q92 -50 50 -74 Q-20 -40 -74 -66 Q-98 -40 -106 0Z" {...p} />;
+    case 'bob': return <g><path d="M-108 40 Q-132 -40 -92 -92 Q-50 -136 14 -128 Q92 -120 112 -52 Q122 -4 108 40 Q94 14 90 -28 Q84 -58 62 -74 Q20 -30 -50 -36 Q-76 -36 -90 -24 Q-94 14 -108 40Z" {...p} /><path d="M62 -74 Q48 -100 20 -112 M-50 -36 Q-20 -46 2 -66" fill="none" {...T} strokeWidth={5} /><path d="M-74 -74 Q-52 -102 -18 -108" fill="none" stroke="#fff" opacity={0.35} strokeWidth={11} strokeLinecap="round" /></g>;
     case 'coletas': case 'mono': return <path d="M-104 -10 Q-108 -112 0 -118 Q108 -112 104 -10 Q82 -76 0 -80 Q-82 -76 -104 -10Z" {...p} />;
     case 'calvo': return <g><path d="M-106 10 Q-122 -20 -100 -50 Q-84 -30 -88 10Z" {...p} /><path d="M106 10 Q122 -20 100 -50 Q84 -30 88 10Z" {...p} /><path d="M-20 -106 Q0 -130 22 -112" fill="none" {...T} stroke={l.pelo} /></g>;
     default: return <path d="M-104 -14 Q-112 -112 0 -120 Q112 -112 104 -14 Q92 -62 58 -72 L-58 -72 Q-92 -62 -104 -14Z" {...p} />;
@@ -179,6 +182,7 @@ export const Personaje = ({quien, pose, cara = 'normal', abre = 0, mira = [0, 0]
           {quien.startsWith('leo') && <g><path d={`M${-66 * an} -66 Q0 -46 ${66 * an} -66 L${66 * an} -44 Q0 -24 ${-66 * an} -44Z`} fill={l.ropa2} stroke={TINTA} strokeWidth={4} />
             <path d={`M-34 ${hy - 14} Q0 ${hy + 34} 34 ${hy - 14}`} fill="none" stroke={TINTA} strokeWidth={6} /><path d={`M-14 ${hy + 14} v30 M14 ${hy + 14} v26`} stroke="#fff" strokeWidth={6} strokeLinecap="round" /></g>}
           {(quien === 'delegada' || quien === 'delegado') && <path d={`M-20 ${hy - 18} L0 ${hy + 44} L20 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} />}
+          {l.capucha && <g><path d={`M${-52 * an} ${hy - 2} Q0 ${hy + 46} ${52 * an} ${hy - 2} Q0 ${hy + 14} ${-52 * an} ${hy - 2}Z`} fill={l.ropa2} {...T} strokeWidth={5} /><path d={`M0 ${hy + 26} V22`} stroke={TINTA} strokeWidth={5} />{[46, 84, 122].map((d) => <circle key={d} cx={16} cy={hy + d} r={7} fill="#fff" {...T} strokeWidth={4} />)}</g>}
           {l.traje && <g><path d={`M-24 ${hy - 18} L0 ${hy + 56} L24 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} /><path d={`M0 ${hy + 4} l-24 -14 v28Z M0 ${hy + 4} l24 -14 v28Z`} fill={l.traje} {...T} strokeWidth={4} /></g>}
           {quien === 'delegado' && <path d={`M-7 ${hy - 10} L7 ${hy - 10} L11 ${hy + 50} L0 ${hy + 64} L-11 ${hy + 50}Z`} fill={l.ropa2} {...T} strokeWidth={4} />}
           {quien === 'kenji' && <g><path d={`M-34 ${hy - 16} L14 -30 M34 ${hy - 16} L-14 -30`} {...T} fill="none" /><rect x={-62} y={-30} width={124} height={20} fill={l.ropa2} {...T} strokeWidth={4} /></g>}

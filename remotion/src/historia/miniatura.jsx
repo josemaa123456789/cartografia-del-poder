@@ -31,3 +31,10 @@ export const MiniaturaEdad = () => <svg viewBox="0 0 1280 720" width="1280" heig
   <Personaje quien="leo" pose={p('jarras')} cara="feliz" mira={[0.3, 0]} t={0.3} x={400} y={1040} escala={1.65} sombra={false} />
   <Personaje quien="leo81" pose={p('cabeza')} cara="panico" mira={[-0.6, 0]} t={0.3} x={885} y={1020} escala={1.7} sombra={false} />
   <Hoja x={165} mes="JAN" dia="1" g={-5} /><Hoja x={1115} mes="FEB" dia="23" g={5} /></svg>;
+
+// Episodio 5: el botón que deshace los últimos diez segundos.
+export const MiniaturaDeshacer = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><rect width="1280" height="720" fill="#35c3d6" /><g transform="translate(560 420)" opacity={0.28}>{[...Array(14)].map((_, i) => <path key={i} d="M0 0 L-90 -1400 L90 -1400Z" fill="#fff" transform={`rotate(${i * 360 / 14})`} />)}</g>
+  <Personaje quien="june" pose={p('jarras')} cara="duda" mira={[1, 0]} t={0.3} x={1040} y={1075} escala={1.65} gira sombra={false} />
+  <Personaje quien="leo" pose={p('arriba')} cara="panico" mira={[0.7, 0.5]} t={0.3} x={270} y={1060} escala={1.6} sombra={false} />
+  <g stroke={TINTA} strokeWidth={14} strokeLinejoin="round"><path d="M390 640 V560 Q390 530 420 530 H860 Q890 530 890 560 V740 H390Z" fill="#2a2d3a" /><path d="M450 530 V450 Q450 330 640 330 Q830 330 830 450 V530Z" fill="#ff3b30" /><path d="M510 420 Q540 372 610 364" stroke="#fff" fill="none" strokeWidth={20} strokeLinecap="round" /></g>
+  <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke" textAnchor="middle"><text fontFamily="Titular" x={640} y={505} fontSize={150} strokeWidth={22} fill="#fff">UNDO</text><text fontFamily="Titular" x={640} y={665} fontSize={92} strokeWidth={10} fill="#ffc93c">10 SECONDS</text></g></svg>;
