@@ -1,0 +1,134 @@
+     0    0.5 samir    1.00  173ppm | Enjoy your meal, my friend!
+     1    2.4 leo      1.00  133ppm | You too!
+     2    4.0 N        1.00  168ppm | You too. You said, you too. To the man who made the meal.
+     3    8.8 N        0.92  178ppm | You're going to remember this at three in the morning, for the next eleven years. Unless… you press the button.
+     4   17.0 samir    1.00  173ppm | Enjoy your meal, my friend!
+     5   18.9 leo      1.00  164ppm | Thank you, Samir.
+     6   20.2 N        1.00  139ppm | Perfect. It never happened. And nobody in the world knows, except you.
+     7   25.7 N        0.98  169ppm | You found it in the pocket of a secondhand jacket. One button. It takes back the last ten seconds. Everybody forgets them, except you.
+!!   8   34.4 N        0.87  125ppm | But only ten. At eleven, it's over. It's permanent. It's your life now.  || OÍDO: But only 10 at 11. It's over. It's permanent. It's your life now
+     9   40.8 N        1.00  179ppm | There's one more rule. It isn't written anywhere. And you're going to find out from a woman in a yellow raincoat.
+    10   48.3 N        1.00  182ppm | The first week is the best week of your life. Your boss calls. You say goodbye.
+    11   53.7 leo      1.00  133ppm | Okay, bye. Love you.
+    12   56.3 jefe     1.00   73ppm | …What?
+    13   58.6 leo      1.00   94ppm | Okay, bye. Sir.
+    14   60.7 N        0.99  170ppm | Your career is saved. At lunch, you burn your tongue on the soup. Undo. You blow on it. You burn your tongue. Undo. Six times. It turns out you're just not very good at soup.
+    15   73.5 N        1.00  188ppm | On the street, somebody waves at you. You wave back, really big, with your whole arm. They were waving at the person behind you.
+    16   82.6 N        1.00  160ppm | So the next time somebody waves, you look right through them. Very cool. Very calm.
+    17   88.4 N        1.00  251ppm | It was your mom.
+    18   90.2 N        1.00  184ppm | Maya has a new haircut. And she asks you the most dangerous question in the English language.
+    19   95.9 marta    1.00  185ppm | Be honest. Do you like it?
+    20   98.0 leo      1.00   61ppm | It's… brave.
+    21  101.5 leo      1.00  141ppm | I love it! It's so you!
+    22  104.2 marta    1.00  185ppm | It's a wig. It's for a play. I'm playing a witch.
+    23  107.9 N        1.00  221ppm | You let that one go. You have to save your thumb.
+    24  111.3 N        1.00  157ppm | Then there's Danny. Danny tells you how movies end.
+    25  114.9 dani     1.00  216ppm | So at the end, it turns out the dog was the judge!
+    26  119.5 N        1.00  142ppm | Undo. He tells you again. Undo. You change the subject. He tells you again. So far, Danny has told you the ending nine times.
+    27  129.8 N        1.00  188ppm | You still haven't seen the movie.
+    28  132.1 N        1.00  143ppm | But the arguments. Oh, the arguments. You know how the perfect comeback always arrives three hours later, in the shower? Not anymore.
+    29  141.5 leo      1.00   93ppm | Well, you're… you have a… face.
+    30  146.8 leo      1.00  165ppm | Danny, I'd agree with you. But then we'd both be wrong.
+    31  151.3 dani     1.00  125ppm | Whoa. Did you rehearse that?
+    32  153.8 leo      1.00   95ppm | No.
+!!  33  154.8 N        0.56   81ppm | Eleven times.  || OÍDO: 11 times.
+    34  156.7 N        1.00  162ppm | And then, on a Thursday, in a coffee shop, you see her. Yellow raincoat. It isn't raining.
+    35  163.2 N        1.00  202ppm | You practice nothing. You just walk over there. You don't need to practice. You've got the button.
+    36  168.4 leo      1.00   67ppm | Hi. I'm… Coffee.
+    37  171.6 june     1.00   81ppm | Hi, Coffee.
+    38  174.6 leo      1.00  166ppm | So, do you come here often? Not in a police way.
+    39  179.0 june     1.00  175ppm | In a what way?
+    40  181.9 N        1.00  189ppm | Then you try finger guns. We're not going to talk about the finger guns.
+!!  41  187.7 N        0.72  167ppm | And on the fourteenth try…  || OÍDO: And on the 14th try...
+    42  189.7 leo      1.00  127ppm | Hi. I'm Ollie. Is anybody sitting here?
+    43  193.9 june     1.00  112ppm | June. Sit down. You must be exhausted.
+    44  197.8 N        1.00  209ppm | Which is a strange thing to say to somebody you've just met. But you're in. So you sit.
+    45  203.4 N        1.00  216ppm | The first dinner lasts two hours. For you, it lasts five. If she doesn't laugh at a joke, you take it back, and you bring her a better one.
+    46  211.6 june     1.00  187ppm | You always say the right thing. Has anybody ever told you that?
+    47  215.6 leo      1.00   85ppm | No. Never.
+    48  217.2 N        1.00  175ppm | She has. Twice. You liked it, so you went back to hear it again.
+    49  222.4 N        0.94  155ppm | And then, for a second, she stops smiling.
+    50  225.6 june     1.00  136ppm | I'm having a really nice time. And I'm terrified.
+    51  231.4 june     1.00  171ppm | I'm having a really nice time.
+    52  233.7 N        1.00  190ppm | Huh. The world just skipped. You didn't press anything. You must have leaned on it.
+    53  238.6 N        1.00  181ppm | Should you ask her about it? No. Why ruin a perfect evening? You tell yourself the button needs new batteries.
+    54  245.6 N        1.00  192ppm | In week two, she meets your mom. And your mom brings out the supermarket story.
+    55  250.4 madre    1.00  153ppm | He was four. He took off all his clothes, and climbed into the lobster tank.
+    56  257.8 N        0.93  125ppm | Undo. So she tells the school play story. Undo. The wedding story. Undo. You can't win. Your mom has twenty-eight years of material.
+    57  269.2 N        1.00  167ppm | By week three, you're not using it for mistakes anymore. You use it for a silence. For an eyebrow. For a maybe.
+    58  277.2 N        1.00  149ppm | You've never been so charming. And you've never been so tired.
+    59  282.4 N        1.00  199ppm | One night, you walk her home along the river. And she asks you the easiest question in the world.
+    60  288.3 june     1.00  161ppm | Tell me something you got wrong.
+    61  290.7 leo      1.00  154ppm | Like what?
+    62  291.6 june     1.00  120ppm | Anything. One thing. Since we met.
+    63  295.5 N        1.00  175ppm | You look for one. And there's nothing there. As far as she knows, you've never tripped. You've never mumbled. You've never told a bad joke.
+    64  304.2 N        1.00  125ppm | You've erased every single one.
+    65  307.0 leo      1.00  141ppm | I don't know. I guess I'm just careful.
+    66  310.6 june     1.00   59ppm | Right.
+    67  312.9 june     1.00  184ppm | You know, I liked the first one.
+    68  315.6 leo      1.00  144ppm | The first what?
+    69  317.0 june     0.90   93ppm | Hi. I'm Coffee.
+    70  320.1 N        1.00  176ppm | You never said that. I mean, you did. But you took it back.
+    71  324.9 june     0.91  132ppm | Coffee. The police thing. The finger guns. I was there for all fourteen, Ollie.
+    72  331.5 N        1.00  183ppm | And that's the other rule. Everybody forgets. Except a person who has a button of their own.
+    73  337.9 N        0.93  171ppm | A blue one. It wasn't the batteries.
+    74  340.5 june     1.00  176ppm | I told you I was terrified. I took it back. But you remember it. I know you do.
+    75  346.8 june     1.00  194ppm | I waited three weeks for you to ask.
+    76  350.6 june     0.93  197ppm | I've met fourteen of you. The one I liked was number one. If he ever shows up, tell him to call me.
+    77  357.7 N        0.93  170ppm | And she walks away. And you've got ten seconds.
+    78  361.1 N        1.00  164ppm | You could say something. You could try it a hundred times, until it's perfect. And she'd hear all hundred.
+!!  79  368.4 N        0.00   48ppm | Eight. Nine. Ten.  || OÍDO: 8, 9, 10.
+!!  80  373.1 N        0.00   60ppm | Eleven.  || OÍDO: 11
+    81  375.4 N        1.00  144ppm | So you tell Danny everything.
+    82  377.7 dani     1.00  170ppm | Hold on. I've told you about the dog nine times?
+    83  381.3 leo      1.00   93ppm | Danny.
+    84  382.1 dani     1.00  152ppm | Okay, okay. Listen. Do you know why we're friends?
+    85  385.9 leo      1.00  208ppm | Because you moved in next door?
+    86  387.8 dani     1.00  208ppm | Because on the first day of school, you threw up on my shoes.
+    87  392.3 dani     1.00  160ppm | You cried. I cried. Then you gave me one of your shoes. And we walked around all day with one shoe each.
+    88  400.7 dani     1.00  205ppm | If you'd had that button, I'd just be some guy from school.
+    89  405.3 N        0.99  209ppm | And that night you count them. You met Maya because you walked into the wrong birthday party, and you were too embarrassed to leave. Samir started talking to you because you tried to pay him with a library card.
+    90  416.6 N        1.00  211ppm | Everybody who loves you met you on a day you would have erased.
+    91  421.3 N        1.00  183ppm | The next morning, it's raining. You go back to the river, and you throw the button as far as you can. It's a beautiful moment. Very cinematic.
+    92  430.6 N        1.00  201ppm | It hits a duck.
+    93  432.4 leo      1.00   70ppm | Sorry! Sorry!
+    94  434.3 N        1.00  153ppm | You can't take it back. So you just stand there, apologizing to a duck. Permanently.
+    95  440.5 N        1.00  170ppm | And then, the coffee shop. She's at the same table. Your hair is wet. You've got one sock on. You prepared nothing. For real, this time.
+    96  449.9 leo      1.00   35ppm | Hi.
+    97  452.1 leo      1.00   68ppm | I'm… Coffee.
+    98  454.8 N        0.99  106ppm | One second. Two. She isn't laughing. Somewhere, somebody drops a spoon.
+    99  461.4 N        1.00  166ppm | Five. Your thumb is looking for the button. There's no button. Your thumb doesn't know that.
+!! 100  467.5 N        0.00   68ppm | Eight. Nine. Ten.  || OÍDO: 8, 9, 10.
+!! 101  471.3 N        0.00   60ppm | Eleven.  || OÍDO: 11
+   102  473.2 june     1.00   79ppm | Hi, Coffee.
+   103  475.8 leo      1.00  148ppm | I heard you. At dinner. I heard you, and I said nothing. And I'm sorry. I was scared too.
+   104  484.0 june     1.00  173ppm | That's the worst thing you've ever said to me.
+   105  487.7 june     1.00   94ppm | Keep going.
+   106  490.0 N        1.00  209ppm | She takes out the blue button. She looks at it. And she drops it in your coffee.
+   107  495.3 june     1.00  125ppm | I'm having a really nice time. And I'm terrified.
+   108  500.6 N        1.00  133ppm | The world doesn't skip.
+   109  502.6 N        1.00  130ppm | Say something. Anything. Say the right thing.
+   110  506.0 leo      1.00  131ppm | You too.
+   111  508.1 N        1.00   95ppm | You too. You said, you too.
+   112  512.5 N        1.00  187ppm | And you leave it right there.
+   113  515.5 N        0.96  187ppm | So, what about you? What would you take back, if you only had ten seconds to decide?
+   114  521.1 N        1.00  221ppm | And who would you never have met?
+   115  523.9 N        1.00  206ppm | Oh, and the button? The duck has it now. He seems happy.
+   116  529.0 N        1.00  206ppm | Oh, and the button? The duck has it now. He seems happy.
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         3.5 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -16.0 LUFS
+    LRA high:  -12.6 LUFS
+
+  True peak:
+    Peak:       -0.6 dBFS
+[out#0/null @ 0x559f7411f300] video:0KiB audio:100764KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:57.46 bitrate=N/A speed= 290x elapsed=0:00:01.85    
