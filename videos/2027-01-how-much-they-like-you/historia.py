@@ -100,4 +100,4 @@ plano("bano", [N("So, what about you? If you looked in the mirror right now, wha
   [A("leo",1050,y=940,p=[[0,"jarras"],[1,"hablar"]],c=[[0,"feliz"],[1,"risa"]],m=MC)],[ESP(78,cara="feliz",e=.9,dy=232),dict(t="negro",l=1.97,dur=3.5)],cam=[1.0,960,540,1.12,960,540])
 
 VOCES.update(jefe="ZSWSO3mSuEXk4sBLKioG", kowalski="bRlp5mUWs01wX4H4oW4X", vecino1="cgSgspJ2msm6clMCkdW9", vecino5="1riC9LCgsmhq4ZULTvAz")
-guardar(__file__, "What If You Could See How Much Everyone Likes You?", version=1)
+guardar(__file__, "What If You Could See How Much Everyone Likes You?", version=2)
