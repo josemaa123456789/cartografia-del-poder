@@ -1,0 +1,122 @@
+     0    0.5 dani     1.00  128ppm | Morning, dude!
+!!   1    1.6 N        0.88  168ppm | Your best friend has a number floating over his head. Ninety-four.  || OÍDO: Your best friend has a number floating over his head 94
+!!   2    5.7 N        0.83  176ppm | Your mom is a hundred. Your boss is a thirty-one. And your neighbor is a twelve.  || OÍDO: Your mom is a hundred your boss is a 31 and your neighbor is a 12
+     3   11.5 N        1.00  172ppm | It's out of a hundred. And it's how much they like you.
+     4   16.2 N        1.00  138ppm | Not how polite they are. Not what they say. What they actually feel, updated live, over everybody's head, forever.
+     5   24.6 N        0.95  213ppm | And by the end of the month, you'll get almost all of them over ninety. It'll be the worst month of your life.
+     6   31.4 N        1.00  193ppm | First, you brush your teeth. Because it's a big day, and because you're hoping it'll go away.
+     7   36.9 N        1.00  155ppm | It doesn't go away.
+     8   38.8 N        0.97  157ppm | Strangers are all around fifty. That's the default. A guy selling insurance shakes your hand with the best smile you've ever seen. Zero.
+     9   47.8 N        1.00  178ppm | Dogs are a hundred. All of them. They've never met you. It doesn't matter.
+    10   52.6 N        0.98  172ppm | Cats, you don't want to know.
+    11   55.3 N        0.94  177ppm | At the supermarket, you let an old lady go ahead of you. Fifty. Seventy-one. Oh, that feels nice. So you let the next one go. And the next one. You've been in line for an hour and ten minutes. Your ice cream is a drink.
+    12   70.9 N        1.00  175ppm | But what really bothers you is Danny.
+    13   73.5 leo      1.00  171ppm | Danny, we're good, right? You and me?
+    14   76.1 dani     1.00  132ppm | The best, man!
+    15   77.6 N        0.89  186ppm | Ninety-four. So where are the other six? What did you do? When did you do it?
+    16   83.2 N        0.96  159ppm | So you start testing. You ask Samir for no onions.
+    17   87.1 samir    1.00   95ppm | No onions?
+!!  18   88.5 N        0.00   55ppm | Eighty-eight. Seventy-nine. Sixty.  || OÍDO: 88. 79. 60.
+    19   92.1 leo      1.00  109ppm | Extra onions! And extra spicy! Please!
+    20   95.6 N        0.89  131ppm | Ninety-one. You hate spicy. You cry through the entire thing. Worth it.
+    21  101.5 jefe     1.00  144ppm | So I said to him: that's not a printer, that's my wife!
+    22  106.7 N        1.00  163ppm | You've heard it four times. You don't even understand it. You laugh.
+    23  111.2 leo      1.00  102ppm | Ha! Your wife!
+!!  24  113.2 N        0.52   92ppm | Thirty-one. Forty. Fifty-five. Is that all it takes?  || OÍDO: 31! 40! 55! Is that all it takes?
+    25  118.8 N        0.98  145ppm | And that's it. You've found the trick. You just say yes. To everyone. Always.
+    26  124.9 jefe     1.00  200ppm | Do you play golf, Ollie?
+    27  126.6 leo      1.00  119ppm | I love golf!
+    28  128.3 N        1.00  190ppm | You've never touched a golf club. You thought it came with windmills.
+    29  132.4 marta    1.00  151ppm | I'm in a musical. It's four hours long. It's about tax law.
+    30  137.4 leo      1.00  120ppm | That's my favorite kind!
+    31  139.5 dani     1.00  264ppm | Can you help me move my couch again?
+    32  141.5 leo      1.00   83ppm | Sure! Any time!
+    33  143.8 N        1.00  160ppm | It's the fourth time. He isn't moving house. He just can't decide.
+    34  148.7 madre    0.90  104ppm | Sunday breakfast, sweetheart? Seven a.m.?
+    35  151.7 leo      1.00   87ppm | Can't wait!
+    36  153.3 N        0.99  185ppm | She's already a hundred. You could've said no. But what if it drops? You're not going to risk a hundred.
+    37  160.1 N        1.00  215ppm | At a party, you hit a new level.
+    38  162.5 vecino1  1.00  152ppm | Pineapple on pizza is a crime.
+    39  165.0 leo      1.00  172ppm | It should be illegal!
+    40  166.6 vecino5  1.00  187ppm | Excuse me? It's the best thing in the world.
+    41  169.6 leo      1.00  201ppm | That's what I was just saying!
+    42  171.6 N        1.00  203ppm | Both of them go up. You've just agreed with two people who are arguing with each other. You feel like a genius. You feel like a weather vane.
+!!  43  180.2 N        0.78  139ppm | Danny doesn't go up. Ninety-four. Ninety-four! You carried a couch down three floors on your face!  || OÍDO: Danny doesn't go up 94 94 you carry the couch down three floors on your face
+    44  187.5 N        1.00  172ppm | By week two, you're getting up at five, to answer everybody's messages with the correct number of exclamation marks. You don't look in the mirror much. You don't have time.
+!!  45  198.4 N        0.85  118ppm | And then, there's Mister Kowalski. Your neighbor. Twelve.  || OÍDO: And then there's Mr. Kowalski, your neighbor, 12.
+    46  202.6 kowalski 1.00  157ppm | You're standing on my grass.
+    47  204.7 N        0.92  153ppm | You bring him a cake. Twelve. You fix his fence. Twelve. You water his plants, you carry his groceries, and you compliment his gnomes.
+!!  48  214.3 N        0.85  155ppm | Twelve, twelve, twelve. You look it up online: how to make an old man like you. The first result just says: don't.  || OÍDO: 12, 12, 12! You look it up online. How to make an old man like you. The first result just says, don't.
+    49  223.4 leo      1.00  236ppm | What do you want from me?
+    50  225.1 kowalski 1.00  226ppm | I want you off the grass.
+    51  226.8 N        1.00  165ppm | His dog is called Pickles. Pickles is a hundred.
+    52  230.7 N        0.91  198ppm | By the end of week three, almost everybody's over ninety. You should be happy. You've got four hundred unread messages, and every one of them has a heart in it.
+    53  240.1 N        1.00  254ppm | A waiter asks you what you want to eat. And you look at his number, to find out what you're supposed to say.
+    54  246.0 leo      1.00  220ppm | What do you think I want?
+    55  248.5 N        1.00  186ppm | You've got a strange feeling, as if there's somebody you forgot to check.
+    56  253.7 N        1.00  137ppm | And then comes Saturday. Because you said yes to everybody. And they all meant Saturday. At noon.
+!!  57  261.3 jefe     0.78  129ppm | Ollie! Ready for eighteen holes?  || OÍDO: Ollie, ready for 18 holes?
+    58  263.8 marta    1.00  146ppm | Wait. He's coming to my musical.
+    59  266.5 dani     1.00  151ppm | He's moving my couch!
+    60  268.2 samir    1.00  126ppm | No, no. He's judging my spicy contest. He's the king of spicy!
+    61  274.3 marta    1.00  172ppm | Since when do you like golf?
+    62  276.5 samir    1.00  131ppm | Golf? He likes wrestling. He told me.
+    63  279.9 marta    1.00  180ppm | He told me he doesn't watch sports.
+    64  282.4 N        1.00  164ppm | And they look at each other. And then they look at you. Four people who adore you. And none of them know who you are.
+    65  292.3 leo      1.00  229ppm | I'll be right back.
+    66  293.8 N        1.00  198ppm | You run to the bathroom. And you lock the door.
+    67  297.2 N        1.00  188ppm | And for the first time in a month, you look up. You look in the mirror. And there's somebody in there with a number over their head.
+    68  306.6 N        1.00   68ppm | Three.
+!!  69  308.9 N        0.86  174ppm | It was a sixty-one, the first morning. It was right there, in the steam. Then it was a thirty-eight. Then a seventeen. You were so busy looking over everybody else's head.  || OÍDO: It was a 61 the first morning. It was right there in the steam. Then it was a 38. Then a 17. You were so busy looking over everybody else's head.
+    70  319.7 N        1.00  178ppm | You got everyone to like you. And it cost you exactly one person.
+    71  325.2 N        1.00  189ppm | You climb out of the window. You land on the grass. His grass.
+    72  329.5 kowalski 1.00  212ppm | What's the matter with you?
+    73  331.1 leo      1.00  165ppm | What does it take? I did everything. Why don't you like me?
+    74  336.1 kowalski 1.00  206ppm | Who says I don't like you? I don't like anybody. My own brother's a four.
+    75  340.6 kowalski 0.89  157ppm | My wife, God rest her, was a fifteen. And I was crazy about her.
+    76  346.6 N        0.92  173ppm | He can see them too. He's been seeing them for forty years.
+    77  351.5 leo      1.00  253ppm | How do you live with it?
+    78  353.1 kowalski 1.00  194ppm | I only check one. Every morning, when I shave. If that one's okay, the rest can do what they want.
+    79  359.9 kowalski 1.00  163ppm | Now get off my grass.
+    80  362.1 N        1.00  206ppm | So you go back. Through the front door, this time.
+    81  365.2 leo      1.00  169ppm | I don't play golf. I've never liked golf. I've never met anybody who likes golf.
+!!  82  370.7 N        0.75  132ppm | Eighty. Fifty. Thirty-three. There he goes. And you know what? It's fine. He's got golf.  || OÍDO: 80 50 33 there he goes, and you know what? It's fine. He's got golf
+    83  377.9 leo      1.00  119ppm | Samir, spicy food makes me cry.
+    84  381.0 samir    1.00  132ppm | My friend. I thought you were emotional!
+!!  85  384.4 N        0.72  130ppm | Eighty-one. Eighty-five. Ninety-two. From now on, he makes you a mild one. He calls it: the baby.  || OÍDO: 81, 85, 92. From now on, he makes you a mild one. He calls it the baby.
+    86  392.6 leo      0.93  142ppm | Maya… four hours of tax law. I can't do it.
+    87  397.0 marta    1.00  153ppm | Oh, thank goodness. I fell asleep in it, and I'm the lead.
+!!  88  401.9 N        0.80  136ppm | Eighty-three. Ninety-seven. It turns out she'd only invited you because you looked so excited.  || OÍDO: 83. 97. It turns out she'd only invited you because you looked so excited.
+    89  408.4 leo      1.00  159ppm | And Danny, I'm not moving that couch again. Ever.
+!!  90  412.0 N        0.85  138ppm | Ninety-four. It doesn't move. It was never about the couch.  || OÍDO: 94. It doesn't move. It was never about the couch.
+    91  416.5 leo      1.00  162ppm | Okay, but where are the other six?
+!!  92  419.3 dani     0.71  119ppm | You borrowed my charger. In twenty nineteen.  || OÍDO: You borrowed my charger in 2019
+    93  423.5 N        1.00  191ppm | You give him back the charger. A hundred.
+    94  426.7 N        1.00  209ppm | You call your mom, and you tell her you can't come this Sunday. You're tired. You just want to sleep. You close your eyes, and you wait for the number.
+    95  435.4 madre    1.00   80ppm | Then sleep, sweetheart.
+    96  438.1 N        0.99  204ppm | A hundred. It was a hundred when you were four, in the lobster tank. It was never up to you.
+    97  444.9 N        0.90  159ppm | And every morning, you check one number. It goes up slowly. Nine. Twenty. Forty-four. It goes up when you say no. It goes up when you order what you actually want.
+    98  456.8 N        1.00  198ppm | It goes up one Tuesday for no reason at all.
+    99  460.5 N        0.98  187ppm | A few weeks later, the numbers start to fade. You won't miss them. But on the last morning, you walk past Mister Kowalski's house.
+   100  468.3 leo      1.00  122ppm | Morning! Your gnomes are ugly!
+   101  471.0 kowalski 1.00  141ppm | Your hair is ugly!
+!! 102  473.2 N        0.00   51ppm | Thirteen.  || OÍDO: 13
+   103  475.7 N        1.00  183ppm | So, what about you? If you looked in the mirror right now, what number would you see?
+   104  481.4 N        0.94  234ppm | You can put it in the comments. Kowalski won't judge you. He'll just give you a twelve.
+
+Summary:
+
+  Integrated loudness:
+    I:         -14.2 LUFS
+    Threshold: -24.3 LUFS
+
+  Loudness range:
+    LRA:         3.1 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -15.9 LUFS
+    LRA high:  -12.8 LUFS
+
+  True peak:
+    Peak:       -0.6 dBFS
+[out#0/null @ 0x55660873c300] video:0KiB audio:92024KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:08:10.82 bitrate=N/A speed= 513x elapsed=0:00:00.95    
