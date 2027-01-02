@@ -1,0 +1,52 @@
+name: Producir Short de una historia
+# Recorta planos de un episodio en vertical. Las voces salen de la caché del episodio: no gasta créditos.
+# Solo sube a YouTube, en privado o programado, si corto/publicacion.json lleva "subir": true.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["videos/**/corto/corto.json"]
+permissions: {contents: read}
+concurrency: {group: corto}
+jobs:
+  corto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: c
+        run: |
+          C=$(git diff --name-only HEAD~1 HEAD -- 'videos/**/corto/corto.json' | head -1 | xargs -r dirname)
+          echo "$C" | grep -Eq '^videos/[A-Za-z0-9._-]+/corto$' && echo "carpeta=$C" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: pip install -q numpy && for i in 1 2 3; do sudo timeout -k 10 150 sh -c 'apt-get update -qq && apt-get install -y -qq ffmpeg > /dev/null' && break; done
+      - uses: actions/cache/restore@v4
+        with: {path: ~/.cache/historia, key: "historia-${{ github.run_id }}", restore-keys: historia-}
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          C: ${{ steps.c.outputs.carpeta }}
+        run: |
+          python3 scripts/voz_historia.py "$(dirname "$C")"
+          mkdir -p remotion/public && cp remotion/out/historia.m4a remotion/public/ && cp "$C/corto.json" remotion/src/historia/corto.json
+      - working-directory: remotion
+        run: |
+          npm ci --no-audit --no-fund && { timeout 3m npx remotion browser ensure || timeout 3m npx remotion browser ensure; }
+          dibuja() { timeout -k 20 9m npx remotion render src/historia-root.jsx Corto ../corto.mp4 --props='{"audio":"historia.m4a"}' --concurrency=4 --crf=18 --log=error; }
+          dibuja || dibuja
+      - run: ffprobe -v error -show_entries stream=codec_type,duration,width,height corto.mp4; ffmpeg -hide_banner -i corto.mp4 -af ebur128 -f null - 2>&1 | grep -A1 Integrated; mkdir h; ffmpeg -v error -i corto.mp4 -vf "fps=1/5,scale=270:-1,tile=6x2" -frames:v 1 h/hoja.jpg
+      - uses: actions/upload-artifact@v4
+        with: {name: corto, path: "corto.mp4", retention-days: 7}
+      - uses: actions/upload-artifact@v4
+        with: {name: hoja, path: "h", retention-days: 7}
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          C: ${{ steps.c.outputs.carpeta }}
+        run: |
+          python3 -c "import json,sys;sys.exit(0 if json.load(open('$C/publicacion.json')).get('subir') else 1)" || { echo "Sin subir a YouTube"; exit 0; }
+          pip install -q google-api-python-client==2.151.0 google-auth==2.36.0
+          python scripts/subir_youtube.py "$C" corto.mp4

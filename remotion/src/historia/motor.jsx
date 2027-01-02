@@ -130,15 +130,15 @@ const Plano = ({p, i0, t, ini, fin, frases}) => {
     {fijas.map((o, i) => { const s = vis(o); return s === null ? null : <Extra key={i} o={o} t={t} t0={s} ctx={ctx} />; })}
   </svg>;
 };
-const Subtitulos = ({frases, t}) => { const f = frases.find((q) => t >= q.s - 0.05 && t < q.e + 0.12); if (!f || !f.p || !f.p.length || f.mudo) return null;
-  const pal = f.txt.split(/\s+/), g = []; let cur = []; pal.forEach((w, i) => { cur.push(i); const l = cur.map((j) => pal[j]).join(' ').length; if (l > 30 || (/[.,;:!?…»]$/.test(w) && l > 12)) { g.push(cur); cur = []; } }); if (cur.length) g.push(cur);
+const Subtitulos = ({frases, t, max = 30, tam = 54}) => { const f = frases.find((q) => t >= q.s - 0.05 && t < q.e + 0.12); if (!f || !f.p || !f.p.length || f.mudo) return null;
+  const pal = f.txt.split(/\s+/), g = []; let cur = []; pal.forEach((w, i) => { cur.push(i); const l = cur.map((j) => pal[j]).join(' ').length; if (l > max || (/[.,;:!?…»]$/.test(w) && l > 12)) { g.push(cur); cur = []; } }); if (cur.length) g.push(cur);
   const ini = (i) => (f.p[Math.min(i, f.p.length - 1)] || [f.s])[0]; let act = g[0]; for (const q of g) if (t >= ini(q[0]) - 0.05) act = q;
-  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontSize: 54, lineHeight: 1.1}}>{act.map((i) => <span key={i} style={{color: t >= ini(i) - 0.03 ? '#ffe27a' : '#fff', WebkitTextStroke: '16px ' + TINTA, paintOrder: 'stroke fill', margin: '0 8px'}}>{pal[i]}</span>)}</div>; };
+  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontSize: tam, lineHeight: 1.1}}>{act.map((i) => <span key={i} style={{color: t >= ini(i) - 0.03 ? '#ffe27a' : '#fff', WebkitTextStroke: '16px ' + TINTA, paintOrder: 'stroke fill', margin: '0 8px'}}>{pal[i]}</span>)}</div>; };
 
+export const planosDe = (historia, F) => { let i0 = 0; const pl = historia.planos.map((p, i) => { const o = {p, i0, i, ini: i === 0 ? 0 : F[i0].s - 0.12}; i0 += p.n.length; return o; }); pl.forEach((o, i) => { o.fin = i + 1 < pl.length ? pl[i + 1].ini : F[F.length - 1].e + COLA; }); return pl; };
 export const Historia = ({historia, tiempos, audio}) => {
   const fr = useCurrentFrame(), {fps} = useVideoConfig(), t = fr / fps, F = tiempos.frases;
-  let i0 = 0; const pl = historia.planos.map((p, i) => { const o = {p, i0, i, ini: i === 0 ? 0 : F[i0].s - 0.12}; i0 += p.n.length; return o; });
-  pl.forEach((o, i) => { o.fin = i + 1 < pl.length ? pl[i + 1].ini : F[F.length - 1].e + COLA; });
+  const pl = planosDe(historia, F);
   const a = pl.filter((o) => t >= o.ini).pop();
   return <AbsoluteFill style={{background: '#0d0a1c'}}>
     <Plano {...a} t={t} frases={F} key={a.i} />
@@ -146,3 +146,15 @@ export const Historia = ({historia, tiempos, audio}) => {
     {audio && <Audio src={staticFile(audio)} />}
   </AbsoluteFill>;
 };
+
+// Short vertical con planos sueltos del episodio (corto.json: {planos, titulo, cierre}); la escena se recorta a un cuadrado de 1080
+const Trozo = ({o, F, x = 410}) => { const fr = useCurrentFrame(), {fps} = useVideoConfig(), t = o.ini + fr / fps; return <><div style={{position: 'absolute', left: 0, top: 400, width: 1080, height: 972, overflow: 'hidden', borderTop: '14px solid ' + TINTA, borderBottom: '14px solid ' + TINTA}}><div style={{position: 'absolute', left: -x * 0.9, top: 0, transform: 'scale(.9)', transformOrigin: '0 0', width: 1920, height: 1080}}><Plano {...o} t={t} frases={F} /></div></div><div style={{position: 'absolute', left: 0, width: 1080, top: 1400, height: 220}}><Subtitulos frases={F} t={t} max={17} tam={78} /></div></>; };
+const CIERRE = 2.6;
+export const duraCorto = (corto, historia, tiempos) => corto.planos.reduce((s, i) => { const o = planosDe(historia, tiempos.frases)[i]; return s + Math.round((o.fin - o.ini) * 30); }, 0) + Math.round(CIERRE * 30);
+export const Corto = ({corto, historia, tiempos, audio}) => { const pl = planosDe(historia, tiempos.frases); let f = 0; const fr = useCurrentFrame();
+  const S = corto.planos.map((i) => { const o = pl[i], d = Math.round((o.fin - o.ini) * 30), r = <Sequence key={i} from={f} durationInFrames={d}><Trozo o={o} F={tiempos.frases} x={corto.x} />{audio && <Audio src={staticFile(audio)} startFrom={Math.round(o.ini * 30)} endAt={Math.round(o.ini * 30) + d} volume={(q) => Math.min(1, q / 3, (d - q) / 3)} />}</Sequence>; f += d; return r; });
+  const k = clamp((fr - f) / 9);
+  return <AbsoluteFill style={{background: 'linear-gradient(#5b2fc0, #2b1f5c)'}}>
+    <svg viewBox="0 0 1080 400" width="1080" height="400" style={{position: 'absolute', top: 30}}><Lineas txt={corto.titulo} x={540} y={215} tam={corto.tam || 104} {...TIT} strokeWidth={20} fill="#ffe27a" /></svg>{S}
+    {fr >= f && <AbsoluteFill style={{background: '#2b1f5c'}}><svg viewBox="0 0 1080 1920" width="1080" height="1920"><g transform={`translate(540 560) scale(${sale(k)})`}><Lineas txt={corto.cierre || 'FULL STORY\nON THE CHANNEL'} x={0} y={0} tam={124} {...TIT} strokeWidth={22} fill="#ffe27a" /></g><Personaje quien="leo" pose={mezclaPose('quieto', 'arriba', k)} cara="risa" t={fr / 30} x={540} y={1560} escala={1.35} /></svg></AbsoluteFill>}
+  </AbsoluteFill>; };
