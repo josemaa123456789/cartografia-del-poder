@@ -26,6 +26,7 @@ export const REPARTO = {
   leo81:  {piel: '#f1c4a2', pelo: '#f1eff6', peinado: 'calvo', ropa: '#e8453c', ropa2: '#ffc93c', pantalon: '#2f4a7a', zapato: '#fff', ancho: 1.04, alto: 0.93, barba: '#f4f2f8', gafas: true},
   betty:  {piel: '#f3c9ae', pelo: '#f4eef8', peinado: 'rizos', ropa: '#28a5a8', ropa2: '#ffe27a', pantalon: '#1d6f7c', zapato: '#ff7fa5', alto: 0.88, gafas: true},
   june:   {piel: '#eebf95', pelo: '#1f8a94', peinado: 'bob', ropa: '#ffd02e', ropa2: '#fff4c2', pantalon: '#3b3468', zapato: '#e8453c', capucha: true},
+  kowalski: {piel: '#f0bd9a', pelo: '#d9d5e2', peinado: 'calvo', ropa: '#8a5a3c', ropa2: '#f2e3c0', pantalon: '#4f5563', zapato: '#3a2f28', bigote: true, alto: 0.9, ancho: 1.2, chaqueta: true},
   jefe:   {piel: '#ffd9c0', pelo: '#8a8a94', peinado: 'corto', ropa: '#e9eef5', ropa2: '#3a86c8', pantalon: '#3b3f46', zapato: '#222', gafas: true, ancho: 1.2},
   vecino1: {piel: '#f3cfa2', pelo: '#3a2a22', peinado: 'melena', ropa: '#ff9f6e', ropa2: '#fff', pantalon: '#4a4458', zapato: '#222'},
   vecino2: {piel: '#a86b43', pelo: '#1c1620', peinado: 'corto', ropa: '#ffc93c', ropa2: '#2f4a7a', pantalon: '#2f4a7a', zapato: '#fff'},
@@ -183,6 +184,7 @@ export const Personaje = ({quien, pose, cara = 'normal', abre = 0, mira = [0, 0]
             <path d={`M-34 ${hy - 14} Q0 ${hy + 34} 34 ${hy - 14}`} fill="none" stroke={TINTA} strokeWidth={6} /><path d={`M-14 ${hy + 14} v30 M14 ${hy + 14} v26`} stroke="#fff" strokeWidth={6} strokeLinecap="round" /></g>}
           {(quien === 'delegada' || quien === 'delegado') && <path d={`M-20 ${hy - 18} L0 ${hy + 44} L20 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} />}
           {l.capucha && <g><path d={`M${-52 * an} ${hy - 2} Q0 ${hy + 46} ${52 * an} ${hy - 2} Q0 ${hy + 14} ${-52 * an} ${hy - 2}Z`} fill={l.ropa2} {...T} strokeWidth={5} /><path d={`M0 ${hy + 26} V22`} stroke={TINTA} strokeWidth={5} />{[46, 84, 122].map((d) => <circle key={d} cx={16} cy={hy + d} r={7} fill="#fff" {...T} strokeWidth={4} />)}</g>}
+          {l.chaqueta && <g><path d={`M-26 ${hy - 18} L0 ${hy + 66} L26 ${hy - 18}Z`} fill={l.ropa2} {...T} strokeWidth={4} /><path d={`M0 ${hy + 66} V20`} stroke={TINTA} strokeWidth={5} />{[88, 118].map((d) => <circle key={d} cx={14} cy={hy + d} r={6} fill="#ffc93c" {...T} strokeWidth={3} />)}</g>}
           {l.traje && <g><path d={`M-24 ${hy - 18} L0 ${hy + 56} L24 ${hy - 18}Z`} fill="#fff" {...T} strokeWidth={4} /><path d={`M0 ${hy + 4} l-24 -14 v28Z M0 ${hy + 4} l24 -14 v28Z`} fill={l.traje} {...T} strokeWidth={4} /></g>}
           {quien === 'delegado' && <path d={`M-7 ${hy - 10} L7 ${hy - 10} L11 ${hy + 50} L0 ${hy + 64} L-11 ${hy + 50}Z`} fill={l.ropa2} {...T} strokeWidth={4} />}
           {quien === 'kenji' && <g><path d={`M-34 ${hy - 16} L14 -30 M34 ${hy - 16} L-14 -30`} {...T} fill="none" /><rect x={-62} y={-30} width={124} height={20} fill={l.ropa2} {...T} strokeWidth={4} /></g>}

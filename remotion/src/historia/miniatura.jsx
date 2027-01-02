@@ -13,7 +13,7 @@ export const Miniatura = () => <svg viewBox="0 0 1280 720" width="1280" height="
 </svg>;
 
 // Episodio 2: la jirafa que Ollie se acaba de inventar está detrás de él.
-import {Jirafa} from './motor.jsx';
+import {Jirafa, Nota} from './motor.jsx';
 export const MiniaturaMentira = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><defs><radialGradient id="fm2" cx=".35" cy=".5" r=".9"><stop offset="0" stopColor="#6fd6ff" /><stop offset="1" stopColor="#1f6fd0" /></radialGradient></defs><rect width="1280" height="720" fill="url(#fm2)" />
   <g transform="translate(1330 1730) scale(-1.55 1.55)"><Jirafa t={0.2} /></g>
   <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.3]} t={0.3} x={330} y={1110} escala={1.75} sombra={false} />
@@ -38,3 +38,9 @@ export const MiniaturaDeshacer = () => <svg viewBox="0 0 1280 720" width="1280" 
   <Personaje quien="leo" pose={p('arriba')} cara="panico" mira={[0.7, 0.5]} t={0.3} x={270} y={1060} escala={1.6} sombra={false} />
   <g stroke={TINTA} strokeWidth={14} strokeLinejoin="round"><path d="M390 640 V560 Q390 530 420 530 H860 Q890 530 890 560 V740 H390Z" fill="#2a2d3a" /><path d="M450 530 V450 Q450 330 640 330 Q830 330 830 450 V530Z" fill="#ff3b30" /><path d="M510 420 Q540 372 610 364" stroke="#fff" fill="none" strokeWidth={20} strokeLinecap="round" /></g>
   <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke" textAnchor="middle"><text fontFamily="Titular" x={640} y={505} fontSize={150} strokeWidth={22} fill="#fff">UNDO</text><text fontFamily="Titular" x={640} y={665} fontSize={92} strokeWidth={10} fill="#ffc93c">10 SECONDS</text></g></svg>;
+
+// Episodio 6: el número que flota sobre tu mejor amigo… y sobre tu vecino.
+export const MiniaturaNota = () => <svg viewBox="0 0 1280 720" width="1280" height="720"><rect width="1280" height="720" fill="#8f5be8" /><path d="M0 0H430L390 720H0Z" fill="#2fbf71" /><path d="M850 0H1280V720H890Z" fill="#f0433a" /><path d="M430 0L390 720 M850 0L890 720" stroke="#fff" strokeWidth={14} />
+  <Personaje quien="dani" pose={p('jarras')} cara="risa" t={0.3} x={195} y={1030} escala={1.3} sombra={false} /><Personaje quien="kowalski" pose={p('jarras')} cara="enfado" mira={[1, 0]} t={0.3} x={1085} y={1010} escala={1.32} gira sombra={false} />
+  <Personaje quien="leo" pose={p('cabeza')} cara="panico" mira={[1, -0.2]} t={0.3} x={640} y={1110} escala={1.5} sombra={false} />
+  <g stroke={TINTA} strokeLinejoin="round" paintOrder="stroke" textAnchor="middle"><text fontFamily="Titular" x={200} y={215} fontSize={240} strokeWidth={34} fill="#fff">94</text><text fontFamily="Titular" x={1085} y={215} fontSize={240} strokeWidth={34} fill="#fff">12</text><text fontFamily="Titular" x={640} y={205} fontSize={220} strokeWidth={34} fill="#ffd23f">?</text></g></svg>;
