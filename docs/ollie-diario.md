@@ -20,3 +20,4 @@ Límites: 131.000 créditos de ElevenLabs al mes (unos 3.300 por episodio). Cada
 | 31/12/2026 | 2026-12-thousand-words | Te quedan 1.000 palabras para siempre (contador en pantalla) | Gasta el discurso de boda a través de una puerta; las manos no cuentan; las 3 últimas, para el bebé | 4ut-O_1s6SE |
 | 01/01/2027 | 2026-12-older-every-morning | Un año más viejo cada mañana (calendario en pantalla) | Solo envejece los días que desea que se acaben; pista visible: 30 y 31 de enero, 58 años | _hkbUmis_n8 |
 | 02/01/2027 | 2027-01-undo-button | Un botón deshace los últimos 10 segundos (rebobinado rojo en pantalla) | Quien tiene otro botón lo recuerda todo: June (azul). Comedia romántica; se repite «You too» y acaba con el pato | 9CqKUUqipFU |
+| 03/01/2027 | 2027-01-how-much-they-like-you | Un número sobre cada cabeza: cuánto te aprecian | Tu propio número está en el espejo desde el principio (61, 38, 17, 3); Kowalski pasa de 12 a 13 | E-2iP0kwAlo |
